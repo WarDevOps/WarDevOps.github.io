@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://wardevops.github.io/sitemap-v2.xml
 Sitemap: https://wardevops.github.io/sitemap.xml
