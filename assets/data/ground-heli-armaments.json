@@ -35476,6 +35476,15 @@
         "ammo-7a0087989ea6ec42",
         "ammo-b370a4f8dc25ffa8"
       ]
+    },
+    "cn_t_34_85_tpo_50": {
+      "status": "verified",
+      "weapons": [
+        "ammo-26f8f4a2bdb25769",
+        "ammo-61d0d6a355055bfa",
+        "ammo-9972b6a5f35561b7",
+        "ammo-d069c5244d8905c9"
+      ]
     }
   },
   "helicopters": {
@@ -36343,5 +36352,5 @@
       ]
     }
   },
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-12-02"
 }

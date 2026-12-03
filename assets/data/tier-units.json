@@ -1,12 +1,12 @@
 {
   "source": "https://wiki.warthunder.com",
   "battleRatingMode": "RB",
-  "generatedAt": "2026-09-22T02:55:51Z",
-  "updatedAt": "2026-11-26",
+  "generatedAt": "2026-12-02T08:56:08Z",
+  "updatedAt": "2026-12-02",
   "categories": {
     "tank": {
       "source": "https://wiki.warthunder.com/ground",
-      "count": 1229,
+      "count": 1230,
       "units": [
         {
           "wikiId": "us_m2a4",
@@ -16009,6 +16009,20 @@
           "role": "Light tank",
           "source": "https://wiki.warthunder.com/unit/us_m3a1_stuart_nvidia",
           "imageSource": "https://static.encyclopedia.warthunder.com/images/us_m3a1_stuart_nvidia.png",
+          "isNew": true
+        },
+        {
+          "wikiId": "cn_t_34_85_tpo_50",
+          "name": "T-34-85 (TPO-50)",
+          "file": "cn_t_34_85_tpo_50.webp",
+          "countryCode": "CN",
+          "country": "China",
+          "rank": 3,
+          "br": 5.7,
+          "unitClass": "mbt",
+          "role": "Medium tank",
+          "source": "https://wiki.warthunder.com/unit/cn_t_34_85_tpo_50",
+          "imageSource": "https://static.encyclopedia.warthunder.com/images/cn_t_34_85_tpo_50.png",
           "isNew": true
         }
       ]
@@ -36252,11 +36266,11 @@
       ]
     }
   },
-  "battleRatingsUpdatedAt": "2026-11-20",
+  "battleRatingsUpdatedAt": "2026-12-02",
   "battleRatingSnapshot": {
     "status": "current",
     "source": "https://wiki.warthunder.com",
-    "checkedOn": "2026-11-26",
+    "checkedOn": "2026-12-02",
     "fields": {
       "tank.br": "Ground RB",
       "air.br": "Air RB",

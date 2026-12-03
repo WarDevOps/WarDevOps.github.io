@@ -5,7 +5,7 @@
     "Abandoned Factory": "2026-09-29",
     "Abandoned Town": "2026-11-08",
     "Advance to the Rhine": "2026-11-08",
-    "Alaska": "2026-10-04",
+    "Alaska": "2026-12-03",
     "American Desert": "2026-11-16",
     "Aral Sea": "2026-10-07",
     "Arctic Pier": "2026-09-15",
@@ -19,7 +19,7 @@
     "Campania": "2026-10-09",
     "Cargo Port": "2026-09-23",
     "Carpathians": "2026-09-23",
-    "Darwin Hill": "2026-10-27",
+    "Darwin Hill": "2026-12-03",
     "Eastern Europe": "2026-11-10",
     "European Province": "2026-10-27",
     "Fields of Normandy": "2026-09-23",
@@ -64,7 +64,7 @@
     "Abandoned Factory": "2026-09-28T16:58:40Z",
     "Abandoned Town": "2026-11-07T21:44:29Z",
     "Advance to the Rhine": "2026-11-07T22:44:53Z",
-    "Alaska": "2026-10-04T10:19:32Z",
+    "Alaska": "2026-12-03T02:30:39Z",
     "American Desert": "2026-11-16T02:40:15Z",
     "Aral Sea": "2026-10-07T06:13:32Z",
     "Arctic Pier": "2026-09-15T01:05:22Z",
@@ -78,7 +78,7 @@
     "Campania": "2026-10-09T12:12:21Z",
     "Cargo Port": "2026-09-23T04:02:44Z",
     "Carpathians": "2026-09-23T01:37:01Z",
-    "Darwin Hill": "2026-10-26T20:42:28Z",
+    "Darwin Hill": "2026-12-03T02:33:22Z",
     "Eastern Europe": "2026-11-10T00:12:02Z",
     "European Province": "2026-10-26T21:05:00Z",
     "Fields of Normandy": "2026-09-23T02:21:06Z",
@@ -38759,6 +38759,69 @@
         "startY": 49.68,
         "endX": 49.83,
         "endY": 64.38
+      },
+      {
+        "id": "mx6xsy9o-6vp77e",
+        "type": "route",
+        "points": [
+          {
+            "x": 32.93,
+            "y": 37.8
+          },
+          {
+            "x": 33.19,
+            "y": 35.78
+          },
+          {
+            "x": 32.3,
+            "y": 30.85
+          },
+          {
+            "x": 24.08,
+            "y": 13.15
+          }
+        ]
+      },
+      {
+        "id": "mx6xtff0-amk7at",
+        "type": "route",
+        "points": [
+          {
+            "x": 53.29,
+            "y": 40.33
+          },
+          {
+            "x": 50.25,
+            "y": 29.46
+          },
+          {
+            "x": 49.12,
+            "y": 23.14
+          },
+          {
+            "x": 49.75,
+            "y": 12.9
+          }
+        ]
+      },
+      {
+        "id": "mx6xtozw-px9m48",
+        "type": "route",
+        "points": [
+          {
+            "x": 17.64,
+            "y": 75.73
+          },
+          {
+            "x": 18.27,
+            "y": 66.12
+          },
+          {
+            "x": 24.08,
+            "y": 61.69
+          }
+        ],
+        "dangerRoute": true
       }
     ],
     "American Desert::domination-1|Red": [
@@ -62326,32 +62389,6 @@
         "startY": 58.28,
         "endX": 34.2,
         "endY": 49.05
-      },
-      {
-        "id": "vector-4c366099-6f11-4488-ad0c-e6d29d70da2c",
-        "type": "route",
-        "points": [
-          {
-            "x": 29.14,
-            "y": 67.89
-          },
-          {
-            "x": 28.26,
-            "y": 64.48
-          },
-          {
-            "x": 25.22,
-            "y": 62.71
-          },
-          {
-            "x": 20.67,
-            "y": 60.56
-          },
-          {
-            "x": 19.79,
-            "y": 59.54
-          }
-        ]
       },
       {
         "id": "vector-6795a251-9dd9-4867-b1e8-5c6aa9a48386",
@@ -107107,6 +107144,6 @@
     "Sun City::domination-1|Red": [],
     "Vietnam::domination-1|Red": []
   },
-  "updatedAt": "2026-11-25T12:29:47.507Z",
-  "exportedAt": "2026-11-25T12:29:57.142Z"
+  "updatedAt": "2026-12-03T02:33:22.450Z",
+  "exportedAt": "2026-12-03T02:33:35.962Z"
 }
