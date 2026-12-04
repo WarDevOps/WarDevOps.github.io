@@ -78,7 +78,7 @@ export function createArmamentPanel({ panel, popup, onLayout, onRatingChange }) 
     loading = true; failed = false; render();
     try {
       const [result, extra] = await Promise.all([
-        "../data/aircraft-armaments.json?v=webp-assets-20261112",
+        "../data/aircraft-armaments.json?v=brc-data-20261205b",
         "../data/ground-heli-armaments.json?v=webp-assets-20261112",
       ].map(async path => {
         const response = await fetch(new URL(path, import.meta.url));
@@ -141,7 +141,8 @@ export function createArmamentPanel({ panel, popup, onLayout, onRatingChange }) 
   }
 
   function render() {
-    panel.hidden = !current || current.unit.wikiPending === true;
+    panel.hidden = !current || (current.unit.wikiPending === true
+      && !data?.aircraft?.[current.unit.wikiId]);
     if (panel.hidden || popup.hidden) return;
     const copy = labels[current.language] || labels.en;
     const ground = current.unit.category === "tank";
@@ -209,7 +210,7 @@ export function createArmamentPanel({ panel, popup, onLayout, onRatingChange }) 
       key = nextKey; current = { unit, mode, language };
       popup.querySelector(".brc-detail-image")?.style.removeProperty("height");
       render();
-      if (!unit.wikiPending && !data && !loading && !failed) void load();
+      if (!data && !loading && !failed) void load();
     },
     layout() {
       popup.querySelector(".brc-detail-image")?.style.removeProperty("height");

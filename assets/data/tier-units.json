@@ -2,7 +2,7 @@
   "source": "https://wiki.warthunder.com",
   "battleRatingMode": "RB",
   "generatedAt": "2026-12-02T08:56:08Z",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-05",
   "categories": {
     "tank": {
       "source": "https://wiki.warthunder.com/ground",
@@ -16029,7 +16029,7 @@
     },
     "air": {
       "source": "https://wiki.warthunder.com/aviation",
-      "count": 1338,
+      "count": 1347,
       "units": [
         {
           "wikiId": "p-26a_34_m2",
@@ -34785,6 +34785,141 @@
           "imageSource": "https://static.encyclopedia.warthunder.com/images/f2a-1_nvidia.png",
           "brGround": 2.3,
           "isNew": true
+        },
+        {
+          "wikiId": "dev_f35a_us",
+          "name": "F-35A",
+          "file": "dev_f35a_us.webp",
+          "countryCode": "US",
+          "country": "USA",
+          "br": 15.0,
+          "brGround": 14.0,
+          "unitClass": "fighter",
+          "role": "Fighter",
+          "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+          "wikiPending": true,
+          "imageAvailable": false,
+          "isNew": true
+        },
+        {
+          "wikiId": "dev_f35a_germany",
+          "name": "F-35A",
+          "file": "dev_f35a_germany.webp",
+          "countryCode": "DE",
+          "country": "Germany",
+          "br": 15.0,
+          "brGround": 14.0,
+          "unitClass": "fighter",
+          "role": "Fighter",
+          "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+          "wikiPending": true,
+          "imageAvailable": false,
+          "isNew": true
+        },
+        {
+          "wikiId": "dev_f35a_australia",
+          "name": "F-35A (Australia)",
+          "file": "dev_f35a_australia.webp",
+          "countryCode": "UK",
+          "country": "Great Britain",
+          "br": 15.0,
+          "brGround": 14.0,
+          "unitClass": "fighter",
+          "role": "Fighter",
+          "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+          "wikiPending": true,
+          "imageAvailable": false,
+          "isNew": true
+        },
+        {
+          "wikiId": "dev_f35a_japan",
+          "name": "F-35A",
+          "file": "dev_f35a_japan.webp",
+          "countryCode": "JP",
+          "country": "Japan",
+          "br": 15.0,
+          "brGround": 14.0,
+          "unitClass": "fighter",
+          "role": "Fighter",
+          "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+          "wikiPending": true,
+          "imageAvailable": false,
+          "isNew": true
+        },
+        {
+          "wikiId": "dev_f35a_italy",
+          "name": "F-35A",
+          "file": "dev_f35a_italy.webp",
+          "countryCode": "IT",
+          "country": "Italy",
+          "br": 15.0,
+          "brGround": 14.0,
+          "unitClass": "fighter",
+          "role": "Fighter",
+          "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+          "wikiPending": true,
+          "imageAvailable": false,
+          "isNew": true
+        },
+        {
+          "wikiId": "dev_f35a_netherlands",
+          "name": "F-35A (Netherlands)",
+          "file": "dev_f35a_netherlands.webp",
+          "countryCode": "FR",
+          "country": "France",
+          "br": 15.0,
+          "brGround": 14.0,
+          "unitClass": "fighter",
+          "role": "Fighter",
+          "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+          "wikiPending": true,
+          "imageAvailable": false,
+          "isNew": true
+        },
+        {
+          "wikiId": "dev_f35a_finland",
+          "name": "F-35A (Finland)",
+          "file": "dev_f35a_finland.webp",
+          "countryCode": "SE",
+          "country": "Sweden",
+          "br": 15.0,
+          "brGround": 14.0,
+          "unitClass": "fighter",
+          "role": "Fighter",
+          "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+          "wikiPending": true,
+          "imageAvailable": false,
+          "isNew": true
+        },
+        {
+          "wikiId": "dev_j35_china",
+          "name": "J-35",
+          "file": "dev_j35_china.webp",
+          "countryCode": "CN",
+          "country": "China",
+          "br": 15.0,
+          "brGround": 14.0,
+          "unitClass": "fighter",
+          "role": "Fighter",
+          "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+          "wikiPending": true,
+          "imageAvailable": false,
+          "isNew": true
+        },
+        {
+          "wikiId": "dev_su35s_ussr",
+          "name": "Su-35S",
+          "file": "dev_su35s_ussr.webp",
+          "countryCode": "RU",
+          "country": "USSR",
+          "br": 15.0,
+          "brGround": 14.0,
+          "unitClass": "fighter",
+          "role": "Fighter",
+          "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+          "wikiPending": true,
+          "imageAvailable": false,
+          "isNew": true
         }
       ]
     },
@@ -36266,11 +36401,11 @@
       ]
     }
   },
-  "battleRatingsUpdatedAt": "2026-12-02",
+  "battleRatingsUpdatedAt": "2026-12-05",
   "battleRatingSnapshot": {
     "status": "current",
     "source": "https://wiki.warthunder.com",
-    "checkedOn": "2026-12-02",
+    "checkedOn": "2026-12-05",
     "fields": {
       "tank.br": "Ground RB",
       "air.br": "Air RB",

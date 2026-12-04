@@ -2269,6 +2269,54 @@
       "source": "https://wiki.warthunder.com/collections/weapon/1500kg_kab1500",
       "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/guided_bomb_heavy_laser.png",
       "icon": "/icon/weapon-wiki/guided_bomb_heavy_laser.webp"
+    },
+    "w-ccda204693a8e92d": {
+      "name": "AIM-9X Sidewinder",
+      "type": "aam",
+      "guidance": "IR+IOG+DL",
+      "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_b_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_b_air_to_air.webp"
+    },
+    "w-3900d8f819a618cb": {
+      "name": "PL-10",
+      "type": "aam",
+      "guidance": "IR+IOG+DL",
+      "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_b_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_b_air_to_air.webp"
+    },
+    "w-44dceda894ed5596": {
+      "name": "R-74M2",
+      "type": "aam",
+      "guidance": "IR+IOG+DL",
+      "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_b_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_b_air_to_air.webp"
+    },
+    "w-9ad10bd3ff5aaee9": {
+      "name": "MICA-IR",
+      "type": "aam",
+      "guidance": "IR+IOG",
+      "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_f_air_to_air_midrange.png",
+      "icon": "/icon/weapon-wiki/missile_type_f_air_to_air_midrange.webp"
+    },
+    "w-c3c5c987df86e20d": {
+      "name": "AIM-132 ASRAAM",
+      "type": "aam",
+      "guidance": "IR+IOG",
+      "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_b_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_b_air_to_air.webp"
+    },
+    "w-0bc25aa751fe5e18": {
+      "name": "AIM-2000 IRIS-T",
+      "type": "aam",
+      "guidance": "IR+IOG",
+      "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_b_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_b_air_to_air.webp"
     }
   },
   "aircraft": {
@@ -3314,6 +3362,7 @@
     "ef_2000_aesa": {
       "status": "verified",
       "weapons": [
+        "w-0bc25aa751fe5e18",
         "w-21ce6721cb2d5c3d",
         "w-32e4b3f0be557622",
         "w-4466f48679867ccb",
@@ -3369,6 +3418,7 @@
         "w-af3a2e1b2739650a",
         "w-b0e72886e5e30f75",
         "w-c37133b0458cb4c4",
+        "w-c3c5c987df86e20d",
         "w-c3df27927efa86e5",
         "w-d99389ccff7212e0",
         "w-f3845c82c8f581e1",
@@ -3392,6 +3442,7 @@
     "ef_2000a_aesa": {
       "status": "verified",
       "weapons": [
+        "w-0bc25aa751fe5e18",
         "w-32e4b3f0be557622",
         "w-4466f48679867ccb",
         "w-4599749d472efb7e",
@@ -8402,6 +8453,7 @@
         "w-71072b0bbe98ee66",
         "w-7f045e8382b057d1",
         "w-8bb0ba97683dac38",
+        "w-9ad10bd3ff5aaee9",
         "w-bad8d4217ca7110c",
         "w-c1b154c80330a6b3",
         "w-ce94a951b16417a3",
@@ -8417,6 +8469,7 @@
         "w-71072b0bbe98ee66",
         "w-7f045e8382b057d1",
         "w-8bb0ba97683dac38",
+        "w-9ad10bd3ff5aaee9",
         "w-bad8d4217ca7110c",
         "w-c1b154c80330a6b3",
         "w-ce94a951b16417a3",
@@ -8432,6 +8485,7 @@
         "w-71072b0bbe98ee66",
         "w-7f045e8382b057d1",
         "w-8bb0ba97683dac38",
+        "w-9ad10bd3ff5aaee9",
         "w-bad8d4217ca7110c",
         "w-c1b154c80330a6b3",
         "w-ce94a951b16417a3",
@@ -10224,6 +10278,60 @@
     "z_1007_bis_serie5": {
       "status": "verified",
       "weapons": []
+    },
+    "dev_f35a_us": {
+      "status": "partial",
+      "weapons": [
+        "w-ccda204693a8e92d"
+      ]
+    },
+    "dev_f35a_germany": {
+      "status": "partial",
+      "weapons": [
+        "w-ccda204693a8e92d"
+      ]
+    },
+    "dev_f35a_australia": {
+      "status": "partial",
+      "weapons": [
+        "w-ccda204693a8e92d"
+      ]
+    },
+    "dev_f35a_japan": {
+      "status": "partial",
+      "weapons": [
+        "w-ccda204693a8e92d"
+      ]
+    },
+    "dev_f35a_italy": {
+      "status": "partial",
+      "weapons": [
+        "w-ccda204693a8e92d"
+      ]
+    },
+    "dev_f35a_netherlands": {
+      "status": "partial",
+      "weapons": [
+        "w-ccda204693a8e92d"
+      ]
+    },
+    "dev_f35a_finland": {
+      "status": "partial",
+      "weapons": [
+        "w-ccda204693a8e92d"
+      ]
+    },
+    "dev_j35_china": {
+      "status": "partial",
+      "weapons": [
+        "w-3900d8f819a618cb"
+      ]
+    },
+    "dev_su35s_ussr": {
+      "status": "partial",
+      "weapons": [
+        "w-44dceda894ed5596"
+      ]
     }
   },
   "testAdditions": {
@@ -10238,5 +10346,5 @@
       ]
     }
   },
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-12-05"
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "status": "current",
   "source": "https://warthunder.com/en/game/changelog/current/1921",
-  "reviewedOn": "2026-12-02",
-  "notes": "Official custom BR thresholds checked through 2026-12-02. Updates 2.61.0.37, 2.61.0.42, and 2.61.0.55 contain no new applicability or weapon BR thresholds; the latest threshold change remains the 2026-11-19 Yak-130 update.",
+  "reviewedOn": "2026-12-05",
+  "notes": "Live custom BR thresholds checked through 2026-12-05. Live update 2.61.0.63 introduced no BRC-scoped changes. The December 4 Spectre 35 Dev Server lists upcoming custom BR changes; they remain unmerged until confirmed on the live server.",
   "additionalWeapons": {
     "mig-21_bison": [
       "w-cff6eb8beb4f77da"
@@ -534,8 +534,8 @@
   },
   "applicability": {
     "source": "https://warthunder.com/en/game/changelog/current/1921",
-    "checkedOn": "2026-12-02",
-    "notes": "Applicability rechecked against official update notes through 2026-12-02; no additions or mode changes found.",
+    "checkedOn": "2026-12-05",
+    "notes": "Live applicability rechecked against official update notes through 2026-12-05; no additions or mode changes found. Spectre 35 Dev Server changes remain pending live release.",
     "units": {
       "air:j_22m1a": [
         "arb",
