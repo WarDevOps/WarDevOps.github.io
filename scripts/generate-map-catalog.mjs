@@ -14,8 +14,7 @@ const MAP_LAYOUT_PATH = path.join(REPO_ROOT, "assets", "data", "maptactic.json")
 const OUTPUT_PATH = path.join(REPO_ROOT, "assets", "data", "map-catalog.json");
 const ROOT_PAGE_PATH = path.join(REPO_ROOT, "index.html");
 const MAP_ROUTE_ROOT = path.join(REPO_ROOT, "maps");
-const SITEMAP_PATH = path.join(REPO_ROOT, "sitemap.xml");
-const SITEMAP_V2_PATH = path.join(REPO_ROOT, "sitemap-v2.xml");
+const SITEMAP_V3_PATH = path.join(REPO_ROOT, "sitemap-v3.xml");
 const ROBOTS_PATH = path.join(REPO_ROOT, "robots.txt");
 const VARIATION_FOLDER_PATTERN = /^(domination|conquest|battle)\s*#(\d+)$/i;
 const MODE_ORDER = Object.freeze({ domination: 0, conquest: 1, battle: 2 });
@@ -506,7 +505,7 @@ async function writeSiteArtifacts(payload) {
     await fs.writeFile(path.join(routeFolder, "index.html"), renderMapRoutePage(rootPage, map), "utf8");
   }
   const sitemap = renderSitemap(payload.maps);
-  for (const sitemapPath of [SITEMAP_PATH, SITEMAP_V2_PATH]) {
+  for (const sitemapPath of [SITEMAP_V3_PATH]) {
     let currentSitemap = "";
     try {
       currentSitemap = await fs.readFile(sitemapPath, "utf8");
@@ -515,8 +514,8 @@ async function writeSiteArtifacts(payload) {
     }
     if (currentSitemap !== sitemap) await fs.writeFile(sitemapPath, sitemap, "utf8");
   }
-  await fs.writeFile(ROBOTS_PATH, "User-agent: *\nAllow: /\n\nSitemap: https://wardevops.github.io/sitemap-v2.xml\nSitemap: https://wardevops.github.io/sitemap.xml\n", "utf8");
-  console.log(`Generated ${payload.maps.length} map routes, sitemap.xml, and sitemap-v2.xml.`);
+  await fs.writeFile(ROBOTS_PATH, "User-agent: *\nAllow: /\n\nSitemap: https://wardevops.github.io/sitemap-v3.xml\n", "utf8");
+  console.log(`Generated ${payload.maps.length} map routes and sitemap-v3.xml.`);
 }
 
 async function generate() {
