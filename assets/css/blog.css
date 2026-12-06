@@ -41,9 +41,9 @@
 .blog-feed-sentinel[hidden] { display: none; }
 .blog-feed-status { margin: 14px 0 0; color: var(--muted); font-size: .76rem; text-align: center; }
 body.light-theme .blog-feed-card { background: rgba(255,255,255,.72); }
-.map-primary-column > #map-tactical-summary { grid-row: 1; }
+.map-primary-column > #map-stage { grid-row: 1; }
 .map-primary-column > #map-blog-preview { grid-row: 2; }
-.map-primary-column > #map-stage { grid-row: 3; }
+.map-primary-column > #map-tactical-summary { grid-row: 3; }
 .map-blog-preview[hidden] { display: none; }
 .map-blog-card { display: grid; grid-template-columns: minmax(110px, 24%) minmax(0, 1fr); align-items: center; gap: 14px; padding: 12px; border: 1px solid var(--line); border-radius: 11px; background: var(--surface-raised); color: var(--ink); text-decoration: none; transition: border-color .16s, transform .16s; }
 .map-blog-card:hover, .map-blog-card:focus-visible { border-color: var(--accent); transform: translateY(-1px); }
