@@ -6,15 +6,15 @@ import { setVehicleImage, imagePendingText } from "./vehicle-images.js?v=webp-as
 const copy = {
   en: {
     grb: "GROUND REALISTIC", arb: "AIR REALISTIC", modeLabel: "Battle mode", dataUpdated: "Data updated",
-    arbNotice: "Compare aircraft within ±1.0 of the selected aircraft’s Air RB. All nations are included. New vehicles have blue borders; vehicles with variable BR have purple borders.",
+    arbNotice: "Compare aircraft within ±1.0 of the selected aircraft’s Air RB. All nations are included. Vehicles with variable BR have purple borders.",
     arbEmpty: "No aircraft in this range. Turn off Range only to see all aircraft.",
     overview: "BRC compares War Thunder vehicles within a ±1.0 BR range by nation. GRB includes ground vehicles, aircraft and helicopters; ARB includes aircraft only.",
     usage: "Hover over a vehicle to see its range in color, or click to view its details and weapons and calculate weapon-dependent BR for Custom BR vehicles.",
     matchmaking: "Use search and filters to find vehicles. Actual matchmaking uses your lineup’s highest BR, so vehicles below the displayed range may also appear in battle.",
-    borderLegend: "New vehicles have blue borders; vehicles with variable BR have purple borders.",
+    borderLegend: "Vehicles with variable BR have purple borders.",
     searchLabel: "Find a vehicle or BR", brSearchHint: "Includes vehicles that reach this BR with weapons equipped. Clear the search to see all BRs.", weaponBr: "With weapon", brEmpty: "No vehicles available at this BR with the current filters.", categories: "Vehicle types", tank: "Ground", air: "Aircraft", heli: "Helicopters",
     rangeOnly: "Range only", clear: "Clear selection", comparing: "COMPARING", difference: "BR difference",
-    notice: "A ±1.0 BR comparison, not a complete list of possible opponents. Matchmaking uses your lineup’s highest BR; lower-BR vehicles may also appear. All nations are included. New vehicles have blue borders; vehicles with variable BR have purple borders.",
+    notice: "A ±1.0 BR comparison, not a complete list of possible opponents. Matchmaking uses your lineup’s highest BR; lower-BR vehicles may also appear. All nations are included. Vehicles with variable BR have purple borders.",
     scrollHint: "Scroll to explore · Nation headers and BR stay visible", details: "VEHICLE DETAILS",
     placeholder: "", closeHint: "Closing this panel keeps your selected range.", customBrVehicle: "Custom BR vehicle",
     close: "Close details", tableLabel: "Vehicles by nation and battle rating", retry: "Try again",
@@ -26,15 +26,15 @@ const copy = {
   },
   ko: {
     grb: "지상 리얼리스틱", arb: "공중 리얼리스틱", modeLabel: "전투 모드", dataUpdated: "데이터 업데이트",
-    arbNotice: "선택한 항공기의 공중전 BR 기준 ±1.0 범위를 비교합니다. 모든 국가의 항공기를 표시합니다. 최신 장비는 파란색 테두리, 가변 BR 적용 장비는 보라색 테두리로 표시합니다.",
+    arbNotice: "선택한 항공기의 공중전 BR 기준 ±1.0 범위를 비교합니다. 모든 국가의 항공기를 표시합니다. 가변 BR 적용 장비는 보라색 테두리로 표시합니다.",
     arbEmpty: "이 범위에 표시할 항공기가 없습니다. ‘범위만 보기’를 해제하면 전체 항공기를 볼 수 있습니다.",
     overview: "BRC는 워썬더 장비의 BR ±1.0 범위를 국가별로 비교하는 도구입니다. GRB에서는 지상·항공·헬기를, ARB에서는 항공기를 표시합니다.",
     usage: "장비에 마우스를 올리면 비교 범위를 색상으로 확인할 수 있으며, 클릭하면 장비 설명과 무장을 확인하고 커스텀 BR 장비의 무장별 BR을 계산할 수 있습니다.",
     matchmaking: "검색과 필터로 원하는 장비를 찾아보세요. 실제 매칭은 편성의 최고 BR을 기준으로 하므로, 표시 범위보다 낮은 BR 장비도 전투에 등장할 수 있습니다.",
-    borderLegend: "최신 장비는 파란색 테두리, 가변 BR 적용 장비는 보라색 테두리로 표시합니다.",
+    borderLegend: "가변 BR 적용 장비는 보라색 테두리로 표시합니다.",
     searchLabel: "장비 또는 BR 찾기", brSearchHint: "무장 장착 시 해당 BR이 되는 장비를 포함합니다. 검색어를 지우면 전체 BR을 표시합니다.", weaponBr: "무장 장착 시", brEmpty: "현재 필터에서 해당 BR에 표시할 장비가 없습니다.", categories: "장비 종류", tank: "지상", air: "항공", heli: "헬기",
     rangeOnly: "범위만 보기", clear: "선택 해제", comparing: "비교 기준", difference: "BR 차이",
-    notice: "선택 장비의 ±1.0 BR 비교표입니다. 실제 매칭은 편성의 최고 BR을 기준으로 하며 더 낮은 BR 장비도 등장할 수 있습니다. 아군·적군을 구분하지 않고 모든 국가를 표시합니다. 최신 장비는 파란색 테두리, 가변 BR 적용 장비는 보라색 테두리로 표시합니다.",
+    notice: "선택 장비의 ±1.0 BR 비교표입니다. 실제 매칭은 편성의 최고 BR을 기준으로 하며 더 낮은 BR 장비도 등장할 수 있습니다. 아군·적군을 구분하지 않고 모든 국가를 표시합니다. 가변 BR 적용 장비는 보라색 테두리로 표시합니다.",
     scrollHint: "스크롤로 탐색 · 국가 헤더와 BR 열 고정", details: "장비 설명",
     placeholder: "", closeHint: "설명을 닫아도 선택한 범위는 유지됩니다.", customBrVehicle: "커스텀 BR 장비",
     close: "설명 닫기", tableLabel: "국가 및 BR별 장비", retry: "다시 시도",
@@ -100,7 +100,6 @@ function element(tag, className, text) {
 }
 
 function renderTable() {
-  const newUnitIds = new Set(state.catalog?.announcedVehicles?.units || []);
   state.hovered = null;
   state.focused = null;
   brQuery = parseBrQuery(search.value);
@@ -145,7 +144,6 @@ function renderTable() {
           if (unit.searchWeaponIds?.length) {
             button.append(element("small", "brc-search-br", `${t("weaponBr")} · ${number(unit.baseBr)} → ${number(unit.br)}`));
           }
-          button.classList.toggle("is-new", newUnitIds.has(unit.wikiId) || unit.isNew === true);
           button.classList.toggle("has-variable-br", hasVariableBr(unit, state.mode));
           button.type = "button"; button.dataset.unit = unit.id;
           button.setAttribute("aria-pressed", String(state.selected?.id === unit.id));
@@ -320,8 +318,8 @@ function applyLanguage() {
       return;
     }
     const colorTerms = state.language === "ko"
-      ? [["파란색", "brc-copy-blue"], ["보라색", "brc-copy-purple"]]
-      : [["blue", "brc-copy-blue"], ["purple", "brc-copy-purple"]];
+      ? [["보라색", "brc-copy-purple"]]
+      : [["purple", "brc-copy-purple"]];
     const pattern = new RegExp(colorTerms.map(([term]) => term).join("|"), "g");
     const fragment = document.createDocumentFragment();
     let start = 0;

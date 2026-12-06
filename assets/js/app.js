@@ -3393,3 +3393,55 @@ let vectorEditor = null;
     restoreFromUrl();
     if (startupStatusKey) setMarkerStatus(startupStatusKey);
     initDiscordMemberCount();
+    initDiscordSlidein();
+
+    function initDiscordSlidein() {
+      const popup = $("#discord-slidein");
+      const closeButton = $("#discord-slidein-close");
+      const laterButton = $("#discord-slidein-later");
+      const joinLink = $("#discord-slidein-cta");
+      if (!popup || !closeButton || !laterButton || !joinLink) return;
+
+      const storageKey = "maptactic-discord-slidein-until-v1";
+      const now = Date.now();
+      try {
+        if (Number(localStorage.getItem(storageKey)) > now) return;
+      } catch (error) {
+        // Continue without frequency capping if storage is unavailable.
+      }
+
+      let activeSeconds = 0;
+      let mapExplored = false;
+      let shown = false;
+      const markMapExplored = event => {
+        if (event.target.closest(".map-card")) {
+          mapExplored = true;
+          maybeShow();
+        }
+      };
+      const maybeShow = () => {
+        if (!shown && mapExplored && activeSeconds >= 45) {
+          shown = true;
+          popup.hidden = false;
+        }
+      };
+      document.addEventListener("click", markMapExplored, true);
+      window.setInterval(() => {
+        if (document.visibilityState === "visible") {
+          activeSeconds += 1;
+          maybeShow();
+        }
+      }, 1000);
+
+      const dismissFor = days => {
+        popup.hidden = true;
+        try {
+          localStorage.setItem(storageKey, String(Date.now() + days * 24 * 60 * 60 * 1000));
+        } catch (error) {
+          // The dismissed popup stays hidden for this page view.
+        }
+      };
+      closeButton.addEventListener("click", () => dismissFor(7));
+      laterButton.addEventListener("click", () => dismissFor(7));
+      joinLink.addEventListener("click", () => dismissFor(30));
+    }
