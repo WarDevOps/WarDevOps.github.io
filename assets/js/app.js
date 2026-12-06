@@ -594,7 +594,7 @@ let vectorEditor = null;
       document.querySelector('meta[name="twitter:image"]').setAttribute("content", previewUrl);
     }
     function updateLibraryDocumentMetadata() {
-      updatePrimaryImageMetadata("https://wardevops.github.io/", "https://wardevops.github.io/img/38th%20Parallel/38th%20Parallel.webp", "38th Parallel map for War Thunder Ground Battles");
+      updatePrimaryImageMetadata("https://wardevops.github.io/", "https://wardevops.github.io/img/Darwin%20Hill/Darwin%20Hill.webp", "Darwin Hill map for War Thunder Ground Battles");
       $(".hero").classList.remove("map-detail-hero");
       document.title = t("pageTitle");
       pageTitleHeading.textContent = "War Thunder Map Guides & Tactics";
@@ -603,10 +603,10 @@ let vectorEditor = null;
       document.querySelector('meta[property="og:title"]').setAttribute("content", "War Thunder Map Guide & Tactics | WarDevOps");
       document.querySelector('meta[property="og:description"]').setAttribute("content", t("metaDescription"));
       document.querySelector('meta[property="og:url"]').setAttribute("content", "https://wardevops.github.io/");
-      document.querySelector('meta[property="og:image"]').setAttribute("content", "https://wardevops.github.io/img/38th%20Parallel/38th%20Parallel.webp");
+      document.querySelector('meta[property="og:image"]').setAttribute("content", "https://wardevops.github.io/img/Darwin%20Hill/Darwin%20Hill.webp");
       document.querySelector('meta[name="twitter:title"]').setAttribute("content", "War Thunder Map Guide & Tactics | WarDevOps");
       document.querySelector('meta[name="twitter:description"]').setAttribute("content", t("metaDescription"));
-      document.querySelector('meta[name="twitter:image"]').setAttribute("content", "https://wardevops.github.io/img/38th%20Parallel/38th%20Parallel.webp");
+      document.querySelector('meta[name="twitter:image"]').setAttribute("content", "https://wardevops.github.io/img/Darwin%20Hill/Darwin%20Hill.webp");
     }
     function updateSummaryPreview() {
       const button = $("#summary-read-more");
@@ -2849,7 +2849,8 @@ let vectorEditor = null;
         selectMap(legacyMap, team, variationId);
       } else {
         updateLibraryDocumentMetadata();
-        selectMap(maps[0], team, variationId, { syncUrl: false });
+        const defaultMap = maps.find(item => item.name === "Darwin Hill") || maps[0];
+        selectMap(defaultMap, team, variationId, { syncUrl: false });
       }
       state.commentLinkPending = commentLinkTarget;
     }
