@@ -53,6 +53,7 @@
   <title>War Thunder Map Guide &amp; Tactics | WarDevOps</title>
 
   <link rel="stylesheet" href="/assets/css/site.css?v=discord-recruitment-slidein-20261207">
+  <link rel="stylesheet" href="/assets/css/blog.css?v=20261207">
 </head>
 <body>
   <header class="site-header">
@@ -62,6 +63,7 @@
     </a>
     <nav class="primary-nav" aria-label="Primary navigation">
       <a href="/" aria-current="page">MAP LIBRARY</a>
+      <a href="/blog/">BLOG</a>
       <a href="/tier-list/">TIER LIST</a>
       <a href="/brc/">BRC</a>
     </nav>
@@ -218,6 +220,7 @@
                 </div>
               </form>
             </details>
+            <section class="map-blog-preview" id="map-blog-preview" aria-label="Related blog post" hidden></section>
           </div>
           <aside class="legend-panel" aria-label="Map legend" data-i18n-aria="mapLegend">
             <h3 class="legend-heading" data-i18n="mapLegend">Map Legend</h3>
@@ -295,6 +298,13 @@
     </div>
 
   </main>
+
+  <section class="blog-feed" id="blog-feed" aria-labelledby="blog-feed-title">
+    <h2 id="blog-feed-title" data-blog-feed-title>Latest Posts</h2>
+    <div class="blog-feed-list" data-blog-feed-list role="list"></div>
+    <div class="blog-feed-sentinel" data-blog-feed-sentinel aria-hidden="true"></div>
+    <p class="blog-feed-status" data-blog-feed-status role="status" aria-live="polite" hidden></p>
+  </section>
 
   <aside class="discord-slidein" id="discord-slidein" aria-labelledby="discord-slidein-title" aria-live="polite" hidden>
     <button class="discord-slidein-close" id="discord-slidein-close" type="button" aria-label="Dismiss" data-i18n-aria="discordPopupDismiss">×</button>
@@ -432,6 +442,8 @@
   <input id="marker-layout-import-file" type="file" accept="application/json,.json" hidden>
 
   <script type="module" src="/assets/js/app.js?v=discord-recruitment-slidein-20261207"></script>
+  <script type="module" src="/assets/js/blog-preview.js?v=20261207"></script>
+  <script type="module" src="/assets/js/blog-feed.js?v=20261207"></script>
   <script type="module" src="/assets/js/consent-controls.js?v=20260828"></script>
 </body>
 </html>

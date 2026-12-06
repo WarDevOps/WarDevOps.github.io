@@ -9,6 +9,18 @@
 
 # Map detail pages are generated from index.html and map metadata during deployment.
 /maps/
+/blog/*
+!/blog/posts/
+!/blog/posts/*.md
+!/blog/images/
+/blog/images/*
+!/blog/images/*.webp
+!/blog/images/*.png
+!/blog/images/*.jpg
+!/blog/images/*.jpeg
+!/blog/images/*.gif
+!/blog/images/*.svg
+!/blog/images/*.avif
 *.py
 !/scripts/export-replay-layout.py
 !/scripts/sync-war-thunder-units.py
@@ -33,6 +45,7 @@
 *.mjs
 !/generate-comment-image-manifest.mjs
 !/scripts/generate-map-catalog.mjs
+!/scripts/generate-blog.mjs
 !/scripts/test-map-summary-html.mjs
 /assets/data/ReplayCalibration
 /upstream-reference/
