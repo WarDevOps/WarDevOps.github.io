@@ -10,8 +10,6 @@ maps: [Darwin Hill]
 
 Darwin Hill has a strongly asymmetrical opening around its capture points. Point A is very easy for the southern team to reach and secure, while point B is very easy for the northern team to capture early.
 
-![Darwin Hill screenshot showing the opening southern team around points A](/img/Darwin%20Hill/scr_%20%2832%29.webp)
-
 [Open this position on the Darwin Hill map](https://wardevops.github.io/maps/darwin-hill/?team=red&mode=domination-1&marker=mubaydul-8igofe&media=Darwin+Hill%2Fscr_+%2832%29.webp)
 
 Because of this, the opening usually develops with each side naturally controlling one favorable objective rather than both teams contesting the same point on equal terms.
