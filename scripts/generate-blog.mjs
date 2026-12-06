@@ -88,7 +88,49 @@ function markdown(source) {
 }
 
 function shell(title, description, content) {
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="${esc(description)}"><title>${esc(title)} | WarDevOps Blog</title><link rel="stylesheet" href="/assets/css/site.css"><link rel="stylesheet" href="/assets/css/blog.css"></head><body><header class="site-header"><a class="brand" href="/"><span class="brand-mark"></span><span class="brand-name">WarDevOps <span class="brand-product">BLOG</span></span></a><nav class="primary-nav"><a href="/">MAP LIBRARY</a><a href="/blog/" aria-current="page">BLOG</a></nav></header><main class="blog-main">${content}</main><footer class="blog-footer"><a href="/">WarDevOps MapTactic</a></footer><script>const q=new URLSearchParams(location.search).get('lang');const p=document.querySelectorAll('[data-blog-lang]');const l=q==='ko'?'ko':'en';let shown=false;p.forEach(x=>{const active=x.dataset.blogLang===l;x.hidden=!active;if(active)shown=true});if(!shown)p.forEach(x=>x.hidden=x.dataset.blogLang!=='en');const a=document.querySelector('.blog-article:not([hidden])');if(a){document.documentElement.lang=a.dataset.blogLang;document.title=a.querySelector('h1').textContent+' | WarDevOps Blog'}</script><script type="module" src="/assets/js/blog-feed.js?v=20261207"></script></body></html>`;
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111719">
+  <meta name="description" content="${esc(description)}">
+  <title>${esc(title)} | WarDevOps Blog</title>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/blog.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="WarDevOps MapTactic"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name"><span class="brand-owner">WarDevOps</span> <span class="brand-product">MAPTACTIC</span></span></a>
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <a href="/">MAP LIBRARY</a><a href="/blog/" aria-current="page">BLOG</a><a href="/tier-list/">TIER LIST</a><a href="/brc/">BRC</a>
+    </nav>
+    <div class="header-actions">
+      <div class="language-switch" aria-label="Language selection">
+        <button class="language-button" type="button" data-blog-language="en" aria-pressed="true"><img src="/icon/flag-us.svg" alt="" width="21" height="14">EN</button>
+        <span class="language-divider" aria-hidden="true">|</span>
+        <button class="language-button" type="button" data-blog-language="ko" aria-pressed="false"><img src="/icon/flag-kr.svg" alt="" width="21" height="14">KR</button>
+      </div>
+      <button class="theme-toggle" type="button" data-blog-theme aria-pressed="false" aria-label="Switch color theme">LIGHT</button>
+    </div>
+  </header>
+  <main class="blog-main">${content}</main>
+  <footer class="site-footer">
+    <div class="footer-community">
+      <a class="community-link" href="https://www.reddit.com/r/Warthunder/" target="_blank" rel="noopener noreferrer" aria-label="Visit r/Warthunder on Reddit"><img src="/icon/Reddit_Small.svg" alt="" width="22" height="22"><span>r/Warthunder</span></a>
+      <a class="community-link" href="https://discord.gg/6hscsyf4Z" target="_blank" rel="noopener noreferrer" aria-label="Join my Discord or Squadron SEOUL &amp; HYNIX"><img src="/icon/Discord_Small.webp" alt="" width="22" height="22"><span>Join my Discord or Squadron SEOUL &amp; HYNIX</span><span class="member-count" id="discord-member-count" aria-live="polite">— / 256</span></a>
+      <a class="community-link" href="https://www.youtube.com/@Nari-d7g" target="_blank" rel="noopener noreferrer" aria-label="Visit Nari on YouTube"><img src="/icon/Youtube_Small.svg" alt="" width="22" height="22"><span>Supported YouTuber</span></a>
+    </div>
+    <nav class="footer-links" aria-label="Legal and privacy links"><a href="/privacy/">Privacy Policy</a><button type="button" data-consent-settings>Privacy &amp; cookie settings</button></nav>
+    <p class="consent-settings-status" data-consent-status role="status" aria-live="polite" hidden></p>
+    <p>© 2026 WarDevOps &amp; 부릉부릉. All Rights Reserved.</p>
+    <p>Unofficial fan project. Not affiliated with or endorsed by Gaijin Entertainment. War Thunder and related game materials belong to their respective rights holders.</p>
+  </footer>
+  <script type="module" src="/assets/js/blog-shell.js?v=20261207"></script>
+  <script type="module" src="/assets/js/blog-feed.js?v=20261207"></script>
+  <script type="module" src="/assets/js/consent-controls.js?v=20260828"></script>
+</body>
+</html>`;
 }
 
 async function generate() {
