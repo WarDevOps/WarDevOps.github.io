@@ -3,7 +3,7 @@ title: Darwin hill Tactical Summary
 date: 2026-12-07
 lang: en
 translation: darwin-hill
-summary: Darwin Hill’s opening favors one capture point for each team.
+summary: Darwin Hill has a strongly asymmetrical opening around its capture points...
 image: /img/Darwin%20Hill/scr_%20%2832%29.webp
 maps: [Darwin Hill]
 ---

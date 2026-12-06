@@ -101,7 +101,8 @@
     .discord-slidein-eyebrow { margin: 0 34px 8px 0; color: var(--accent); font-size: .67rem; font-weight: 850; letter-spacing: .12em; }
     .discord-slidein h2 { margin: 0 32px 8px 0; font-size: 1.05rem; line-height: 1.35; }
     .discord-slidein-copy { margin: 0 0 16px; color: #bac5c0; font-size: .86rem; line-height: 1.55; }
-    .discord-slidein-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 42px; padding: 0 15px; border-radius: 9px; background: #5865f2; color: white; font-size: .82rem; font-weight: 800; text-decoration: none; transition: filter .16s; }
+    .discord-slidein-cta { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 0 15px; border-radius: 9px; background: #5865f2; color: white; font-size: .82rem; font-weight: 800; text-decoration: none; transition: filter .16s; }
+    .discord-slidein-cta img { display: block; width: 18px; height: 18px; object-fit: contain; }
     .discord-slidein-cta:hover, .discord-slidein-cta:focus-visible { filter: brightness(1.12); }
     .discord-slidein-later { margin-left: 10px; padding: 8px 6px; border: 0; background: transparent; color: var(--muted); font-size: .78rem; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
     .discord-slidein-later:hover, .discord-slidein-later:focus-visible { color: var(--ink); }
