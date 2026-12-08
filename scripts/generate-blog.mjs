@@ -118,7 +118,7 @@ function shell(title, description, content) {
   <footer class="site-footer">
     <div class="footer-community">
       <a class="community-link" href="https://www.reddit.com/r/Warthunder/" target="_blank" rel="noopener noreferrer" aria-label="Visit r/Warthunder on Reddit"><img src="/icon/Reddit_Small.svg" alt="" width="22" height="22"><span>r/Warthunder</span></a>
-      <a class="community-link" href="https://discord.gg/6hscsyf4Z" target="_blank" rel="noopener noreferrer" aria-label="Join in the Discord"><img src="/icon/Discord_Small.webp" alt="" width="22" height="22"><span>Join in the Discord</span><span class="member-count" id="discord-member-count" aria-live="polite">— / 256</span></a>
+      <a class="community-link" href="https://discord.gg/6hscsyf4Z" target="_blank" rel="noopener noreferrer" aria-label="Join the Discord"><img src="/icon/Discord_Small.webp" alt="" width="22" height="22"><span>Join the Discord</span><span class="member-count" id="discord-member-count" aria-live="polite">— / 256</span></a>
       <a class="community-link" href="https://www.youtube.com/@Nari-d7g" target="_blank" rel="noopener noreferrer" aria-label="Visit Nari on YouTube"><img src="/icon/Youtube_Small.svg" alt="" width="22" height="22"><span>Supported YouTuber</span></a>
     </div>
     <nav class="footer-links" aria-label="Legal and privacy links"><a href="/privacy/">Privacy Policy</a><button type="button" data-consent-settings>Privacy &amp; cookie settings</button></nav>
