@@ -4,7 +4,7 @@ date: 2026-12-10
 lang: en
 translation: attica
 summary: The most important position on Attica is the high ground between the left-side spawn and point B.
-image: /img/Attica/Attica.webp
+image: /img/Attica/scr_%20(1).webp
 maps: [Attica]
 ---
 
@@ -19,3 +19,9 @@ If you manage to capture the enemy's side of the high ground, both enemy spawn a
 Point A can be captured, but the combination of exposed terrain and a low basin makes a direct breakthrough extremely difficult.
 
 Point C is easier to approach, but vehicles attempting to push the objective are vulnerable to fire from the surrounding high ground. Using smoke shells during a push toward C is strongly recommended.
+
+## Field Screenshots
+
+![Attica field screenshot 1](/img/Attica/scr_%20(1).webp)
+
+![Attica field screenshot 2](/img/Attica/scr_%20(2).webp)
