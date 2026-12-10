@@ -3444,5 +3444,5 @@ let vectorEditor = null;
       };
       closeButton.addEventListener("click", () => dismissFor(1));
       laterButton.addEventListener("click", () => dismissFor(1));
-      joinLink.addEventListener("click", () => dismissFor(30));
+      joinLink.addEventListener("click", () => dismissFor(2));
     }
