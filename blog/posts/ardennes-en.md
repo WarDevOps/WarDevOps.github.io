@@ -4,7 +4,7 @@ date: 2026-12-10
 lang: en
 translation: ardennes
 summary: The key area on Ardennes Domination 1 is the southeastern urban district rather than the central point B. Winning this sector opens a strong flanking...
-image: /img/Ardennes/Ardennes.webp
+image: /img/Ardennes/scr_%20(1).webp
 maps: [Ardennes]
 ---
 
@@ -35,3 +35,9 @@ Ardennes Conquest #1 shares only its visual theme with the standard Ardennes map
 [Open this position on the Ardennes map](https://wardevops.github.io/maps/ardennes/?mode=conquest-1)
 
 The eastern flank is not recommended, as long stretches offer no cover and leave vehicles fully exposed to enemy fire during the crossing. The western flank provides a comparatively safe alternative and is the preferred route for flanking maneuvers.
+
+## Field Screenshots
+
+![Ardennes field screenshot 1](/img/Ardennes/scr_%20(1).webp)
+
+![Ardennes field screenshot 2](/img/Ardennes/scr_%20(2).webp)
