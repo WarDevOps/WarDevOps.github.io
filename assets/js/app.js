@@ -3442,7 +3442,7 @@ let vectorEditor = null;
           // The dismissed popup stays hidden for this page view.
         }
       };
-      closeButton.addEventListener("click", () => dismissFor(7));
-      laterButton.addEventListener("click", () => dismissFor(7));
+      closeButton.addEventListener("click", () => dismissFor(1));
+      laterButton.addEventListener("click", () => dismissFor(1));
       joinLink.addEventListener("click", () => dismissFor(30));
     }
