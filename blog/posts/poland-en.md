@@ -4,7 +4,7 @@ date: 2026-12-10
 lang: en
 translation: poland
 summary: All three capture points on Poland are located within urban areas, and none of them are positioned especially close to either team's spawn. As a...
-image: /img/Poland/Poland.webp
+image: /img/Poland/Red.webp
 maps: [Poland]
 ---
 

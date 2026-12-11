@@ -47,6 +47,14 @@ const copy = {
 };
 const $ = selector => document.querySelector(selector);
 const table = $("#brc-table"), scroller = $("#brc-scroll"), search = $("#brc-search"), results = $("#brc-results"), popup = $("#brc-details");
+// Vehicles already marked isNew when Leopard 2A8 was added (2026-11-12).
+const pre2A8NewUnitIds = new Set([
+  "us_stingray_2", "germ_leopard_2a8", "ussr_btr_90_2004", "uk_olifant_optimering", "jp_bmp_3f",
+  "cn_zbd_04", "it_v_4_straussler", "it_lancia_flak38", "fr_prtl", "sw_pv_m39", "sw_leopard_2a8no",
+  "germ_panzerjager_panther_g2", "sw_patria_bmp_3", "ussr_bt_7_m_816", "fa_18d_late", "f_15ex",
+  "su_15tm", "fulmar_mk2", "firefly_mk1_thailand", "b_33_indonesia", "q_5d", "saab_jas39_pre_serie",
+  "f_15ia", "bf-109e-3_tl", "fw_190a_8_mistel", "fokker_d7", "spad_13", "aw_249_pre_serie",
+]);
 const armaments = createArmamentPanel({ panel: $("#brc-armaments"), popup, onLayout: positionPopup, onRatingChange: updateWeaponComparison });
 const state = { language: document.documentElement.lang === "ko" ? "ko" : "en", mode: "grb", units: [], byId: new Map(), categories: new Set(CATEGORIES), selected: null, hovered: null, focused: null, rangeOnly: false, catalog: null, loading: true, failed: false };
 const modeViews = Object.fromEntries(["grb", "arb"].map(mode => [mode, { selectedId: null, rangeOnly: false, query: "", top: 0, left: 0 }]));
@@ -100,7 +108,6 @@ function element(tag, className, text) {
 }
 
 function renderTable() {
-  const newUnitIds = new Set(state.catalog?.announcedVehicles?.units || []);
   state.hovered = null;
   state.focused = null;
   brQuery = parseBrQuery(search.value);
@@ -145,7 +152,7 @@ function renderTable() {
           if (unit.searchWeaponIds?.length) {
             button.append(element("small", "brc-search-br", `${t("weaponBr")} · ${number(unit.baseBr)} → ${number(unit.br)}`));
           }
-          button.classList.toggle("is-new", newUnitIds.has(unit.wikiId) || unit.isNew === true);
+          button.classList.toggle("is-new", unit.isNew === true && !pre2A8NewUnitIds.has(unit.wikiId));
           button.classList.toggle("has-variable-br", hasVariableBr(unit, state.mode));
           button.type = "button"; button.dataset.unit = unit.id;
           button.setAttribute("aria-pressed", String(state.selected?.id === unit.id));

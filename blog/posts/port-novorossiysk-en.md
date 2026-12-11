@@ -4,7 +4,7 @@ date: 2026-12-10
 lang: en
 translation: port-novorossiysk
 summary: Port Novorossiysk is a special Conquest-only map built almost entirely from flat urban terrain. The key area is not the capture point itself, but the...
-image: /img/Port%20Novorossiysk/Port%20Novorossiysk.webp
+image: /img/Port%20Novorossiysk/Conquest%20%232/Port%20Novorossiysk.webp
 maps: [Port Novorossiysk]
 ---
 

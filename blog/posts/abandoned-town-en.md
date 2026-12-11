@@ -17,9 +17,3 @@ Point A is located in the middle of a wide and exposed road, making it difficult
 The route toward point B contains several long corridors that provide strong sniping angles. However, as long as you avoid driving directly through the middle of the main roads, breaking through this area is relatively manageable.
 
 Point C is located inside an isolated basin. Once you enter the area, it can be difficult to return quickly to the rest of the battlefield. Because of this, vehicles fighting around C often have relatively little influence on the overall match, so priorit
-
-## Field Screenshots
-
-![Abandoned Town field screenshot 1](/img/Abandoned%20Town/scr_%20(1).webp)
-
-![Abandoned Town field screenshot 2](/img/Abandoned%20Town/scr_%20(2).webp)

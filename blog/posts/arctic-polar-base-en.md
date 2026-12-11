@@ -15,9 +15,3 @@ The most important area on Arctic Polar Base is the valley between points B and 
 The approach to point B crosses relatively open ground, but the surrounding area is enclosed by tall buildings and structures. Because of this, fast vehicles can make an aggressive early push and attempt to capture the point before the enemy establishes firing positions.
 
 A similar strategy can also be effective around point A, where early positioning by highly mobile vehicles can provide a significant advantage.
-
-## Field Screenshots
-
-![Arctic Polar Base field screenshot 1](/img/Arctic%20Polar%20Base/scr_%20(1).webp)
-
-![Arctic Polar Base field screenshot 2](/img/Arctic%20Polar%20Base/scr_%20(2).webp)

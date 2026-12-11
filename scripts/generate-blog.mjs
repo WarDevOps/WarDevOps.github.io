@@ -50,8 +50,8 @@ function parseFrontMatter(source, file) {
 function inline(text) {
   let value = esc(text);
   value = value.replace(/`([^`]+)`/g, "<code>$1</code>")
-    .replace(/!\[([^\]]*)\]\(([^\s)]+)(?:\s+\"([^\"]*)\")?\)/g, (_, alt, src, title = "") => `<img src="${safeUrl(src)}" alt="${alt}"${title ? ` title="${title}"` : ""} loading="lazy">`)
-    .replace(/\[([^\]]+)\]\(([^\s)]+)(?:\s+\"([^\"]*)\")?\)/g, (_, label, href, title = "") => `<a href="${safeUrl(href)}"${title ? ` title="${esc(title)}"` : ""}>${label}</a>`)
+    .replace(/!\[([^\]]*)\]\(((?:[^()\s]+|\([^()\s]*\))+)(?:\s+\"([^\"]*)\")?\)/g, (_, alt, src, title = "") => `<img src="${safeUrl(src)}" alt="${alt}"${title ? ` title="${title}"` : ""} loading="lazy">`)
+    .replace(/\[([^\]]+)\]\(((?:[^()\s]+|\([^()\s]*\))+)(?:\s+\"([^\"]*)\")?\)/g, (_, label, href, title = "") => `<a href="${safeUrl(href)}"${title ? ` title="${esc(title)}"` : ""}>${label}</a>`)
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/__(.+?)__/g, "<strong>$1</strong>")
     .replace(/\*(.+?)\*/g, "<em>$1</em>").replace(/_(.+?)_/g, "<em>$1</em>").replace(/~~(.+?)~~/g, "<del>$1</del>");
   return value;
@@ -98,6 +98,42 @@ function markdown(source) {
   flushParagraph(); closeList();
   if (code !== null) out.push(`<pre><code>${esc(code.join("\n"))}</code></pre>`);
   return out.join("\n");
+}
+
+async function validatePostImages(meta, body, filename) {
+  const imageSources = [meta.image];
+  for (const match of body.matchAll(/!\[[^\]]*\]\(((?:[^()\s]+|\([^()\s]*\))+)(?:\s+\"[^\"]*\")?\)/g)) {
+    imageSources.push(match[1]);
+  }
+
+  for (const source of imageSources) {
+    let url;
+    try {
+      url = new URL(source, "https://wardevops.github.io");
+    } catch {
+      throw new Error(`${filename}: invalid image URL: ${source}`);
+    }
+    if (url.origin !== "https://wardevops.github.io") continue;
+    let publicPath;
+    try {
+      publicPath = decodeURIComponent(url.pathname);
+    } catch {
+      throw new Error(`${filename}: invalid encoded image URL: ${source}`);
+    }
+    if (!publicPath.startsWith("/img/") && !publicPath.startsWith("/blog/images/")) {
+      throw new Error(`${filename}: local blog images must be under /img/ or /blog/images/: ${source}`);
+    }
+    const imagePath = path.resolve(ROOT, publicPath.slice(1));
+    const relativePath = path.relative(ROOT, imagePath);
+    if (relativePath.startsWith("..") || path.isAbsolute(relativePath)) {
+      throw new Error(`${filename}: image path escapes the site root: ${source}`);
+    }
+    try {
+      if (!(await fs.stat(imagePath)).isFile()) throw new Error();
+    } catch {
+      throw new Error(`${filename}: image file does not exist: ${source}`);
+    }
+  }
 }
 
 function shell(title, description, content) {
@@ -151,6 +187,7 @@ async function generate() {
   const posts = [];
   for (const name of files) {
     const { meta, body } = parseFrontMatter(await fs.readFile(path.join(POSTS, name), "utf8"), name);
+    await validatePostImages(meta, body, name);
     const slug = slugify(meta.translation);
     if (!slug) throw new Error(`${name}: translation must contain letters or numbers`);
     posts.push({ ...meta, slug, html: markdown(body) });

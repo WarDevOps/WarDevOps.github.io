@@ -17,9 +17,3 @@ If your team loses control of the mountain, holding point A becomes extremely di
 Most of the major flanking routes on this map pass through the stream. If no one is defending this area, enemy vehicles can use it to move around the map and launch surprise attacks against your team's flanks.
 
 However, the stream itself is located on low ground, which makes it very difficult to defend. Therefore, when defending, it is generally better to hold the mountainous terrain, while on the offensive, breaking through the stream is an effective way to open up flanking routes.
-
-## Field Screenshots
-
-![38th Parallel field screenshot 1](/img/38th%20Parallel/scr_%20(1).webp)
-
-![38th Parallel field screenshot 2](/img/38th%20Parallel/scr_%20(2).webp)

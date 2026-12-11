@@ -17,9 +17,3 @@ Points A and B occupy broad, exposed clearings within the city, making them diff
 A high-risk flanking maneuver is also possible along the eastern coastline, allowing fast vehicles to approach the enemy from an unexpected direction.
 
 The elevated highways are the key positions on Sun City. The overpass closest to your team provides a strong defensive line, control of the central overpass facilitates a breakthrough, and securing the overpass nearest the enemy enables direct pressure on their spawn.
-
-## Field Screenshots
-
-![Sun City field screenshot 1](/img/Sun%20City/scr_%20(1).webp)
-
-![Sun City field screenshot 2](/img/Sun%20City/scr_%20(2).webp)

@@ -4,7 +4,7 @@ date: 2026-12-10
 lang: en
 translation: mozdok
 summary: The decisive area on Mozdok is the high ground around point B. Controlling it gives strong influence over both A and C and can quickly create pressure...
-image: /img/Mozdok/Mozdok.webp
+image: /img/Mozdok/Red.webp
 maps: [Mozdok]
 ---
 

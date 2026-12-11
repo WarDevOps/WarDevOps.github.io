@@ -4,7 +4,7 @@ date: 2026-12-10
 lang: en
 translation: fields-of-poland
 summary: Fields of Poland is an expanded version of Poland. The northern half of the battlefield consists of open plains covered with dense vegetation, while...
-image: /img/Fields%20of%20Poland/Fields%20of%20Poland.webp
+image: /img/Fields%20of%20Poland/Red.webp
 maps: [Fields of Poland]
 ---
 

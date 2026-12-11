@@ -4,7 +4,7 @@ date: 2026-12-10
 lang: en
 translation: campania
 summary: Campania consists of point A, where large close-range battles frequently occur; point B, where capturing the objective too early can sometimes place...
-image: /img/Campania/Campania.webp
+image: /img/Campania/Red.webp
 maps: [Campania]
 ---
 

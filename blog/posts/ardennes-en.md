@@ -35,9 +35,3 @@ Ardennes Conquest #1 shares only its visual theme with the standard Ardennes map
 [Open this position on the Ardennes map](https://wardevops.github.io/maps/ardennes/?mode=conquest-1)
 
 The eastern flank is not recommended, as long stretches offer no cover and leave vehicles fully exposed to enemy fire during the crossing. The western flank provides a comparatively safe alternative and is the preferred route for flanking maneuvers.
-
-## Field Screenshots
-
-![Ardennes field screenshot 1](/img/Ardennes/scr_%20(1).webp)
-
-![Ardennes field screenshot 2](/img/Ardennes/scr_%20(2).webp)
