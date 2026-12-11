@@ -1,8 +1,8 @@
 {
   "source": "https://wiki.warthunder.com",
   "battleRatingMode": "RB",
-  "generatedAt": "2026-12-02T08:56:08Z",
-  "updatedAt": "2026-12-05",
+  "generatedAt": "2026-12-10T11:28:40Z",
+  "updatedAt": "2026-12-10",
   "categories": {
     "tank": {
       "source": "https://wiki.warthunder.com/ground",
@@ -36386,7 +36386,7 @@
         {
           "wikiId": "aw_249_pre_serie",
           "name": "AW249 Fenice",
-          "file": "pending-it-ah-249a.webp",
+          "file": "aw_249_pre_serie.webp",
           "countryCode": "IT",
           "country": "Italy",
           "rank": 7,
@@ -36405,7 +36405,7 @@
   "battleRatingSnapshot": {
     "status": "current",
     "source": "https://wiki.warthunder.com",
-    "checkedOn": "2026-12-05",
+    "checkedOn": "2026-12-10",
     "fields": {
       "tank.br": "Ground RB",
       "air.br": "Air RB",

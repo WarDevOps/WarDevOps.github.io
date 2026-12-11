@@ -1,21 +1,33 @@
 import { initDiscordMemberCount } from "./discord-stats.js";
 
 const languageButtons = [...document.querySelectorAll("[data-blog-language]")];
+const postLanguageButtons = [...document.querySelectorAll("[data-post-language]")];
 const themeButton = document.querySelector("[data-blog-theme]");
 const articles = [...document.querySelectorAll("[data-blog-lang]")];
-let language = new URLSearchParams(location.search).get("lang") === "ko" ? "ko" : "en";
+const availableLanguages = new Set(articles.map(article => article.dataset.blogLang));
+const requestedLanguage = new URLSearchParams(location.search).get("lang");
+let language = requestedLanguage && (!availableLanguages.size || availableLanguages.has(requestedLanguage))
+  ? requestedLanguage
+  : (availableLanguages.has("en") ? "en" : [...availableLanguages][0] || "en");
+let interfaceLanguage = language === "ko" ? "ko" : "en";
 let theme = "dark";
 
 function setLanguage(nextLanguage, updateHistory = true) {
-  if (!["en", "ko"].includes(nextLanguage)) return;
+  if (!/^[a-z]{2}(?:-[A-Z]{2})?$/.test(nextLanguage)) return;
   language = nextLanguage;
   languageButtons.forEach(button => {
-    button.setAttribute("aria-pressed", String(button.dataset.blogLanguage === language));
+    button.setAttribute("aria-pressed", String(button.dataset.blogLanguage === interfaceLanguage));
   });
 
   let selectedArticle = articles.find(article => article.dataset.blogLang === language);
   if (!selectedArticle && articles.length) selectedArticle = articles.find(article => article.dataset.blogLang === "en") || articles[0];
   articles.forEach(article => { article.hidden = article !== selectedArticle; });
+  postLanguageButtons.forEach(button => {
+    const active = button.dataset.postLanguage === selectedArticle?.dataset.blogLang;
+    button.classList.toggle("is-active", active);
+    if (active) button.setAttribute("aria-current", "page");
+    else button.removeAttribute("aria-current");
+  });
   document.documentElement.lang = language;
 
   if (selectedArticle) {
@@ -46,7 +58,10 @@ function setTheme(nextTheme) {
   }
 }
 
-languageButtons.forEach(button => button.addEventListener("click", () => setLanguage(button.dataset.blogLanguage)));
+languageButtons.forEach(button => button.addEventListener("click", () => {
+  interfaceLanguage = button.dataset.blogLanguage;
+  setLanguage(interfaceLanguage);
+}));
 themeButton?.addEventListener("click", () => setTheme(theme === "dark" ? "light" : "dark"));
 setLanguage(language, false);
 setTheme("dark");

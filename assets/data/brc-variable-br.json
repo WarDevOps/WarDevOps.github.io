@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "status": "current",
-  "source": "https://warthunder.com/en/game/changelog/current/1921",
-  "reviewedOn": "2026-12-05",
-  "notes": "Live custom BR thresholds checked through 2026-12-05. Live update 2.61.0.63 introduced no BRC-scoped changes. The December 4 Spectre 35 Dev Server lists upcoming custom BR changes; they remain unmerged until confirmed on the live server.",
+  "status": "includes-dev-server-proposals",
+  "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+  "reviewedOn": "2026-12-11",
+  "notes": "Live data plus official Dev Server proposals checked through 2026-12-11. Current Spectre 35 proposals for JAS39E and MiG-29/MiG-23 custom BR are reflected as Dev Server proposals; they may change before live release.",
   "additionalWeapons": {
     "mig-21_bison": [
       "w-cff6eb8beb4f77da"
@@ -530,12 +530,127 @@
           "w-7aad7ee52204461c": 13
         }
       }
+    },
+    "heli:aw_249_pre_serie": {
+      "grb": {
+        "base": 13.3,
+        "max": 13.7,
+        "penalties": {
+          "w-09dce8ab03f09ea6": 1,
+          "w-ba2ae136e2c9ef06": 1
+        }
+      }
+    },
+    "air:mig_29_9_12": {
+      "arb": {
+        "base": 12.3,
+        "max": 12.7,
+        "penalties": {
+          "w-9c0772354769dee3": 1
+        }
+      },
+      "grb": {
+        "base": 11.3,
+        "max": 11.7,
+        "penalties": {
+          "w-9c0772354769dee3": 1
+        }
+      }
+    },
+    "air:mig_29_9_12_germany": {
+      "arb": {
+        "base": 12.3,
+        "max": 12.7,
+        "penalties": {
+          "w-bfdd6f6f9e3d38d8": 1
+        }
+      },
+      "grb": {
+        "base": 11.3,
+        "max": 11.7,
+        "penalties": {
+          "w-bfdd6f6f9e3d38d8": 1
+        }
+      }
+    },
+    "air:mig_29_9_12g": {
+      "arb": {
+        "base": 12.3,
+        "max": 12.7,
+        "penalties": {
+          "w-bfdd6f6f9e3d38d8": 1
+        }
+      },
+      "grb": {
+        "base": 11.3,
+        "max": 11.7,
+        "penalties": {
+          "w-bfdd6f6f9e3d38d8": 1
+        }
+      }
+    },
+    "air:mig_29_9_12b_hungary": {
+      "arb": {
+        "base": 12.3,
+        "max": 12.7,
+        "penalties": {
+          "w-bfdd6f6f9e3d38d8": 1
+        }
+      },
+      "grb": {
+        "base": 11.3,
+        "max": 11.7,
+        "penalties": {
+          "w-bfdd6f6f9e3d38d8": 1
+        }
+      }
+    },
+    "air:mig_29_9_12_sniper": {
+      "arb": {
+        "base": 12.3,
+        "max": 13.0,
+        "penalties": {
+          "w-bfdd6f6f9e3d38d8": 1,
+          "w-8e765660e2d3b731": 2
+        }
+      },
+      "grb": {
+        "base": 11.3,
+        "max": 12.0,
+        "penalties": {
+          "w-bfdd6f6f9e3d38d8": 1,
+          "w-8e765660e2d3b731": 2
+        }
+      }
+    },
+    "air:mig_23mld": {
+      "arb": {
+        "base": 11.7,
+        "max": 12.0,
+        "penalties": {
+          "w-8e765660e2d3b731": 1
+        }
+      },
+      "grb": {
+        "base": 10.7,
+        "max": 11.0,
+        "penalties": {
+          "w-8e765660e2d3b731": 1
+        }
+      }
+    },
+    "air:saab_jas39e": {
+      "arb": {
+        "base": 15.0,
+        "max": 15.0,
+        "penalties": {}
+      }
     }
   },
   "applicability": {
-    "source": "https://warthunder.com/en/game/changelog/current/1921",
-    "checkedOn": "2026-12-05",
-    "notes": "Live applicability rechecked against official update notes through 2026-12-05; no additions or mode changes found. Spectre 35 Dev Server changes remain pending live release.",
+    "source": "https://warthunder.com/en/game/changelog/current/1927",
+    "checkedOn": "2026-12-10",
+    "notes": "Live applicability checked against Update 2.61.0.67 on 2026-12-10. Wiki shows AW249 Fenice dynamic RB and two weapon modifications with a +0.3 rating delta. Spectre 35 Dev Server changes remain pending live release.",
     "units": {
       "air:j_22m1a": [
         "arb",
@@ -668,7 +783,60 @@
       "air:yak_130_early": [
         "arb",
         "grb"
+      ],
+      "heli:aw_249_pre_serie": [
+        "grb"
+      ],
+      "air:mig_29_9_12": [
+        "arb",
+        "grb"
+      ],
+      "air:mig_29_9_12_germany": [
+        "arb",
+        "grb"
+      ],
+      "air:mig_29_9_12g": [
+        "arb",
+        "grb"
+      ],
+      "air:mig_29_9_12b_hungary": [
+        "arb",
+        "grb"
+      ],
+      "air:mig_29_9_12_sniper": [
+        "arb",
+        "grb"
+      ],
+      "air:mig_23mld": [
+        "arb",
+        "grb"
+      ],
+      "air:saab_jas39e": [
+        "arb"
       ]
     }
+  },
+  "devServerProposal": {
+    "status": "proposed",
+    "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+    "checkedOn": "2026-12-11",
+    "note": "Spectre 35 Dev Server custom BR values; proposals, not live values.",
+    "deferred": [
+      {
+        "vehicle": "JAS39E",
+        "change": "RB 98 weapon and modification",
+        "reason": "Official Dev Server confirms the addition, but the Wiki has not published current weapon details/guidance for BRC yet."
+      },
+      {
+        "vehicle": "T-80BV-RM",
+        "change": "New Dev Server ground vehicle",
+        "reason": "No verified Wiki RB BR found yet."
+      },
+      {
+        "vehicle": "MMPM",
+        "change": "New Dev Server ground vehicle",
+        "reason": "No verified Wiki RB BR found yet."
+      }
+    ]
   }
 }

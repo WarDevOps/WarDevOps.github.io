@@ -7462,10 +7462,19 @@
         "w-370e7bd948caa6c8",
         "w-5fe4626aae9e229c",
         "w-6b3ce7ad26f30107",
+        "w-8e765660e2d3b731",
         "w-a923fba9ef69e1bf",
         "w-c9f512317c59edb7",
         "w-cf6db52fecf8a93a"
-      ]
+      ],
+      "devServerAdditions": {
+        "status": "proposed",
+        "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+        "checkedOn": "2026-12-11",
+        "weapons": [
+          "w-8e765660e2d3b731"
+        ]
+      }
     },
     "mig_25pd": {
       "status": "verified",
@@ -7532,10 +7541,19 @@
       "status": "verified",
       "weapons": [
         "w-14f558e875a18cd3",
+        "w-8e765660e2d3b731",
         "w-a27854a0338f01dd",
         "w-bfdd6f6f9e3d38d8",
         "w-facdd7439aab0dc0"
-      ]
+      ],
+      "devServerAdditions": {
+        "status": "proposed",
+        "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+        "checkedOn": "2026-12-11",
+        "weapons": [
+          "w-8e765660e2d3b731"
+        ]
+      }
     },
     "mig_29_9_12b_hungary": {
       "status": "verified",
@@ -10346,5 +10364,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-11"
 }

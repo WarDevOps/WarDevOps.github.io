@@ -107,7 +107,7 @@ if (feed) {
   }, { passive: true });
 
   window.addEventListener("maptactic:languagechange", event => {
-    if (["en", "ko"].includes(event.detail?.language)) {
+    if (/^[a-z]{2}(?:-[A-Z]{2})?$/.test(event.detail?.language || "")) {
       language = event.detail.language;
       if (allPosts.length) resetForLanguage();
     }

@@ -8,6 +8,19 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const POSTS = path.join(ROOT, "blog", "posts");
 const OUT = path.join(ROOT, "blog");
 const SITEMAP = path.join(ROOT, "sitemap-v3.xml");
+const BLOG_LANGUAGES = Object.freeze({
+  en: { code: "EN", name: "English", flag: "us" },
+  ko: { code: "KR", name: "한국어", flag: "kr" },
+  "zh-CN": { code: "CN", name: "简体中文", flag: "cn" },
+  ja: { code: "JP", name: "日本語", flag: "jp" },
+  de: { code: "DE", name: "Deutsch", flag: "de" },
+  fr: { code: "FR", name: "Français", flag: "fr" },
+  he: { code: "HE", name: "עברית", flag: "il" },
+  it: { code: "IT", name: "Italiano", flag: "it" },
+  ru: { code: "RU", name: "Русский", flag: "ru" },
+  sv: { code: "SV", name: "Svenska", flag: "se" },
+  "en-GB": { code: "EN-GB", name: "English (UK)", flag: "uk" }
+});
 
 const esc = value => String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/\"/g, "&quot;").replace(/'/g, "&#39;");
 const slugify = value => String(value).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -29,7 +42,7 @@ function parseFrontMatter(source, file) {
     if (typeof meta[key] !== "string" || !meta[key]) throw new Error(`${file}: missing ${key} in front matter`);
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(meta.date)) throw new Error(`${file}: date must use YYYY-MM-DD`);
-  if (!["en", "ko"].includes(meta.lang)) throw new Error(`${file}: lang must be en or ko`);
+  if (!Object.hasOwn(BLOG_LANGUAGES, meta.lang)) throw new Error(`${file}: unsupported lang '${meta.lang}'. Supported codes: ${Object.keys(BLOG_LANGUAGES).join(", ")}`);
   meta.maps = Array.isArray(meta.maps) ? meta.maps : [];
   return { meta, body: match[2] };
 }
@@ -160,8 +173,11 @@ async function generate() {
     const translations = posts.filter(other => other.slug === slug);
     const defaultTranslation = translations.find(post => post.lang === "en") || translations[0];
     const content = translations.map(post => {
-      const links = translations.map(other => `<a lang="${other.lang}" href="/blog/${encodeURIComponent(slug)}/?lang=${other.lang}">${other.lang.toUpperCase()}</a>`).join(" · ");
-      return `<article class="blog-article" data-blog-translation="${esc(slug)}" data-blog-lang="${esc(post.lang)}"${post.lang === defaultTranslation.lang ? "" : " hidden"}><a class="blog-back" href="/blog/">← Blog</a><p class="blog-date"><time datetime="${esc(post.date)}">${esc(post.date)}</time> · ${links}</p><h1>${esc(post.title)}</h1><p class="blog-summary">${esc(post.summary)}</p><img class="blog-cover" src="${esc(post.image)}" alt=""><div class="blog-prose">${post.html}</div></article>`;
+      const links = translations.map(other => {
+        const language = BLOG_LANGUAGES[other.lang];
+        return `<a class="blog-language-option${other.lang === defaultTranslation.lang ? " is-active" : ""}" data-post-language="${esc(other.lang)}" lang="${esc(other.lang)}" href="/blog/${encodeURIComponent(slug)}/?lang=${encodeURIComponent(other.lang)}" title="${esc(language.name)} version" aria-label="${esc(language.name)} version"${other.lang === defaultTranslation.lang ? ' aria-current="page"' : ""}><img src="/icon/flag-${language.flag}.svg" alt="" width="21" height="14" loading="lazy"><span>${esc(language.code)}</span></a>`;
+      }).join("");
+      return `<article class="blog-article" data-blog-translation="${esc(slug)}" data-blog-lang="${esc(post.lang)}" lang="${esc(post.lang)}"${post.lang === defaultTranslation.lang ? "" : " hidden"}><a class="blog-back" href="/blog/">← Blog</a><div class="blog-article-meta"><time datetime="${esc(post.date)}">${esc(post.date)}</time><nav class="blog-language-picker" aria-label="Available post languages">${links}</nav></div><h1>${esc(post.title)}</h1><p class="blog-summary">${esc(post.summary)}</p><img class="blog-cover" src="${esc(post.image)}" alt=""><div class="blog-prose">${post.html}</div></article>`;
     }).join("\n");
     const folder = path.join(OUT, slug);
     await fs.mkdir(folder, { recursive: true });
