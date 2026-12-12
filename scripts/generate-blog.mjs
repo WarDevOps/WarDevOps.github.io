@@ -135,15 +135,32 @@ async function validatePostImages(meta, body, filename) {
   }
 }
 
-function shell(title, description, content, slug = "") {
+function searchTitle(post) {
+  if (!post.maps.length) return post.title;
+  const name = post.title.replace(/\s*(?:Tactical Summary|전술 요약|택티컬 서머리|战术摘要|戦術概要|戦術サマリー)$/i, "").trim();
+  if (!name || name === post.title) return post.title;
+  switch (post.lang) {
+    case "en": return `War Thunder ${post.maps.length === 1 ? post.maps[0] : name} Map Guide & Tactics`;
+    case "ko": return `워썬더 ${name} 맵 공략 및 전술 가이드`;
+    case "zh-CN": return `战争雷霆 ${name} 地图攻略与战术指南`;
+    case "ja": return `War Thunder ${name} マップ攻略・戦術ガイド`;
+    default: return post.title;
+  }
+}
+
+function shell(title, description, content, page, translations = []) {
+  const alternate = (lang, url) => `<link rel="alternate" hreflang="${lang}" href="https://wardevops.github.io${url}">`;
+  const variants = translations.map(post => alternate(post.lang, post.url));
+  if (translations.length) variants.push(alternate("x-default", translations[0].url));
   return `<!doctype html>
-<html lang="en">
+<html lang="${page?.lang || "en"}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#111719">
   <meta name="description" content="${esc(description)}">
-  <link rel="canonical" href="https://wardevops.github.io/blog/${slug ? encodeURIComponent(slug) + "/" : ""}">
+  <link rel="canonical" href="https://wardevops.github.io${page?.url || "/blog/"}">
+  ${variants.join("\n  ")}
   <title>${esc(title)} | WarDevOps Blog</title>
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/blog.css">
@@ -175,8 +192,8 @@ function shell(title, description, content, slug = "") {
     <p>© 2026 WarDevOps &amp; 부릉부릉. All Rights Reserved.</p>
     <p>Unofficial fan project. Not affiliated with or endorsed by Gaijin Entertainment. War Thunder and related game materials belong to their respective rights holders.</p>
   </footer>
-  <script type="module" src="/assets/js/blog-shell.js?v=20261207"></script>
-  <script type="module" src="/assets/js/blog-feed.js?v=20261207"></script>
+  <script type="module" src="/assets/js/blog-shell.js?v=20261212"></script>
+  <script type="module" src="/assets/js/blog-feed.js?v=20261212"></script>
   <script type="module" src="/assets/js/consent-controls.js?v=20260828"></script>
 </body>
 </html>`;
@@ -195,9 +212,21 @@ async function generate() {
   const keys = new Set();
   for (const post of posts) { const key = `${post.slug}:${post.lang}`; if (keys.has(key)) throw new Error(`Duplicate translation: ${key}`); keys.add(key); }
   posts.sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+  const groups = new Map();
+  const languages = Object.keys(BLOG_LANGUAGES);
+  for (const post of posts) {
+    if (!groups.has(post.slug)) groups.set(post.slug, []);
+    groups.get(post.slug).push(post);
+  }
+  for (const translations of groups.values()) {
+    translations.sort((a, b) => languages.indexOf(a.lang) - languages.indexOf(b.lang));
+    translations.forEach((post, index) => {
+      post.url = `/blog/${post.slug}/${index === 0 ? "" : post.lang.toLowerCase() + "/"}`;
+    });
+  }
   const publicPosts = posts.map(({ html, ...post }) => post);
   await fs.mkdir(OUT, { recursive: true });
-  const activeSlugs = new Set(posts.map(post => post.slug));
+  const activeSlugs = new Set(groups.keys());
   for (const entry of await fs.readdir(OUT, { withFileTypes: true })) {
     if (entry.isDirectory() && !["posts", "images"].includes(entry.name) && !activeSlugs.has(entry.name)) {
       await fs.rm(path.join(OUT, entry.name), { recursive: true, force: true });
@@ -206,19 +235,18 @@ async function generate() {
   await fs.writeFile(path.join(OUT, "posts.json"), `${JSON.stringify(publicPosts, null, 2)}\n`);
   const feed = `<section class="blog-feed" id="blog-feed" aria-labelledby="blog-feed-title"><h1 id="blog-feed-title" data-blog-feed-title>Latest Posts</h1><div class="blog-feed-list" data-blog-feed-list role="list"></div><div class="blog-feed-sentinel" data-blog-feed-sentinel aria-hidden="true"></div><p class="blog-feed-status" data-blog-feed-status role="status" aria-live="polite" hidden></p></section>`;
   await fs.writeFile(path.join(OUT, "index.html"), shell("Blog", "WarDevOps map tactics and field notes.", feed));
-  for (const slug of new Set(posts.map(post => post.slug))) {
-    const translations = posts.filter(other => other.slug === slug);
-    const defaultTranslation = translations.find(post => post.lang === "en") || translations[0];
-    const content = translations.map(post => {
+  for (const translations of groups.values()) {
+    for (const post of translations) {
+      const slug = post.slug;
       const links = translations.map(other => {
         const language = BLOG_LANGUAGES[other.lang];
-        return `<a class="blog-language-option${other.lang === defaultTranslation.lang ? " is-active" : ""}" data-post-language="${esc(other.lang)}" lang="${esc(other.lang)}" href="/blog/${encodeURIComponent(slug)}/?lang=${encodeURIComponent(other.lang)}" title="${esc(language.name)} version" aria-label="${esc(language.name)} version"${other.lang === defaultTranslation.lang ? ' aria-current="page"' : ""}><img src="/icon/flag-${language.flag}.svg" alt="" width="21" height="14" loading="lazy"><span>${esc(language.code)}</span></a>`;
+        return `<a class="blog-language-option${other.lang === post.lang ? " is-active" : ""}" data-post-language="${esc(other.lang)}" lang="${esc(other.lang)}" href="${other.url}" title="${esc(language.name)} version" aria-label="${esc(language.name)} version"${other.lang === post.lang ? ' aria-current="page"' : ""}><img src="/icon/flag-${language.flag}.svg" alt="" width="21" height="14" loading="lazy"><span>${esc(language.code)}</span></a>`;
       }).join("");
-      return `<article class="blog-article" data-blog-translation="${esc(slug)}" data-blog-lang="${esc(post.lang)}" lang="${esc(post.lang)}"${post.lang === defaultTranslation.lang ? "" : " hidden"}><a class="blog-back" href="/blog/">← Blog</a><div class="blog-article-meta"><time datetime="${esc(post.date)}">${esc(post.date)}</time><nav class="blog-language-picker" aria-label="Available post languages">${links}</nav></div><h1>${esc(post.title)}</h1><p class="blog-summary">${esc(post.summary)}</p><img class="blog-cover" src="${esc(post.image)}" alt=""><div class="blog-prose">${post.html}</div></article>`;
-    }).join("\n");
-    const folder = path.join(OUT, slug);
-    await fs.mkdir(folder, { recursive: true });
-    await fs.writeFile(path.join(folder, "index.html"), shell(defaultTranslation.title, defaultTranslation.summary, content, slug));
+      const content = `<article class="blog-article" data-blog-translation="${esc(slug)}" data-blog-lang="${esc(post.lang)}" lang="${esc(post.lang)}"><a class="blog-back" href="/blog/">← Blog</a><div class="blog-article-meta"><time datetime="${esc(post.date)}">${esc(post.date)}</time><nav class="blog-language-picker" aria-label="Available post languages">${links}</nav></div><h1>${esc(post.title)}</h1><p class="blog-summary">${esc(post.summary)}</p><img class="blog-cover" src="${esc(post.image)}" alt=""><div class="blog-prose">${post.html}</div></article>`;
+      const folder = path.join(ROOT, post.url);
+      await fs.mkdir(folder, { recursive: true });
+      await fs.writeFile(path.join(folder, "index.html"), shell(searchTitle(post), post.summary, content, post, translations));
+    }
   }
   console.log(`Generated blog pages for ${posts.length} translations.`);
 }

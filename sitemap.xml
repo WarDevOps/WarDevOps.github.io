@@ -30,11 +30,11 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/alaska/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-10-04</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/american-desert/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-12</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/aral-sea/</loc>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/darwin-hill/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-10-27</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/eastern-europe/</loc>
@@ -114,7 +114,7 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/flanders/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-09-29</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/frozen-pass/</loc>
@@ -126,7 +126,7 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/golden-quarry/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-03</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/iberian-castle/</loc>
@@ -162,7 +162,7 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/normandy/</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2026-11-07</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/north-holland/</loc>
@@ -210,7 +210,7 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/sun-city/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-10-27</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/surroundings-of-volokolamsk/</loc>
@@ -230,7 +230,7 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/vietnam/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-07</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/volokolamsk/</loc>
@@ -247,147 +247,588 @@
     <loc>https://wardevops.github.io/blog/38th-parallel/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/38th-parallel/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/38th-parallel/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/38th-parallel/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/abandoned-factory/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/abandoned-factory/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/abandoned-factory/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/abandoned-factory/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/abandoned-town/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/abandoned-town/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/abandoned-town/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/abandoned-town/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/advance-to-the-rhine/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/advance-to-the-rhine/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/advance-to-the-rhine/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/advance-to-the-rhine/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/alaska/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/alaska/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/alaska/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/alaska/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/american-desert/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/american-desert/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/american-desert/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/american-desert/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/aral-sea/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/aral-sea/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/aral-sea/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/aral-sea/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/arctic-pier/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/arctic-pier/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/arctic-pier/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/arctic-pier/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/arctic-polar-base/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/arctic-polar-base/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/arctic-polar-base/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/arctic-polar-base/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/ardennes/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/ardennes/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/ardennes/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/ardennes/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/attica/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/attica/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/attica/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/attica/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/battle-of-hurtgen-forest/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/battle-of-hurtgen-forest/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/battle-of-hurtgen-forest/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/battle-of-hurtgen-forest/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/breslau/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/breslau/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/breslau/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/breslau/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/campania/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/campania/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/campania/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/campania/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/cargo-port/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/cargo-port/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/cargo-port/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/cargo-port/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/carpathians/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/carpathians/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/carpathians/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/carpathians/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/darwin-hill/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/darwin-hill/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/darwin-hill/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/darwin-hill/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/eastern-europe/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/eastern-europe/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/eastern-europe/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/eastern-europe/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/european-province/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/european-province/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/european-province/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/european-province/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/fields-of-normandy/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/fields-of-normandy/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/fields-of-normandy/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/fields-of-normandy/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/fields-of-poland/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/fields-of-poland/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/fields-of-poland/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/fields-of-poland/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/finland/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/finland/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/finland/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/finland/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/fire-arc/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/fire-arc/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/fire-arc/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/fire-arc/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/flanders/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/flanders/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/flanders/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/flanders/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/fulda/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/fulda/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/fulda/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/fulda/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/golden-quarry/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/golden-quarry/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/golden-quarry/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/golden-quarry/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/iberian-castle/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/iberian-castle/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/iberian-castle/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/iberian-castle/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/japan/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/japan/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/japan/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/japan/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/maginot-line/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/maginot-line/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/maginot-line/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/maginot-line/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/middle-east/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/middle-east/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/middle-east/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/middle-east/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/mozdok/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/mozdok/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/mozdok/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/mozdok/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/normandy/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/normandy/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/normandy/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/normandy/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/north-holland/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/north-holland/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/north-holland/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/north-holland/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/poland/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/poland/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/poland/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/poland/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/port-novorossiysk/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/port-novorossiysk/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/port-novorossiysk/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/port-novorossiysk/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/pradesh/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/pradesh/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/pradesh/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/pradesh/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/red-desert/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/red-desert/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/red-desert/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/red-desert/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/sands-of-sinai/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/sands-of-sinai/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/sands-of-sinai/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/sands-of-sinai/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/second-battle-of-el-alamein/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/second-battle-of-el-alamein/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/second-battle-of-el-alamein/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/second-battle-of-el-alamein/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/seversk-13/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/seversk-13/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/seversk-13/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/seversk-13/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/sinai/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/sinai/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/sinai/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/sinai/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/spaceport/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/spaceport/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/spaceport/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/spaceport/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/sun-city/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/sun-city/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/sun-city/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/sun-city/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/surroundings-of-volokolamsk/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/surroundings-of-volokolamsk/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/surroundings-of-volokolamsk/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/surroundings-of-volokolamsk/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/sweden/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/sweden/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/sweden/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/sweden/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/test-site-2271/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/test-site-2271/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/test-site-2271/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/test-site-2271/zh-cn/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/tunisia/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/tunisia/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/tunisia/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/tunisia/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/vietnam/</loc>
   </url>
   <url>
+    <loc>https://wardevops.github.io/blog/vietnam/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/vietnam/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/vietnam/zh-cn/</loc>
+  </url>
+  <url>
     <loc>https://wardevops.github.io/blog/white-rock-fortress/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/white-rock-fortress/ja/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/white-rock-fortress/ko/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/white-rock-fortress/zh-cn/</loc>
   </url>
 </urlset>

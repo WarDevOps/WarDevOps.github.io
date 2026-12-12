@@ -13,7 +13,7 @@ if (preview && summary) {
 
     const link = document.createElement("a");
     link.className = "map-blog-card";
-    link.href = `/blog/${encodeURIComponent(post.slug)}/?lang=${post.lang}`;
+    link.href = post.url;
     const image = document.createElement("img");
     image.src = post.image;
     image.alt = "";

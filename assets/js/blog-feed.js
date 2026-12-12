@@ -30,7 +30,7 @@ if (feed) {
   function makeCard(post) {
     const card = document.createElement("a");
     card.className = "blog-feed-card";
-    card.href = `/blog/${encodeURIComponent(post.slug)}/?lang=${encodeURIComponent(post.lang || "en")}`;
+    card.href = post.url;
     card.setAttribute("role", "listitem");
 
     const image = document.createElement("img");

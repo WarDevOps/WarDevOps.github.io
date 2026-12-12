@@ -3,42 +3,31 @@ import { initDiscordMemberCount } from "./discord-stats.js";
 const languageButtons = [...document.querySelectorAll("[data-blog-language]")];
 const postLanguageButtons = [...document.querySelectorAll("[data-post-language]")];
 const themeButton = document.querySelector("[data-blog-theme]");
-const articles = [...document.querySelectorAll("[data-blog-lang]")];
-const availableLanguages = new Set(articles.map(article => article.dataset.blogLang));
-const requestedLanguage = new URLSearchParams(location.search).get("lang");
-let language = requestedLanguage && (!availableLanguages.size || availableLanguages.has(requestedLanguage))
-  ? requestedLanguage
-  : (availableLanguages.has("en") ? "en" : [...availableLanguages][0] || "en");
-let interfaceLanguage = language === "ko" ? "ko" : "en";
+const article = document.querySelector("[data-blog-lang]");
+const params = new URLSearchParams(location.search);
+const requested = params.get("lang");
+const translation = lang => postLanguageButtons.find(link => link.dataset.postLanguage === lang);
 let theme = "dark";
 
-function setLanguage(nextLanguage, updateHistory = true) {
-  if (!/^[a-z]{2}(?:-[A-Z]{2})?$/.test(nextLanguage)) return;
-  language = nextLanguage;
-  languageButtons.forEach(button => {
-    button.setAttribute("aria-pressed", String(button.dataset.blogLanguage === interfaceLanguage));
-  });
+if (article && requested) {
+  const target = new URL(translation(requested)?.href || location.href);
+  params.delete("lang");
+  target.search = params.toString();
+  target.hash = location.hash;
+  location.replace(target);
+}
 
-  let selectedArticle = articles.find(article => article.dataset.blogLang === language);
-  if (!selectedArticle && articles.length) selectedArticle = articles.find(article => article.dataset.blogLang === "en") || articles[0];
-  articles.forEach(article => { article.hidden = article !== selectedArticle; });
-  postLanguageButtons.forEach(button => {
-    const active = button.dataset.postLanguage === selectedArticle?.dataset.blogLang;
-    button.classList.toggle("is-active", active);
-    if (active) button.setAttribute("aria-current", "page");
-    else button.removeAttribute("aria-current");
+function setLanguage(language) {
+  if (article && article.dataset.blogLang !== language) {
+    const target = translation(language);
+    if (target) location.assign(target.href);
+    return;
+  }
+  languageButtons.forEach(button => {
+    button.setAttribute("aria-pressed", String(button.dataset.blogLanguage === (language === "ko" ? "ko" : "en")));
   });
   document.documentElement.lang = language;
-
-  if (selectedArticle) {
-    const title = selectedArticle.querySelector("h1")?.textContent;
-    const summary = selectedArticle.querySelector(".blog-summary")?.textContent;
-    if (title) document.title = `${title} | WarDevOps Blog`;
-    if (summary) document.querySelector('meta[name="description"]')?.setAttribute("content", summary);
-  }
-
-  if (updateHistory) {
-    const params = new URLSearchParams(location.search);
+  if (!article && params.get("lang") !== language && (requested || language !== "en" || params.has("lang"))) {
     params.set("lang", language);
     history.replaceState(null, "", `${location.pathname}?${params}${location.hash}`);
   }
@@ -59,10 +48,9 @@ function setTheme(nextTheme) {
 }
 
 languageButtons.forEach(button => button.addEventListener("click", () => {
-  interfaceLanguage = button.dataset.blogLanguage;
-  setLanguage(interfaceLanguage);
+  setLanguage(button.dataset.blogLanguage);
 }));
 themeButton?.addEventListener("click", () => setTheme(theme === "dark" ? "light" : "dark"));
-setLanguage(language, false);
+setLanguage(article?.dataset.blogLang || (requested === "ko" ? "ko" : "en"));
 setTheme("dark");
 initDiscordMemberCount();

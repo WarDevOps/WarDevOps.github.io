@@ -16,7 +16,7 @@ def main():
     routes = [("", None), ("tier-list/", None), ("brc/", None), ("privacy/", None)]
     routes.extend((f"maps/{item['slug']}/", item.get("updated")) for item in maps)
     routes.append(("blog/", None))
-    routes.extend((f"blog/{slug}/", None) for slug in sorted({post["slug"] for post in posts}))
+    routes.extend((url.removeprefix("/"), None) for url in sorted(post["url"] for post in posts))
 
     root = ET.Element("urlset", xmlns=NS)
     seen = set()
