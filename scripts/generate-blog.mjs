@@ -7,7 +7,6 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const POSTS = path.join(ROOT, "blog", "posts");
 const OUT = path.join(ROOT, "blog");
-const SITEMAP = path.join(ROOT, "sitemap-v3.xml");
 const BLOG_LANGUAGES = Object.freeze({
   en: { code: "EN", name: "English", flag: "us" },
   ko: { code: "KR", name: "한국어", flag: "kr" },
@@ -136,7 +135,7 @@ async function validatePostImages(meta, body, filename) {
   }
 }
 
-function shell(title, description, content) {
+function shell(title, description, content, slug = "") {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -144,6 +143,7 @@ function shell(title, description, content) {
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#111719">
   <meta name="description" content="${esc(description)}">
+  <link rel="canonical" href="https://wardevops.github.io/blog/${slug ? encodeURIComponent(slug) + "/" : ""}">
   <title>${esc(title)} | WarDevOps Blog</title>
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/assets/css/blog.css">
@@ -218,12 +218,8 @@ async function generate() {
     }).join("\n");
     const folder = path.join(OUT, slug);
     await fs.mkdir(folder, { recursive: true });
-    await fs.writeFile(path.join(folder, "index.html"), shell(defaultTranslation.title, defaultTranslation.summary, content));
+    await fs.writeFile(path.join(folder, "index.html"), shell(defaultTranslation.title, defaultTranslation.summary, content, slug));
   }
-  const file = await fs.readFile(SITEMAP, "utf8");
-  const withoutBlog = file.replace(/\s*<url>\s*<loc>https:\/\/wardevops\.github\.io\/blog(?:\/[^<]*)?\/?<\/loc>[\s\S]*?<\/url>/g, "");
-  const entries = [`https://wardevops.github.io/blog/`, ...new Set(posts.map(post => `https://wardevops.github.io/blog/${encodeURIComponent(post.slug)}/`))].map(url => `  <url>\n    <loc>${url}</loc>\n  </url>`).join("\n");
-  await fs.writeFile(SITEMAP, withoutBlog.replace("</urlset>", `${entries}\n</urlset>`));
   console.log(`Generated blog pages for ${posts.length} translations.`);
 }
 

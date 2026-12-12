@@ -14,8 +14,6 @@ const MAP_LAYOUT_PATH = path.join(REPO_ROOT, "assets", "data", "maptactic.json")
 const OUTPUT_PATH = path.join(REPO_ROOT, "assets", "data", "map-catalog.json");
 const ROOT_PAGE_PATH = path.join(REPO_ROOT, "index.html");
 const MAP_ROUTE_ROOT = path.join(REPO_ROOT, "maps");
-const SITEMAP_V3_PATH = path.join(REPO_ROOT, "sitemap-v3.xml");
-const ROBOTS_PATH = path.join(REPO_ROOT, "robots.txt");
 const VARIATION_FOLDER_PATTERN = /^(domination|conquest|battle)\s*#(\d+)$/i;
 const MODE_ORDER = Object.freeze({ domination: 0, conquest: 1, battle: 2 });
 const MAP_UPDATED_AT_PATTERN = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,3})?Z$/;
@@ -482,21 +480,6 @@ export function renderMapRoutePage(rootPage, map) {
   return page;
 }
 
-function renderSitemap(maps) {
-  const staticRoutes = [
-    { url: "https://wardevops.github.io/", updated: "2026-08-28" },
-    { url: "https://wardevops.github.io/tier-list/", updated: "2026-09-22" },
-    { url: "https://wardevops.github.io/brc/", updated: "2026-10-24" },
-    { url: "https://wardevops.github.io/privacy/", updated: "2026-08-28" }
-  ];
-  const routes = [...staticRoutes, ...maps.map(map => ({
-    url: `https://wardevops.github.io/maps/${map.slug}/`,
-    updated: map.updated
-  }))];
-  const entries = routes.map(route => `  <url>\n    <loc>${route.url}</loc>\n    <lastmod>${route.updated}</lastmod>\n  </url>`).join("\n");
-  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries}\n</urlset>\n`;
-}
-
 async function writeSiteArtifacts(payload) {
   const rootPage = await fs.readFile(ROOT_PAGE_PATH, "utf8");
   for (const map of payload.maps) {
@@ -504,18 +487,7 @@ async function writeSiteArtifacts(payload) {
     await fs.mkdir(routeFolder, { recursive: true });
     await fs.writeFile(path.join(routeFolder, "index.html"), renderMapRoutePage(rootPage, map), "utf8");
   }
-  const sitemap = renderSitemap(payload.maps);
-  for (const sitemapPath of [SITEMAP_V3_PATH]) {
-    let currentSitemap = "";
-    try {
-      currentSitemap = await fs.readFile(sitemapPath, "utf8");
-    } catch (error) {
-      if (error?.code !== "ENOENT") throw error;
-    }
-    if (currentSitemap !== sitemap) await fs.writeFile(sitemapPath, sitemap, "utf8");
-  }
-  await fs.writeFile(ROBOTS_PATH, "User-agent: *\nAllow: /\n\nSitemap: https://wardevops.github.io/sitemap-v3.xml\n", "utf8");
-  console.log(`Generated ${payload.maps.length} map routes and sitemap-v3.xml.`);
+  console.log(`Generated ${payload.maps.length} map routes.`);
 }
 
 async function generate() {

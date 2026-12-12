@@ -1,20 +1,16 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://wardevops.github.io/</loc>
-    <lastmod>2026-08-28</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/tier-list/</loc>
-    <lastmod>2026-09-22</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/brc/</loc>
-    <lastmod>2026-10-24</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/privacy/</loc>
-    <lastmod>2026-08-28</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/38th-parallel/</loc>
@@ -34,11 +30,11 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/alaska/</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/american-desert/</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-16</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/aral-sea/</loc>
@@ -90,7 +86,7 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/darwin-hill/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/eastern-europe/</loc>
@@ -118,7 +114,7 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/flanders/</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/frozen-pass/</loc>
@@ -130,7 +126,7 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/golden-quarry/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-25</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/iberian-castle/</loc>
@@ -166,7 +162,7 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/normandy/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-25</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/north-holland/</loc>
@@ -214,7 +210,7 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/sun-city/</loc>
-    <lastmod>2026-10-27</lastmod>
+    <lastmod>2026-11-12</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/surroundings-of-volokolamsk/</loc>
@@ -234,7 +230,7 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/vietnam/</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-11-12</lastmod>
   </url>
   <url>
     <loc>https://wardevops.github.io/maps/volokolamsk/</loc>
@@ -294,6 +290,9 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/carpathians/</loc>
+  </url>
+  <url>
+    <loc>https://wardevops.github.io/blog/darwin-hill/</loc>
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/eastern-europe/</loc>
@@ -390,8 +389,5 @@
   </url>
   <url>
     <loc>https://wardevops.github.io/blog/white-rock-fortress/</loc>
-  </url>
-  <url>
-    <loc>https://wardevops.github.io/blog/darwin-hill/</loc>
   </url>
 </urlset>

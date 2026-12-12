@@ -22,6 +22,9 @@
 !/blog/images/*.svg
 !/blog/images/*.avif
 *.py
+!/scripts/generate-sitemap.py
+/sitemap-v2.xml
+/sitemap-v3.xml
 !/scripts/export-replay-layout.py
 !/scripts/sync-war-thunder-units.py
 !/scripts/sync-aircraft-armaments.py

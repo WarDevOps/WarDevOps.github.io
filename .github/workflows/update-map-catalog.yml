@@ -38,6 +38,9 @@ jobs:
       - name: Generate blog pages
         run: node scripts/generate-blog.mjs
 
+      - name: Build and validate sitemap
+        run: python3 scripts/generate-sitemap.py
+
       - name: Verify initial tactical summary HTML
         run: node --test scripts/test-map-summary-html.mjs
 
