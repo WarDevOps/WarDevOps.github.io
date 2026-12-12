@@ -10,7 +10,7 @@ maps: [Darwin Hill]
 
 다윈 힐은 초반 거점 점령 구도가 뚜렷하게 갈리는 비대칭형 맵입니다. A 거점은 남쪽 팀이 매우 쉽게 접근해 점령할 수 있는 반면, B 거점은 북쪽 팀이 초반에 매우 쉽게 확보할 수 있습니다.
 
-[Open this position on the Darwin Hill map](https://wardevops.github.io/maps/darwin-hill/?team=red&mode=domination-1&marker=mubaydul-8igofe&media=Darwin+Hill%2Fscr_+%2832%29.webp)
+[다윈 힐 지도에서 이 위치 보기](https://wardevops.github.io/maps/darwin-hill/?team=red&mode=domination-1&marker=mubaydul-8igofe&media=Darwin+Hill%2Fscr_+%2832%29.webp)
 
 이 때문에 초반에는 양 팀이 서로에게 유리한 거점을 하나씩 가져가는 형태로 전선이 형성되는 경우가 많으며, 처음부터 상대에게 유리한 거점을 억지로 빼앗으려 하면 손실이 발생하기 쉽습니다.
 
