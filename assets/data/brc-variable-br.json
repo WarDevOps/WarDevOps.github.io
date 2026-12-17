@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "status": "includes-dev-server-proposals",
+  "status": "includes-live-changes-and-dev-server-proposals",
   "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
-  "reviewedOn": "2026-12-11",
-  "notes": "Live data plus official Dev Server proposals checked through 2026-12-11. Current Spectre 35 proposals for JAS39E and MiG-29/MiG-23 custom BR are reflected as Dev Server proposals; they may change before live release.",
+  "reviewedOn": "2026-12-16",
+  "notes": "Live data and official Dev Server proposals checked through 2026-12-16. Spectre 35 is live: official custom BR changes for MiG-29 (9-12) variants, MiG-29 Sniper, MiG-23MLD and JAS39E are reflected. Unverified new vehicles remain deferred.",
   "additionalWeapons": {
     "mig-21_bison": [
       "w-cff6eb8beb4f77da"
@@ -648,9 +648,9 @@
     }
   },
   "applicability": {
-    "source": "https://warthunder.com/en/game/changelog/current/1927",
-    "checkedOn": "2026-12-10",
-    "notes": "Live applicability checked against Update 2.61.0.67 on 2026-12-10. Wiki shows AW249 Fenice dynamic RB and two weapon modifications with a +0.3 rating delta. Spectre 35 Dev Server changes remain pending live release.",
+    "source": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
+    "checkedOn": "2026-12-16",
+    "notes": "Live applicability checked against the official Spectre 35 changelog on 2026-12-16. The MiG-29 and JAS39E live BR changes are recorded below; Wiki-based weapon details are retained where verified.",
     "units": {
       "air:j_22m1a": [
         "arb",
@@ -819,23 +819,150 @@
   "devServerProposal": {
     "status": "proposed",
     "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
-    "checkedOn": "2026-12-11",
-    "note": "Spectre 35 Dev Server custom BR values; proposals, not live values.",
+    "checkedOn": "2026-12-16",
+    "note": "Unverified Spectre 35 new-vehicle details remain proposals/deferred entries; live custom BR changes were moved to liveChanges.",
     "deferred": [
-      {
-        "vehicle": "JAS39E",
-        "change": "RB 98 weapon and modification",
-        "reason": "Official Dev Server confirms the addition, but the Wiki has not published current weapon details/guidance for BRC yet."
-      },
       {
         "vehicle": "T-80BV-RM",
         "change": "New Dev Server ground vehicle",
-        "reason": "No verified Wiki RB BR found yet."
+        "reason": "No verified Wiki RB BR found yet.",
+        "checkedOn": "2026-12-16"
       },
       {
         "vehicle": "MMPM",
         "change": "New Dev Server ground vehicle",
-        "reason": "No verified Wiki RB BR found yet."
+        "reason": "No verified Wiki RB BR found yet.",
+        "checkedOn": "2026-12-16"
+      },
+      {
+        "vehicle": "MiG-29M2 (Egypt)",
+        "change": "New Dev Server aircraft",
+        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
+        "checkedOn": "2026-12-16"
+      },
+      {
+        "vehicle": "MiG-29K (India)",
+        "change": "New Dev Server aircraft",
+        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
+        "checkedOn": "2026-12-16"
+      },
+      {
+        "vehicle": "F-4F KWS LV WTD61",
+        "change": "New Dev Server aircraft",
+        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
+        "checkedOn": "2026-12-16"
+      },
+      {
+        "vehicle": "J-15 (Pack)",
+        "change": "New Dev Server aircraft",
+        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
+        "checkedOn": "2026-12-16"
+      },
+      {
+        "vehicle": "M1134",
+        "change": "New Dev Server ground vehicle",
+        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
+        "checkedOn": "2026-12-16"
+      },
+      {
+        "vehicle": "Leopard A3A1",
+        "change": "New Dev Server ground vehicle",
+        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
+        "checkedOn": "2026-12-16"
+      },
+      {
+        "vehicle": "VN20",
+        "change": "New Dev Server ground vehicle",
+        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
+        "checkedOn": "2026-12-16"
+      },
+      {
+        "vehicle": "C1 Ariete Hitfact Mk.2",
+        "change": "New Dev Server ground vehicle",
+        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
+        "checkedOn": "2026-12-16"
+      },
+      {
+        "vehicle": "VBCI/T40",
+        "change": "New Dev Server ground vehicle",
+        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
+        "checkedOn": "2026-12-16"
+      }
+    ]
+  },
+  "liveChanges": {
+    "status": "live",
+    "source": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
+    "officialAnnouncement": "https://warthunder.com/en/game/changelog/current/1930",
+    "checkedOn": "2026-12-16",
+    "changes": [
+      {
+        "vehicles": [
+          "MiG-29 (9-12) variants",
+          "MiG-29 Sniper"
+        ],
+        "mode": "ARB",
+        "baseBR": 12.3,
+        "R27ERBR": 12.7
+      },
+      {
+        "vehicles": [
+          "MiG-29 (9-12) variants",
+          "MiG-29 Sniper"
+        ],
+        "mode": "GRB",
+        "baseBR": 11.3,
+        "R27ERBR": 11.7
+      },
+      {
+        "vehicles": [
+          "MiG-29 Sniper"
+        ],
+        "mode": "ARB",
+        "weapon": "R-73",
+        "BR": 13.0
+      },
+      {
+        "vehicles": [
+          "MiG-29 Sniper"
+        ],
+        "mode": "GRB",
+        "weapon": "R-73",
+        "BR": 12.0
+      },
+      {
+        "vehicles": [
+          "MiG-23MLD"
+        ],
+        "mode": "ARB",
+        "weapon": "R-73",
+        "baseBR": 11.7,
+        "BR": 12.0
+      },
+      {
+        "vehicles": [
+          "MiG-23MLD"
+        ],
+        "mode": "GRB",
+        "weapon": "R-73",
+        "baseBR": 10.7,
+        "BR": 11.0
+      },
+      {
+        "vehicles": [
+          "JAS39E"
+        ],
+        "mode": "ARB",
+        "baseBR": 15.0,
+        "previousBR": 14.7
+      },
+      {
+        "vehicles": [
+          "JAS39E"
+        ],
+        "mode": "ARB",
+        "weaponAdded": "RB 98",
+        "BR": "No weapon-specific BR stated in official changelog"
       }
     ]
   }

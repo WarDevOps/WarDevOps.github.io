@@ -2317,6 +2317,15 @@
       "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
       "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_b_air_to_air.png",
       "icon": "/icon/weapon-wiki/missile_type_b_air_to_air.webp"
+    },
+    "w-8b0a95c209fd1551": {
+      "name": "RB 98",
+      "type": "aam",
+      "guidance": "Unknown",
+      "guidanceStatus": "unverified",
+      "source": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_b_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_b_air_to_air.webp"
     }
   },
   "aircraft": {
@@ -7468,9 +7477,9 @@
         "w-cf6db52fecf8a93a"
       ],
       "devServerAdditions": {
-        "status": "proposed",
-        "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
-        "checkedOn": "2026-12-11",
+        "status": "live",
+        "source": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
+        "checkedOn": "2026-12-16",
         "weapons": [
           "w-8e765660e2d3b731"
         ]
@@ -7547,9 +7556,9 @@
         "w-facdd7439aab0dc0"
       ],
       "devServerAdditions": {
-        "status": "proposed",
-        "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
-        "checkedOn": "2026-12-11",
+        "status": "live",
+        "source": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
+        "checkedOn": "2026-12-16",
         "weapons": [
           "w-8e765660e2d3b731"
         ]
@@ -8907,6 +8916,7 @@
         "w-60bf08b3bfbffd1f",
         "w-71072b0bbe98ee66",
         "w-75ab73c7d91f966f",
+        "w-8b0a95c209fd1551",
         "w-8cbd9accb9a2eda8",
         "w-8f008a1bfacdd54a",
         "w-b0e72886e5e30f75",
@@ -8918,7 +8928,16 @@
         "w-eb721d48241060b2",
         "w-eb8cc80d0a0e4458",
         "w-eed186ebcaf5ff3f"
-      ]
+      ],
+      "liveAdditions": {
+        "status": "live",
+        "source": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
+        "checkedOn": "2026-12-16",
+        "weapons": [
+          "w-8b0a95c209fd1551"
+        ],
+        "note": "Official changelog confirms RB 98 was added; the Wiki has not confirmed guidance details yet."
+      }
     },
     "saab_sk60b": {
       "status": "verified",
@@ -10350,6 +10369,22 @@
       "weapons": [
         "w-44dceda894ed5596"
       ]
+    },
+    "dev_f35i_israel": {
+      "status": "partial",
+      "weapons": [
+        "w-ccda204693a8e92d"
+      ],
+      "devServerAdditions": {
+        "status": "live",
+        "source": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
+        "checkedOn": "2026-12-16",
+        "weapons": [
+          "w-ccda204693a8e92d"
+        ],
+        "note": "F-35-family weapon parity per user instruction; F-35I release confirmed in Spectre 35.",
+        "officialAnnouncement": "https://warthunder.com/en/game/changelog/current/1930"
+      }
     }
   },
   "testAdditions": {
@@ -10364,5 +10399,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-11"
+  "updatedAt": "2026-12-16"
 }

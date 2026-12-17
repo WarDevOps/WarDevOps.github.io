@@ -1,8 +1,8 @@
 {
   "source": "https://wiki.warthunder.com",
   "battleRatingMode": "RB",
-  "generatedAt": "2026-12-10T11:28:40Z",
-  "updatedAt": "2026-12-10",
+  "generatedAt": "2026-12-16T11:26:11Z",
+  "updatedAt": "2026-12-16",
   "categories": {
     "tank": {
       "source": "https://wiki.warthunder.com/ground",
@@ -16029,7 +16029,7 @@
     },
     "air": {
       "source": "https://wiki.warthunder.com/aviation",
-      "count": 1347,
+      "count": 1348,
       "units": [
         {
           "wikiId": "p-26a_34_m2",
@@ -21260,12 +21260,15 @@
           "countryCode": "DE",
           "country": "Germany",
           "rank": 8,
-          "br": 12.7,
+          "br": 12.3,
           "unitClass": "fighter",
           "role": "Fighter",
           "source": "https://wiki.warthunder.com/unit/mig_29_9_12_germany",
           "imageSource": "https://static.encyclopedia.warthunder.com/images/mig_29_9_12_germany.png",
-          "brGround": 11.7
+          "brGround": 11.3,
+          "brStatus": "live",
+          "brChangeSource": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
+          "brCheckedOn": "2026-12-16"
         },
         {
           "wikiId": "tornado_ids_de_assta3_sle",
@@ -21302,12 +21305,15 @@
           "countryCode": "DE",
           "country": "Germany",
           "rank": 8,
-          "br": 13.0,
+          "br": 12.3,
           "unitClass": "fighter",
           "role": "Fighter",
           "source": "https://wiki.warthunder.com/unit/mig_29_9_12g",
           "imageSource": "https://static.encyclopedia.warthunder.com/images/mig_29_9_12g.png",
-          "brGround": 11.7
+          "brGround": 11.3,
+          "brStatus": "live",
+          "brChangeSource": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
+          "brCheckedOn": "2026-12-16"
         },
         {
           "wikiId": "tornado_ids_de_mfg",
@@ -23948,12 +23954,15 @@
           "countryCode": "RU",
           "country": "USSR",
           "rank": 8,
-          "br": 12.7,
+          "br": 12.3,
           "unitClass": "fighter",
           "role": "Fighter",
           "source": "https://wiki.warthunder.com/unit/mig_29_9_12",
           "imageSource": "https://static.encyclopedia.warthunder.com/images/mig_29_9_12.png",
-          "brGround": 11.7
+          "brGround": 11.3,
+          "brStatus": "live",
+          "brChangeSource": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
+          "brCheckedOn": "2026-12-16"
         },
         {
           "wikiId": "su_27",
@@ -31004,12 +31013,15 @@
           "countryCode": "IT",
           "country": "Italy",
           "rank": 8,
-          "br": 12.7,
+          "br": 12.3,
           "unitClass": "fighter",
           "role": "Fighter",
           "source": "https://wiki.warthunder.com/unit/mig_29_9_12b_hungary",
           "imageSource": "https://static.encyclopedia.warthunder.com/images/mig_29_9_12b_hungary.png",
-          "brGround": 11.7
+          "brGround": 11.3,
+          "brStatus": "live",
+          "brChangeSource": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
+          "brCheckedOn": "2026-12-16"
         },
         {
           "wikiId": "saab_jas39c_hungary",
@@ -31032,12 +31044,15 @@
           "countryCode": "IT",
           "country": "Italy",
           "rank": 8,
-          "br": 12.7,
+          "br": 12.3,
           "unitClass": "fighter",
           "role": "Fighter",
           "source": "https://wiki.warthunder.com/unit/mig_29_9_12_sniper",
           "imageSource": "https://static.encyclopedia.warthunder.com/images/mig_29_9_12_sniper.png",
-          "brGround": 11.7
+          "brGround": 11.3,
+          "brStatus": "live",
+          "brChangeSource": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
+          "brCheckedOn": "2026-12-16"
         },
         {
           "wikiId": "ef_2000a",
@@ -33664,12 +33679,15 @@
           "countryCode": "SE",
           "country": "Sweden",
           "rank": 9,
-          "br": 14.7,
+          "br": 15.0,
           "unitClass": "fighter",
           "role": "Fighter",
           "source": "https://wiki.warthunder.com/unit/saab_jas39e",
           "imageSource": "https://static.encyclopedia.warthunder.com/images/saab_jas39e.png",
-          "brGround": 14.0
+          "brGround": 14.0,
+          "brStatus": "live",
+          "brChangeSource": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
+          "brCheckedOn": "2026-12-16"
         },
         {
           "wikiId": "spitfire_mk9c_iaf",
@@ -34799,7 +34817,12 @@
           "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
           "wikiPending": true,
           "imageAvailable": false,
-          "isNew": true
+          "isNew": true,
+          "sourceStatus": "live",
+          "releaseSource": "https://warthunder.com/en/game/changelog/current/1930",
+          "brSource": "User-provided ARB 15.0 / GRB 14.0 values",
+          "brCheckedOn": "2026-12-16",
+          "brStatus": "live"
         },
         {
           "wikiId": "dev_f35a_germany",
@@ -34814,7 +34837,12 @@
           "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
           "wikiPending": true,
           "imageAvailable": false,
-          "isNew": true
+          "isNew": true,
+          "sourceStatus": "live",
+          "releaseSource": "https://warthunder.com/en/game/changelog/current/1930",
+          "brSource": "User-provided ARB 15.0 / GRB 14.0 values",
+          "brCheckedOn": "2026-12-16",
+          "brStatus": "live"
         },
         {
           "wikiId": "dev_f35a_australia",
@@ -34829,7 +34857,12 @@
           "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
           "wikiPending": true,
           "imageAvailable": false,
-          "isNew": true
+          "isNew": true,
+          "sourceStatus": "live",
+          "releaseSource": "https://warthunder.com/en/game/changelog/current/1930",
+          "brSource": "User-provided ARB 15.0 / GRB 14.0 values",
+          "brCheckedOn": "2026-12-16",
+          "brStatus": "live"
         },
         {
           "wikiId": "dev_f35a_japan",
@@ -34844,7 +34877,12 @@
           "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
           "wikiPending": true,
           "imageAvailable": false,
-          "isNew": true
+          "isNew": true,
+          "sourceStatus": "live",
+          "releaseSource": "https://warthunder.com/en/game/changelog/current/1930",
+          "brSource": "User-provided ARB 15.0 / GRB 14.0 values",
+          "brCheckedOn": "2026-12-16",
+          "brStatus": "live"
         },
         {
           "wikiId": "dev_f35a_italy",
@@ -34859,7 +34897,12 @@
           "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
           "wikiPending": true,
           "imageAvailable": false,
-          "isNew": true
+          "isNew": true,
+          "sourceStatus": "live",
+          "releaseSource": "https://warthunder.com/en/game/changelog/current/1930",
+          "brSource": "User-provided ARB 15.0 / GRB 14.0 values",
+          "brCheckedOn": "2026-12-16",
+          "brStatus": "live"
         },
         {
           "wikiId": "dev_f35a_netherlands",
@@ -34874,7 +34917,12 @@
           "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
           "wikiPending": true,
           "imageAvailable": false,
-          "isNew": true
+          "isNew": true,
+          "sourceStatus": "live",
+          "releaseSource": "https://warthunder.com/en/game/changelog/current/1930",
+          "brSource": "User-provided ARB 15.0 / GRB 14.0 values",
+          "brCheckedOn": "2026-12-16",
+          "brStatus": "live"
         },
         {
           "wikiId": "dev_f35a_finland",
@@ -34889,7 +34937,12 @@
           "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
           "wikiPending": true,
           "imageAvailable": false,
-          "isNew": true
+          "isNew": true,
+          "sourceStatus": "live",
+          "releaseSource": "https://warthunder.com/en/game/changelog/current/1930",
+          "brSource": "User-provided ARB 15.0 / GRB 14.0 values",
+          "brCheckedOn": "2026-12-16",
+          "brStatus": "live"
         },
         {
           "wikiId": "dev_j35_china",
@@ -34904,7 +34957,12 @@
           "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
           "wikiPending": true,
           "imageAvailable": false,
-          "isNew": true
+          "isNew": true,
+          "sourceStatus": "live",
+          "releaseSource": "https://warthunder.com/en/game/changelog/current/1930",
+          "brSource": "User-provided ARB 15.0 / GRB 14.0 values",
+          "brCheckedOn": "2026-12-16",
+          "brStatus": "live"
         },
         {
           "wikiId": "dev_su35s_ussr",
@@ -34919,7 +34977,32 @@
           "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
           "wikiPending": true,
           "imageAvailable": false,
-          "isNew": true
+          "isNew": true,
+          "sourceStatus": "live",
+          "releaseSource": "https://warthunder.com/en/game/changelog/current/1930",
+          "brSource": "User-provided ARB 15.0 / GRB 14.0 values",
+          "brCheckedOn": "2026-12-16",
+          "brStatus": "live"
+        },
+        {
+          "wikiId": "dev_f35i_israel",
+          "name": "F-35I",
+          "file": "dev_f35i_israel.webp",
+          "countryCode": "IL",
+          "country": "Israel",
+          "br": 15.0,
+          "brGround": 14.0,
+          "unitClass": "fighter",
+          "role": "Fighter",
+          "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
+          "wikiPending": true,
+          "imageAvailable": false,
+          "isNew": true,
+          "sourceStatus": "live",
+          "releaseSource": "https://warthunder.com/en/game/changelog/current/1930",
+          "brSource": "User-provided ARB 15.0 / GRB 14.0 values",
+          "brCheckedOn": "2026-12-16",
+          "brStatus": "live"
         }
       ]
     },
