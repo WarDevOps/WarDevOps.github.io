@@ -1,5 +1,5 @@
 import { CATEGORIES, COUNTRIES, readCatalog, visibleUnits, searchUnits, rangeColor, toTenths, parseBrQuery, unitsAtBr } from "./brc-model.js?v=variable-highlight-20261112";
-import { createArmamentPanel } from "./brc-armaments.js?v=brc-data-20261218";
+import { createArmamentPanel } from "./brc-armaments.js?v=brc-wiki-guidance-20261218";
 import { validateVariableRatings, hasVariableBr } from "./brc-ratings.js?v=variable-highlight-20261112";
 import { setVehicleImage, imagePendingText } from "./vehicle-images.js?v=webp-assets-20261112";
 
@@ -398,7 +398,7 @@ async function loadCatalog() {
   try {
     // Deliberately share the Tier List catalog and its BR values; no BRC-specific copy.
     const [catalog, ratings] = await Promise.all([
-      "../data/tier-units.json?v=brc-data-20261218", "../data/brc-variable-br.json?v=brc-data-20261218",
+      "../data/tier-units.json?v=brc-data-20261218", "../data/brc-variable-br.json?v=brc-wiki-guidance-20261218",
     ].map(async path => {
       const response = await fetch(new URL(path, import.meta.url));
       if (!response.ok) throw new Error(`Catalog HTTP ${response.status}`);

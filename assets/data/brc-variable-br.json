@@ -895,32 +895,6 @@
     "status": "live",
     "source": "https://wiki.warthunder.com",
     "deferred": {
-      "f_35a": [
-        {
-          "name": "AIM-120D AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        },
-        {
-          "name": "AIM-120C-5 AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "f_4f_kws_lv_wtd61": [
-        {
-          "name": "AIM-120A AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "f_35a_germany": [
-        {
-          "name": "AIM-120D AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        },
-        {
-          "name": "AIM-120C-5 AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
       "su_24m": [
         {
           "name": "500 kg RBK-500 UMPK guided cluster bomb",
@@ -934,109 +908,8 @@
           "guidance": "GNSS",
           "reason": "unclassified guided weapon"
         }
-      ],
-      "mig_29m2_egypt": [
-        {
-          "name": "RVV-AE",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "su_35s": [
-        {
-          "name": "R-77-1",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "mig_29k_india": [
-        {
-          "name": "RVV-AE",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "f_35a_raaf": [
-        {
-          "name": "AIM-120D AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        },
-        {
-          "name": "AIM-120C-5 AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "f_16bm_indonesia": [
-        {
-          "name": "AIM-120B AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "f_35a_japan": [
-        {
-          "name": "AIM-120D AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        },
-        {
-          "name": "AIM-120C-5 AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "j_15": [
-        {
-          "name": "PL-12",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "j_35": [
-        {
-          "name": "PL-12A",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "f_35a_italy": [
-        {
-          "name": "AIM-120D AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        },
-        {
-          "name": "AIM-120C-5 AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "mirage_2000_9ead_uae": [
-        {
-          "name": "MICA-EM",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "f_35a_netherlands": [
-        {
-          "name": "AIM-120D AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        },
-        {
-          "name": "AIM-120C-5 AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "f_35a_finland": [
-        {
-          "name": "AIM-120D AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        },
-        {
-          "name": "AIM-120C-5 AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
-      ],
-      "f_35i_adir": [
-        {
-          "name": "AIM-120D AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        },
-        {
-          "name": "AIM-120C-5 AMRAAM",
-          "reason": "Conflicting guidance in shared weapon record"
-        }
       ]
-    }
+    },
+    "guidancePolicy": "Use the Wiki vehicle loadout guidance when it differs from the shared weapon record."
   }
 }

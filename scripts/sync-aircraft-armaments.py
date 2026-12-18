@@ -271,21 +271,31 @@ def main():
     weapons, aircraft, conflicts = {}, {}, []
     for wiki_id in ids:
         unit_weapons = results.get(wiki_id, {})
+        wiki_guidance = {}
         for weapon_id, weapon in unit_weapons.items():
             previous = weapons.get(weapon_id)
-            if previous and any(previous[key] != weapon[key] for key in ("name", "type", "guidance")):
+            if previous and any(previous[key] != weapon[key] for key in ("name", "type")):
                 conflicts.append({"unit": wiki_id, "weapon": weapon_id, "values": [previous, weapon]})
             else:
                 shared = weapons.setdefault(weapon_id, weapon.copy())
+                if shared["guidance"] != weapon["guidance"]:
+                    wiki_guidance[weapon_id] = {
+                        "guidance": weapon["guidance"],
+                        "source": f"{WIKI}/unit/{wiki_id}",
+                        "status": "live",
+                        "checkedOn": now.date().isoformat(),
+                    }
                 icon = choose_icon(shared.get("iconSource"), weapon.get("iconSource"))
                 if icon:
                     shared["iconSource"] = icon
         aircraft[wiki_id] = {"status": "pending-wiki" if wiki_id in pending_ids else "unverified" if wiki_id in failures else "partial" if wiki_id in unresolved else "verified",
                             "weapons": sorted(unit_weapons)}
+        if wiki_guidance:
+            aircraft[wiki_id]["wikiGuidance"] = wiki_guidance
     report = {"failures": failures, "unresolved": unresolved, "conflicts": conflicts}
     (cache / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     if conflicts:
-        raise SystemExit(f"Conflicting guidance for shared weapons; inspect {cache / 'report.json'}. Output not replaced.")
+        raise SystemExit(f"Conflicting name or type for shared weapons; inspect {cache / 'report.json'}. Output not replaced.")
     data = {"schemaVersion": 1, "source": WIKI, "checkedAt": now.isoformat(), "updatedAt": now.date().isoformat(),
             "scope": "All unlockable aircraft guided weapons; availability list, not simultaneous loadouts. Anti-ship-only weapons excluded.",
             "weapons": dict(sorted(weapons.items())), "aircraft": aircraft}

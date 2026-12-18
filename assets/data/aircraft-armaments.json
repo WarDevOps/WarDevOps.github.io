@@ -10955,7 +10955,7 @@
       }
     },
     "f_35a": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-08af9963df7832aa",
         "w-0e93954d3f7eac6e",
@@ -10964,7 +10964,9 @@
         "w-49d0e9ba89c6e009",
         "w-598696986d775d0d",
         "w-708ce1776c921801",
+        "w-7fbe9f3602e04ad4",
         "w-893bada2242c6c16",
+        "w-8f008a1bfacdd54a",
         "w-9c4315c70fa703a6",
         "w-a19da822e17dd62c",
         "w-cf0b07834b163ce6",
@@ -10985,7 +10987,9 @@
           "w-49d0e9ba89c6e009",
           "w-598696986d775d0d",
           "w-708ce1776c921801",
+          "w-7fbe9f3602e04ad4",
           "w-893bada2242c6c16",
+          "w-8f008a1bfacdd54a",
           "w-9c4315c70fa703a6",
           "w-a19da822e17dd62c",
           "w-cf0b07834b163ce6",
@@ -10994,12 +10998,27 @@
           "w-eb8cc80d0a0e4458",
           "w-eed186ebcaf5ff3f"
         ]
+      },
+      "wikiGuidance": {
+        "w-7fbe9f3602e04ad4": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "f_4f_kws_lv_wtd61": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-443dc820a8e6799a",
+        "w-9056d94b07ae513c",
         "w-c22a35715ef91669",
         "w-edea1141434ebc74"
       ],
@@ -11009,13 +11028,22 @@
         "checkedOn": "2026-12-18",
         "weapons": [
           "w-443dc820a8e6799a",
+          "w-9056d94b07ae513c",
           "w-c22a35715ef91669",
           "w-edea1141434ebc74"
         ]
+      },
+      "wikiGuidance": {
+        "w-9056d94b07ae513c": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_4f_kws_lv_wtd61",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "f_35a_germany": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-08af9963df7832aa",
         "w-0e93954d3f7eac6e",
@@ -11024,7 +11052,9 @@
         "w-49d0e9ba89c6e009",
         "w-598696986d775d0d",
         "w-708ce1776c921801",
+        "w-7fbe9f3602e04ad4",
         "w-893bada2242c6c16",
+        "w-8f008a1bfacdd54a",
         "w-9c4315c70fa703a6",
         "w-a19da822e17dd62c",
         "w-cf0b07834b163ce6",
@@ -11045,7 +11075,9 @@
           "w-49d0e9ba89c6e009",
           "w-598696986d775d0d",
           "w-708ce1776c921801",
+          "w-7fbe9f3602e04ad4",
           "w-893bada2242c6c16",
+          "w-8f008a1bfacdd54a",
           "w-9c4315c70fa703a6",
           "w-a19da822e17dd62c",
           "w-cf0b07834b163ce6",
@@ -11054,10 +11086,24 @@
           "w-eb8cc80d0a0e4458",
           "w-eed186ebcaf5ff3f"
         ]
+      },
+      "wikiGuidance": {
+        "w-7fbe9f3602e04ad4": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a_germany",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a_germany",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "mig_29m2_egypt": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-190deaf43b71944d",
         "w-224e663d2683d09e",
@@ -11068,6 +11114,7 @@
         "w-a27854a0338f01dd",
         "w-bfdd6f6f9e3d38d8",
         "w-c32403e05fc3020a",
+        "w-cff6eb8beb4f77da",
         "w-d27c052acbdd5bf8",
         "w-d4af242cb82ff498",
         "w-d52b423b858d8443",
@@ -11090,6 +11137,7 @@
           "w-a27854a0338f01dd",
           "w-bfdd6f6f9e3d38d8",
           "w-c32403e05fc3020a",
+          "w-cff6eb8beb4f77da",
           "w-d27c052acbdd5bf8",
           "w-d4af242cb82ff498",
           "w-d52b423b858d8443",
@@ -11098,10 +11146,18 @@
           "w-f2a2e1ba61e69fb1",
           "w-facdd7439aab0dc0"
         ]
+      },
+      "wikiGuidance": {
+        "w-cff6eb8beb4f77da": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/mig_29m2_egypt",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "su_35s": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-06f418147168ebf9",
         "w-0a7b15499700bfe7",
@@ -11109,6 +11165,7 @@
         "w-0f6b203d6ae7f90e",
         "w-1393da2930c965fb",
         "w-3e92282cabc82597",
+        "w-4dd5010fe430f68f",
         "w-4e2a0764fcd5119e",
         "w-59b1ebe5dfc70d21",
         "w-677382bf5ad86de5",
@@ -11139,6 +11196,7 @@
           "w-0f6b203d6ae7f90e",
           "w-1393da2930c965fb",
           "w-3e92282cabc82597",
+          "w-4dd5010fe430f68f",
           "w-4e2a0764fcd5119e",
           "w-59b1ebe5dfc70d21",
           "w-677382bf5ad86de5",
@@ -11158,16 +11216,25 @@
           "w-f17314be99600388",
           "w-fc571130adce3b32"
         ]
+      },
+      "wikiGuidance": {
+        "w-4dd5010fe430f68f": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/su_35s",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "mig_29k_india": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-3786f074b1e9f107",
         "w-8540fef12e859073",
         "w-8adfa10a816195eb",
         "w-bad8d4217ca7110c",
         "w-c32403e05fc3020a",
+        "w-cff6eb8beb4f77da",
         "w-d27c052acbdd5bf8",
         "w-d52b423b858d8443",
         "w-e7dd58b06e016504",
@@ -11184,16 +11251,25 @@
           "w-8adfa10a816195eb",
           "w-bad8d4217ca7110c",
           "w-c32403e05fc3020a",
+          "w-cff6eb8beb4f77da",
           "w-d27c052acbdd5bf8",
           "w-d52b423b858d8443",
           "w-e7dd58b06e016504",
           "w-e7ea5cd057a8cb24",
           "w-f2a2e1ba61e69fb1"
         ]
+      },
+      "wikiGuidance": {
+        "w-cff6eb8beb4f77da": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/mig_29k_india",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "f_35a_raaf": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-08af9963df7832aa",
         "w-0e93954d3f7eac6e",
@@ -11202,7 +11278,9 @@
         "w-49d0e9ba89c6e009",
         "w-598696986d775d0d",
         "w-708ce1776c921801",
+        "w-7fbe9f3602e04ad4",
         "w-893bada2242c6c16",
+        "w-8f008a1bfacdd54a",
         "w-9c4315c70fa703a6",
         "w-a19da822e17dd62c",
         "w-cf0b07834b163ce6",
@@ -11223,7 +11301,9 @@
           "w-49d0e9ba89c6e009",
           "w-598696986d775d0d",
           "w-708ce1776c921801",
+          "w-7fbe9f3602e04ad4",
           "w-893bada2242c6c16",
+          "w-8f008a1bfacdd54a",
           "w-9c4315c70fa703a6",
           "w-a19da822e17dd62c",
           "w-cf0b07834b163ce6",
@@ -11232,15 +11312,30 @@
           "w-eb8cc80d0a0e4458",
           "w-eed186ebcaf5ff3f"
         ]
+      },
+      "wikiGuidance": {
+        "w-7fbe9f3602e04ad4": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a_raaf",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a_raaf",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "f_16bm_indonesia": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-49d0e9ba89c6e009",
         "w-598696986d775d0d",
         "w-90bbb46deccc907f",
         "w-c22a35715ef91669",
+        "w-c37133b0458cb4c4",
         "w-e9208dd8094b0a54",
         "w-edea1141434ebc74"
       ],
@@ -11253,13 +11348,22 @@
           "w-598696986d775d0d",
           "w-90bbb46deccc907f",
           "w-c22a35715ef91669",
+          "w-c37133b0458cb4c4",
           "w-e9208dd8094b0a54",
           "w-edea1141434ebc74"
         ]
+      },
+      "wikiGuidance": {
+        "w-c37133b0458cb4c4": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_16bm_indonesia",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "f_35a_japan": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-08af9963df7832aa",
         "w-0e93954d3f7eac6e",
@@ -11268,7 +11372,9 @@
         "w-49d0e9ba89c6e009",
         "w-598696986d775d0d",
         "w-708ce1776c921801",
+        "w-7fbe9f3602e04ad4",
         "w-893bada2242c6c16",
+        "w-8f008a1bfacdd54a",
         "w-9c4315c70fa703a6",
         "w-a19da822e17dd62c",
         "w-cf0b07834b163ce6",
@@ -11289,7 +11395,9 @@
           "w-49d0e9ba89c6e009",
           "w-598696986d775d0d",
           "w-708ce1776c921801",
+          "w-7fbe9f3602e04ad4",
           "w-893bada2242c6c16",
+          "w-8f008a1bfacdd54a",
           "w-9c4315c70fa703a6",
           "w-a19da822e17dd62c",
           "w-cf0b07834b163ce6",
@@ -11298,15 +11406,30 @@
           "w-eb8cc80d0a0e4458",
           "w-eed186ebcaf5ff3f"
         ]
+      },
+      "wikiGuidance": {
+        "w-7fbe9f3602e04ad4": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a_japan",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a_japan",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "j_15": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-0a11740bdebf806b",
         "w-1090d7035e2f2f85",
         "w-39c26aa6e00d0567",
         "w-991fd8c79a298edd",
+        "w-a7e95da9aaa2b99d",
         "w-d31b7b54e8b88f74"
       ],
       "liveArmamentSnapshot": {
@@ -11318,12 +11441,21 @@
           "w-1090d7035e2f2f85",
           "w-39c26aa6e00d0567",
           "w-991fd8c79a298edd",
+          "w-a7e95da9aaa2b99d",
           "w-d31b7b54e8b88f74"
         ]
+      },
+      "wikiGuidance": {
+        "w-a7e95da9aaa2b99d": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/j_15",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "j_35": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-07fed36ea1482d67",
         "w-0a11740bdebf806b",
@@ -11336,6 +11468,7 @@
         "w-5a2b19f4de905763",
         "w-5c45103658c7560c",
         "w-9cdaaa0f2ced4e4e",
+        "w-c2415c6374ccfa0a",
         "w-d31b7b54e8b88f74",
         "w-e45314c0ac35d10f"
       ],
@@ -11355,13 +11488,22 @@
           "w-5a2b19f4de905763",
           "w-5c45103658c7560c",
           "w-9cdaaa0f2ced4e4e",
+          "w-c2415c6374ccfa0a",
           "w-d31b7b54e8b88f74",
           "w-e45314c0ac35d10f"
         ]
+      },
+      "wikiGuidance": {
+        "w-c2415c6374ccfa0a": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/j_35",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "f_35a_italy": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-08af9963df7832aa",
         "w-0e93954d3f7eac6e",
@@ -11370,7 +11512,9 @@
         "w-49d0e9ba89c6e009",
         "w-598696986d775d0d",
         "w-708ce1776c921801",
+        "w-7fbe9f3602e04ad4",
         "w-893bada2242c6c16",
+        "w-8f008a1bfacdd54a",
         "w-9c4315c70fa703a6",
         "w-a19da822e17dd62c",
         "w-cf0b07834b163ce6",
@@ -11391,7 +11535,9 @@
           "w-49d0e9ba89c6e009",
           "w-598696986d775d0d",
           "w-708ce1776c921801",
+          "w-7fbe9f3602e04ad4",
           "w-893bada2242c6c16",
+          "w-8f008a1bfacdd54a",
           "w-9c4315c70fa703a6",
           "w-a19da822e17dd62c",
           "w-cf0b07834b163ce6",
@@ -11400,15 +11546,30 @@
           "w-eb8cc80d0a0e4458",
           "w-eed186ebcaf5ff3f"
         ]
+      },
+      "wikiGuidance": {
+        "w-7fbe9f3602e04ad4": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a_italy",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a_italy",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "mirage_2000_9ead_uae": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-45694751f2ed25c5",
         "w-71072b0bbe98ee66",
         "w-7c0fee47a8fdd4d9",
         "w-80c1daf1d608f293",
+        "w-8bb0ba97683dac38",
         "w-914d6b23a2d811ee",
         "w-bad8d4217ca7110c",
         "w-c1b154c80330a6b3",
@@ -11424,16 +11585,25 @@
           "w-71072b0bbe98ee66",
           "w-7c0fee47a8fdd4d9",
           "w-80c1daf1d608f293",
+          "w-8bb0ba97683dac38",
           "w-914d6b23a2d811ee",
           "w-bad8d4217ca7110c",
           "w-c1b154c80330a6b3",
           "w-e9208dd8094b0a54",
           "w-f2508af4ceb25cfe"
         ]
+      },
+      "wikiGuidance": {
+        "w-8bb0ba97683dac38": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/mirage_2000_9ead_uae",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "f_35a_netherlands": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-08af9963df7832aa",
         "w-0e93954d3f7eac6e",
@@ -11442,7 +11612,9 @@
         "w-49d0e9ba89c6e009",
         "w-598696986d775d0d",
         "w-708ce1776c921801",
+        "w-7fbe9f3602e04ad4",
         "w-893bada2242c6c16",
+        "w-8f008a1bfacdd54a",
         "w-9c4315c70fa703a6",
         "w-a19da822e17dd62c",
         "w-cf0b07834b163ce6",
@@ -11463,7 +11635,9 @@
           "w-49d0e9ba89c6e009",
           "w-598696986d775d0d",
           "w-708ce1776c921801",
+          "w-7fbe9f3602e04ad4",
           "w-893bada2242c6c16",
+          "w-8f008a1bfacdd54a",
           "w-9c4315c70fa703a6",
           "w-a19da822e17dd62c",
           "w-cf0b07834b163ce6",
@@ -11472,10 +11646,24 @@
           "w-eb8cc80d0a0e4458",
           "w-eed186ebcaf5ff3f"
         ]
+      },
+      "wikiGuidance": {
+        "w-7fbe9f3602e04ad4": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a_netherlands",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a_netherlands",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "f_35a_finland": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-08af9963df7832aa",
         "w-0e93954d3f7eac6e",
@@ -11484,7 +11672,9 @@
         "w-49d0e9ba89c6e009",
         "w-598696986d775d0d",
         "w-708ce1776c921801",
+        "w-7fbe9f3602e04ad4",
         "w-893bada2242c6c16",
+        "w-8f008a1bfacdd54a",
         "w-9c4315c70fa703a6",
         "w-a19da822e17dd62c",
         "w-cf0b07834b163ce6",
@@ -11505,7 +11695,9 @@
           "w-49d0e9ba89c6e009",
           "w-598696986d775d0d",
           "w-708ce1776c921801",
+          "w-7fbe9f3602e04ad4",
           "w-893bada2242c6c16",
+          "w-8f008a1bfacdd54a",
           "w-9c4315c70fa703a6",
           "w-a19da822e17dd62c",
           "w-cf0b07834b163ce6",
@@ -11514,10 +11706,24 @@
           "w-eb8cc80d0a0e4458",
           "w-eed186ebcaf5ff3f"
         ]
+      },
+      "wikiGuidance": {
+        "w-7fbe9f3602e04ad4": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a_finland",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35a_finland",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     },
     "f_35i_adir": {
-      "status": "partial",
+      "status": "verified",
       "weapons": [
         "w-08af9963df7832aa",
         "w-0e93954d3f7eac6e",
@@ -11527,7 +11733,9 @@
         "w-598696986d775d0d",
         "w-60bf08b3bfbffd1f",
         "w-708ce1776c921801",
+        "w-7fbe9f3602e04ad4",
         "w-893bada2242c6c16",
+        "w-8f008a1bfacdd54a",
         "w-9c4315c70fa703a6",
         "w-a19da822e17dd62c",
         "w-cf0b07834b163ce6",
@@ -11549,7 +11757,9 @@
           "w-598696986d775d0d",
           "w-60bf08b3bfbffd1f",
           "w-708ce1776c921801",
+          "w-7fbe9f3602e04ad4",
           "w-893bada2242c6c16",
+          "w-8f008a1bfacdd54a",
           "w-9c4315c70fa703a6",
           "w-a19da822e17dd62c",
           "w-cf0b07834b163ce6",
@@ -11558,6 +11768,20 @@
           "w-eb8cc80d0a0e4458",
           "w-eed186ebcaf5ff3f"
         ]
+      },
+      "wikiGuidance": {
+        "w-7fbe9f3602e04ad4": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35i_adir",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_35i_adir",
+          "status": "live",
+          "checkedOn": "2026-12-18"
+        }
       }
     }
   },

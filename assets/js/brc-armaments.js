@@ -39,7 +39,8 @@ export function weaponsForAircraft(data, wikiId, mode, rule = null, category = "
     }
     const allowed = category === "tank" ? weapon.type === "ammunition"
       : category === "heli" ? weapon.type !== "ammunition" : weapon.type !== "ammunition" && (modes[mode]?.has(weapon.type) || rule?.penalties[id] > 0);
-    return allowed ? [{ ...weapon, id }] : [];
+    const guidance = aircraft.wikiGuidance?.[id]?.guidance ?? weapon.guidance;
+    return allowed ? [{ ...weapon, id, guidance }] : [];
   }).sort((a, b) => (rule ? calculateWeaponBr({ variableBr: { [mode]: rule } }, mode, [b.id])
     - calculateWeaponBr({ variableBr: { [mode]: rule } }, mode, [a.id]) : 0)
     || kinds.indexOf(a.type) - kinds.indexOf(b.type)
@@ -78,7 +79,7 @@ export function createArmamentPanel({ panel, popup, onLayout, onRatingChange }) 
     loading = true; failed = false; render();
     try {
       const [result, extra] = await Promise.all([
-        "../data/aircraft-armaments.json?v=brc-data-20261218",
+        "../data/aircraft-armaments.json?v=brc-wiki-guidance-20261218",
         "../data/ground-heli-armaments.json?v=brc-data-20261218",
       ].map(async path => {
         const response = await fetch(new URL(path, import.meta.url));
