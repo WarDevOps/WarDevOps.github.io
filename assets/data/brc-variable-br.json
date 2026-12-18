@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "status": "includes-live-changes-and-dev-server-proposals",
-  "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
-  "reviewedOn": "2026-12-16",
-  "notes": "Live data and official Dev Server proposals checked through 2026-12-16. Spectre 35 is live: official custom BR changes for MiG-29 (9-12) variants, MiG-29 Sniper, MiG-23MLD and JAS39E are reflected. Unverified new vehicles remain deferred.",
+  "status": "live",
+  "source": "https://warthunder.com/en/game/changelog/current/1930",
+  "reviewedOn": "2026-12-18",
+  "notes": "Spectre 35 live data reconciled against Wiki and official changelogs on 2026-12-18.",
   "additionalWeapons": {
     "mig-21_bison": [
       "w-cff6eb8beb4f77da"
@@ -573,22 +573,6 @@
         }
       }
     },
-    "air:mig_29_9_12g": {
-      "arb": {
-        "base": 12.3,
-        "max": 12.7,
-        "penalties": {
-          "w-bfdd6f6f9e3d38d8": 1
-        }
-      },
-      "grb": {
-        "base": 11.3,
-        "max": 11.7,
-        "penalties": {
-          "w-bfdd6f6f9e3d38d8": 1
-        }
-      }
-    },
     "air:mig_29_9_12b_hungary": {
       "arb": {
         "base": 12.3,
@@ -649,8 +633,8 @@
   },
   "applicability": {
     "source": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
-    "checkedOn": "2026-12-16",
-    "notes": "Live applicability checked against the official Spectre 35 changelog on 2026-12-16. The MiG-29 and JAS39E live BR changes are recorded below; Wiki-based weapon details are retained where verified.",
+    "checkedOn": "2026-12-18",
+    "notes": "Official Spectre 35 rules checked against Wiki; MiG-29G uses its published fixed RB ratings.",
     "units": {
       "air:j_22m1a": [
         "arb",
@@ -795,10 +779,6 @@
         "arb",
         "grb"
       ],
-      "air:mig_29_9_12g": [
-        "arb",
-        "grb"
-      ],
       "air:mig_29_9_12b_hungary": [
         "arb",
         "grb"
@@ -817,84 +797,17 @@
     }
   },
   "devServerProposal": {
-    "status": "proposed",
+    "status": "superseded",
     "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
-    "checkedOn": "2026-12-16",
-    "note": "Unverified Spectre 35 new-vehicle details remain proposals/deferred entries; live custom BR changes were moved to liveChanges.",
-    "deferred": [
-      {
-        "vehicle": "T-80BV-RM",
-        "change": "New Dev Server ground vehicle",
-        "reason": "No verified Wiki RB BR found yet.",
-        "checkedOn": "2026-12-16"
-      },
-      {
-        "vehicle": "MMPM",
-        "change": "New Dev Server ground vehicle",
-        "reason": "No verified Wiki RB BR found yet.",
-        "checkedOn": "2026-12-16"
-      },
-      {
-        "vehicle": "MiG-29M2 (Egypt)",
-        "change": "New Dev Server aircraft",
-        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
-        "checkedOn": "2026-12-16"
-      },
-      {
-        "vehicle": "MiG-29K (India)",
-        "change": "New Dev Server aircraft",
-        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
-        "checkedOn": "2026-12-16"
-      },
-      {
-        "vehicle": "F-4F KWS LV WTD61",
-        "change": "New Dev Server aircraft",
-        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
-        "checkedOn": "2026-12-16"
-      },
-      {
-        "vehicle": "J-15 (Pack)",
-        "change": "New Dev Server aircraft",
-        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
-        "checkedOn": "2026-12-16"
-      },
-      {
-        "vehicle": "M1134",
-        "change": "New Dev Server ground vehicle",
-        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
-        "checkedOn": "2026-12-16"
-      },
-      {
-        "vehicle": "Leopard A3A1",
-        "change": "New Dev Server ground vehicle",
-        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
-        "checkedOn": "2026-12-16"
-      },
-      {
-        "vehicle": "VN20",
-        "change": "New Dev Server ground vehicle",
-        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
-        "checkedOn": "2026-12-16"
-      },
-      {
-        "vehicle": "C1 Ariete Hitfact Mk.2",
-        "change": "New Dev Server ground vehicle",
-        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
-        "checkedOn": "2026-12-16"
-      },
-      {
-        "vehicle": "VBCI/T40",
-        "change": "New Dev Server ground vehicle",
-        "reason": "No matching Wiki vehicle entry with verified RB BR found as of 2026-12-16; official release list confirms the vehicle but not a BR.",
-        "checkedOn": "2026-12-16"
-      }
-    ]
+    "checkedOn": "2026-12-18",
+    "note": "Spectre 35 proposals superseded by its live release and Wiki listings.",
+    "deferred": []
   },
   "liveChanges": {
     "status": "live",
     "source": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
     "officialAnnouncement": "https://warthunder.com/en/game/changelog/current/1930",
-    "checkedOn": "2026-12-16",
+    "checkedOn": "2026-12-18",
     "changes": [
       {
         "vehicles": [
@@ -963,7 +876,167 @@
         "mode": "ARB",
         "weaponAdded": "RB 98",
         "BR": "No weapon-specific BR stated in official changelog"
+      },
+      {
+        "vehicles": [
+          "MiG-29G"
+        ],
+        "modes": {
+          "ARB": 13.0,
+          "GRB": 11.7
+        },
+        "source": "https://wiki.warthunder.com/unit/mig_29_9_12g",
+        "status": "live"
       }
     ]
+  },
+  "armamentReview": {
+    "checkedOn": "2026-12-18",
+    "status": "live",
+    "source": "https://wiki.warthunder.com",
+    "deferred": {
+      "f_35a": [
+        {
+          "name": "AIM-120D AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        },
+        {
+          "name": "AIM-120C-5 AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "f_4f_kws_lv_wtd61": [
+        {
+          "name": "AIM-120A AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "f_35a_germany": [
+        {
+          "name": "AIM-120D AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        },
+        {
+          "name": "AIM-120C-5 AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "su_24m": [
+        {
+          "name": "500 kg RBK-500 UMPK guided cluster bomb",
+          "guidance": "GNSS",
+          "reason": "unclassified guided weapon"
+        }
+      ],
+      "su_34": [
+        {
+          "name": "500 kg RBK-500 UMPK guided cluster bomb",
+          "guidance": "GNSS",
+          "reason": "unclassified guided weapon"
+        }
+      ],
+      "mig_29m2_egypt": [
+        {
+          "name": "RVV-AE",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "su_35s": [
+        {
+          "name": "R-77-1",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "mig_29k_india": [
+        {
+          "name": "RVV-AE",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "f_35a_raaf": [
+        {
+          "name": "AIM-120D AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        },
+        {
+          "name": "AIM-120C-5 AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "f_16bm_indonesia": [
+        {
+          "name": "AIM-120B AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "f_35a_japan": [
+        {
+          "name": "AIM-120D AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        },
+        {
+          "name": "AIM-120C-5 AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "j_15": [
+        {
+          "name": "PL-12",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "j_35": [
+        {
+          "name": "PL-12A",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "f_35a_italy": [
+        {
+          "name": "AIM-120D AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        },
+        {
+          "name": "AIM-120C-5 AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "mirage_2000_9ead_uae": [
+        {
+          "name": "MICA-EM",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "f_35a_netherlands": [
+        {
+          "name": "AIM-120D AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        },
+        {
+          "name": "AIM-120C-5 AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "f_35a_finland": [
+        {
+          "name": "AIM-120D AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        },
+        {
+          "name": "AIM-120C-5 AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ],
+      "f_35i_adir": [
+        {
+          "name": "AIM-120D AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        },
+        {
+          "name": "AIM-120C-5 AMRAAM",
+          "reason": "Conflicting guidance in shared weapon record"
+        }
+      ]
+    }
   }
 }

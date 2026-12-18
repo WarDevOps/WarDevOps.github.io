@@ -24763,6 +24763,41 @@
       "source": "https://wiki.warthunder.com/unit/aw_159",
       "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/atgm_type_martlet.png",
       "icon": "/icon/weapon-wiki/atgm_type_martlet.webp"
+    },
+    "ammo-754d1dbb6b9b260b": {
+      "name": "3BM60",
+      "type": "ammunition",
+      "guidance": "APFSDS",
+      "ammoType": "APFSDS",
+      "gun": "125 mm 2A46M-4 cannon",
+      "source": "https://wiki.warthunder.com/unit/ussr_t_80bv_rm",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/apdsfs_tank.png",
+      "icon": "/icon/weapon-wiki/apdsfs_tank.webp",
+      "status": "live"
+    },
+    "ammo-c2eaca6160f062fc": {
+      "name": "MPM-MR",
+      "type": "ammunition",
+      "guidance": "IR+IOG",
+      "ammoType": "ATGM (tandem)",
+      "gun": "MPM-MR anti-tank guided missile",
+      "source": "https://wiki.warthunder.com/unit/jp_mmpm",
+      "missileGuidance": "IR+IOG",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/atgm_tandem.png",
+      "icon": "/icon/weapon-wiki/atgm_tandem.webp",
+      "status": "live"
+    },
+    "ammo-9f812984850ba881": {
+      "name": "HJ-12",
+      "type": "ammunition",
+      "guidance": "IR",
+      "ammoType": "ATGM (tandem)",
+      "gun": "Red Arrow 12 anti-tank guided missile",
+      "source": "https://wiki.warthunder.com/unit/cn_vn_20",
+      "missileGuidance": "IR",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/atgm_tandem.png",
+      "icon": "/icon/weapon-wiki/atgm_tandem.webp",
+      "status": "live"
     }
   },
   "ground": {
@@ -35481,10 +35516,167 @@
       "status": "verified",
       "weapons": [
         "ammo-26f8f4a2bdb25769",
+        "ammo-51372f7b0ff86b54",
         "ammo-61d0d6a355055bfa",
+        "ammo-7227816e0b84a096",
         "ammo-9972b6a5f35561b7",
-        "ammo-d069c5244d8905c9"
-      ]
+        "ammo-a03035268fda372d",
+        "ammo-d069c5244d8905c9",
+        "ammo-e7d9984944484e1e"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/cn_t_34_85_tpo_50",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "ammo-51372f7b0ff86b54",
+          "ammo-7227816e0b84a096",
+          "ammo-a03035268fda372d",
+          "ammo-e7d9984944484e1e"
+        ]
+      }
+    },
+    "us_m1134": {
+      "status": "verified",
+      "weapons": [
+        "ammo-12a438a62bf929b2",
+        "ammo-8300922cd0152d1a",
+        "ammo-bcbeba40f1186ed1"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/us_m1134",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "ammo-12a438a62bf929b2",
+          "ammo-8300922cd0152d1a",
+          "ammo-bcbeba40f1186ed1"
+        ]
+      }
+    },
+    "germ_leopard_1a3": {
+      "status": "verified",
+      "weapons": [
+        "ammo-1e006f938a067854",
+        "ammo-af6db7323fdca2d2",
+        "ammo-ca9c9079f0691d9c"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/germ_leopard_1a3",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "ammo-1e006f938a067854",
+          "ammo-af6db7323fdca2d2",
+          "ammo-ca9c9079f0691d9c"
+        ]
+      }
+    },
+    "ussr_t_80bv_rm": {
+      "status": "verified",
+      "weapons": [
+        "ammo-4d20c7f65f57f679",
+        "ammo-5056a3b0eaebc2f7",
+        "ammo-754d1dbb6b9b260b",
+        "ammo-e0653e2537937673",
+        "ammo-e1c49495a67606d3"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/ussr_t_80bv_rm",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "ammo-4d20c7f65f57f679",
+          "ammo-5056a3b0eaebc2f7",
+          "ammo-754d1dbb6b9b260b",
+          "ammo-e0653e2537937673",
+          "ammo-e1c49495a67606d3"
+        ]
+      }
+    },
+    "jp_mmpm": {
+      "status": "verified",
+      "weapons": [
+        "ammo-c2eaca6160f062fc"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/jp_mmpm",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "ammo-c2eaca6160f062fc"
+        ]
+      }
+    },
+    "cn_vn_20": {
+      "status": "verified",
+      "weapons": [
+        "ammo-04a19c0560acfd21",
+        "ammo-300836493c47b8e7",
+        "ammo-379427b4446e72b1",
+        "ammo-43da9a0f44f22231",
+        "ammo-531e8af7b4d1ee69",
+        "ammo-6fca405b81b88e66",
+        "ammo-9f812984850ba881",
+        "ammo-bd1385c7dc8a1bc6"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/cn_vn_20",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "ammo-04a19c0560acfd21",
+          "ammo-300836493c47b8e7",
+          "ammo-379427b4446e72b1",
+          "ammo-43da9a0f44f22231",
+          "ammo-531e8af7b4d1ee69",
+          "ammo-6fca405b81b88e66",
+          "ammo-9f812984850ba881",
+          "ammo-bd1385c7dc8a1bc6"
+        ]
+      }
+    },
+    "it_c1_ariete_hitfact_mk2": {
+      "status": "verified",
+      "weapons": [
+        "ammo-664500e8ffcc8aea",
+        "ammo-7c4e4b3bad10a121",
+        "ammo-a7cbebfe0f1acb69",
+        "ammo-b043c7e3e9e761e6"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/it_c1_ariete_hitfact_mk2",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "ammo-664500e8ffcc8aea",
+          "ammo-7c4e4b3bad10a121",
+          "ammo-a7cbebfe0f1acb69",
+          "ammo-b043c7e3e9e761e6"
+        ]
+      }
+    },
+    "fr_vbci_philoctetes": {
+      "status": "verified",
+      "weapons": [
+        "ammo-0e22a0766c438be1",
+        "ammo-2e192f7c15e88ea0",
+        "ammo-5910ac8a22c696e0",
+        "ammo-7a112479fc746a01",
+        "ammo-7ef10ce5213d1086"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/fr_vbci_philoctetes",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "ammo-0e22a0766c438be1",
+          "ammo-2e192f7c15e88ea0",
+          "ammo-5910ac8a22c696e0",
+          "ammo-7a112479fc746a01",
+          "ammo-7ef10ce5213d1086"
+        ]
+      }
     }
   },
   "helicopters": {
@@ -36352,5 +36544,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-02"
+  "updatedAt": "2026-12-18"
 }

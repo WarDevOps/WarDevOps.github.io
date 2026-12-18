@@ -2326,6 +2326,204 @@
       "source": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
       "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_b_air_to_air.png",
       "icon": "/icon/weapon-wiki/missile_type_b_air_to_air.webp"
+    },
+    "w-893bada2242c6c16": {
+      "name": "AGM-154C1 JSOW",
+      "type": "guided-bomb",
+      "guidance": "IR+IOG",
+      "source": "https://wiki.warthunder.com/unit/av_8b_na",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/glide_guided_bomb_long_range_small.png",
+      "icon": "/icon/weapon-wiki/glide_guided_bomb_long_range_small.webp",
+      "status": "live"
+    },
+    "w-08af9963df7832aa": {
+      "name": "AGM-154A JSOW guided cluster bomb",
+      "type": "guided-bomb",
+      "guidance": "GNSS",
+      "source": "https://wiki.warthunder.com/unit/av_8b_na",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/glide_bomb_cluster_heat.png",
+      "icon": "/icon/weapon-wiki/glide_bomb_cluster_heat.webp",
+      "status": "live"
+    },
+    "w-0e93954d3f7eac6e": {
+      "name": "AIM-9X Block II Sidewinder",
+      "type": "aam",
+      "guidance": "IR+IOG+GNSS+DL",
+      "source": "https://wiki.warthunder.com/unit/f_15c_golden_eagle",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_c_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_c_air_to_air.webp",
+      "status": "live"
+    },
+    "w-e34f5a486e72cdb6": {
+      "name": "AIM-2000 IRIS-T",
+      "type": "aam",
+      "guidance": "IR+IOG",
+      "source": "https://wiki.warthunder.com/unit/ef_2000_block_10",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_c_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_c_air_to_air.webp",
+      "status": "live"
+    },
+    "w-d4af242cb82ff498": {
+      "name": "500 kg KAB-500L-K guided cluster bomb",
+      "type": "guided-bomb",
+      "guidance": "Laser",
+      "source": "https://wiki.warthunder.com/unit/mig_27k",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/guided_bomb_large_laser_cluster_heat.png",
+      "icon": "/icon/weapon-wiki/guided_bomb_large_laser_cluster_heat.webp",
+      "status": "live"
+    },
+    "w-ab5f6af89405cd5a": {
+      "name": "Kh-69 penetrating warhead",
+      "type": "agm",
+      "guidance": "GNSS",
+      "source": "https://wiki.warthunder.com/unit/su_34",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/glide_guided_bomb_long_range_type_mk_special.png",
+      "icon": "/icon/weapon-wiki/glide_guided_bomb_long_range_type_mk_special.webp",
+      "status": "live"
+    },
+    "w-0f6b203d6ae7f90e": {
+      "name": "Kh-69 cluster",
+      "type": "agm",
+      "guidance": "GNSS",
+      "source": "https://wiki.warthunder.com/unit/su_34",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/glide_guided_bomb_long_range_type_mk_special_cluster_heat.png",
+      "icon": "/icon/weapon-wiki/glide_guided_bomb_long_range_type_mk_special_cluster_heat.webp",
+      "status": "live"
+    },
+    "w-d480c498c9c25058": {
+      "name": "Kh-59MK2 penetrating warhead",
+      "type": "agm",
+      "guidance": "IR+IOG+GNSS",
+      "source": "https://wiki.warthunder.com/unit/su_34",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/glide_bomb_default.png",
+      "icon": "/icon/weapon-wiki/glide_bomb_default.webp",
+      "status": "live"
+    },
+    "w-f17314be99600388": {
+      "name": "Kh-59MK2 cluster",
+      "type": "agm",
+      "guidance": "IR+IOG+GNSS",
+      "source": "https://wiki.warthunder.com/unit/su_34",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/glide_bomb_cluster_heat.png",
+      "icon": "/icon/weapon-wiki/glide_bomb_cluster_heat.webp",
+      "status": "live"
+    },
+    "w-f13b901a5dd8edbf": {
+      "name": "R-74M",
+      "type": "aam",
+      "guidance": "IR",
+      "source": "https://wiki.warthunder.com/unit/mig_35",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_c_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_c_air_to_air.webp",
+      "status": "live"
+    },
+    "w-7ed07b3092c3f90c": {
+      "name": "R-74M2",
+      "type": "aam",
+      "guidance": "IR+IOG+DL",
+      "source": "https://wiki.warthunder.com/unit/su_30sm",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_c_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_c_air_to_air.webp",
+      "status": "live"
+    },
+    "w-d644ebbe0f7d693a": {
+      "name": "AIM-132 ASRAAM",
+      "type": "aam",
+      "guidance": "IR+IOG",
+      "source": "https://wiki.warthunder.com/unit/ef_2000_fgr4",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_c_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_c_air_to_air.webp",
+      "status": "live"
+    },
+    "w-90bbb46deccc907f": {
+      "name": "AIM-9P-5 Sidewinder",
+      "type": "aam",
+      "guidance": "IR",
+      "source": "https://wiki.warthunder.com/unit/f_16bm_indonesia",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_f_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_f_air_to_air.webp",
+      "status": "live"
+    },
+    "w-e43e8b57f1a38efb": {
+      "name": "RVV-MD",
+      "type": "aam",
+      "guidance": "IR",
+      "source": "https://wiki.warthunder.com/unit/su_30mkm",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_s_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_s_air_to_air.webp",
+      "status": "live"
+    },
+    "w-3fc61f33e1e38756": {
+      "name": "RVV-MD2",
+      "type": "aam",
+      "guidance": "IR+IOG+DL",
+      "source": "https://wiki.warthunder.com/unit/su_30mkm",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_c_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_c_air_to_air.webp",
+      "status": "live"
+    },
+    "w-0b23b14d52db154e": {
+      "name": "GB6A cluster",
+      "type": "agm",
+      "guidance": "GNSS",
+      "source": "https://wiki.warthunder.com/unit/jh_7a2",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/glide_bomb_type_mk_cluster_heat.png",
+      "icon": "/icon/weapon-wiki/glide_bomb_type_mk_cluster_heat.webp",
+      "status": "live"
+    },
+    "w-5c45103658c7560c": {
+      "name": "GB6A penetrating warhead",
+      "type": "agm",
+      "guidance": "GNSS",
+      "source": "https://wiki.warthunder.com/unit/jh_7a2",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/glide_bomb_type_mk_default.png",
+      "icon": "/icon/weapon-wiki/glide_bomb_type_mk_default.webp",
+      "status": "live"
+    },
+    "w-5a2b19f4de905763": {
+      "name": "PL-10",
+      "type": "aam",
+      "guidance": "IR+IOG",
+      "source": "https://wiki.warthunder.com/unit/j_10c",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_c_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_c_air_to_air.webp",
+      "status": "live"
+    },
+    "w-316d7c729d4dd24a": {
+      "name": "MICA-IR",
+      "type": "aam",
+      "guidance": "IR+IOG+DL",
+      "source": "https://wiki.warthunder.com/unit/rafale_c_f3",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_c_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_c_air_to_air.webp",
+      "status": "live"
+    },
+    "w-31385e53131c5bac": {
+      "name": "RB 98",
+      "type": "aam",
+      "guidance": "IR+IOG",
+      "source": "https://wiki.warthunder.com/unit/saab_jas39e",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_c_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_c_air_to_air.webp",
+      "status": "live"
+    },
+    "w-a30f7d4b333fddc8": {
+      "name": "Python 4",
+      "type": "aam",
+      "guidance": "IR",
+      "source": "https://wiki.warthunder.com/unit/f_16i_sufa",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_air_to_air_type_s_python.png",
+      "icon": "/icon/weapon-wiki/missile_type_air_to_air_type_s_python.webp",
+      "status": "live"
+    },
+    "w-09e9c27646effd92": {
+      "name": "Python 5",
+      "type": "aam",
+      "guidance": "IR+IOG",
+      "source": "https://wiki.warthunder.com/unit/f_15ia",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_c_air_to_air.png",
+      "icon": "/icon/weapon-wiki/missile_type_c_air_to_air.webp",
+      "status": "live"
     }
   },
   "aircraft": {
@@ -2695,28 +2893,41 @@
       "status": "verified",
       "weapons": [
         "w-071d453c2e0841e1",
+        "w-08af9963df7832aa",
         "w-0ce99d1724aa9f56",
         "w-2f1ea5d72731f5e9",
         "w-52dd65f9e41af4ee",
         "w-587eeedd6ee0a0fc",
         "w-598696986d775d0d",
+        "w-893bada2242c6c16",
         "w-947abae2679ff026",
         "w-a19da822e17dd62c",
         "w-bad8d4217ca7110c",
         "w-bb21d76357de762e",
         "w-ce945d4d02435a92",
         "w-e9208dd8094b0a54"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/av_8b_na",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "av_8b_plus": {
       "status": "verified",
       "weapons": [
         "w-071d453c2e0841e1",
+        "w-08af9963df7832aa",
         "w-0ce99d1724aa9f56",
         "w-2f1ea5d72731f5e9",
         "w-52dd65f9e41af4ee",
         "w-587eeedd6ee0a0fc",
         "w-598696986d775d0d",
+        "w-893bada2242c6c16",
         "w-9056d94b07ae513c",
         "w-947abae2679ff026",
         "w-a19da822e17dd62c",
@@ -2726,16 +2937,27 @@
         "w-e9208dd8094b0a54",
         "w-edea1141434ebc74",
         "w-f3845c82c8f581e1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/av_8b_plus",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "av_8b_plus_italy": {
       "status": "verified",
       "weapons": [
         "w-071d453c2e0841e1",
+        "w-08af9963df7832aa",
         "w-2f1ea5d72731f5e9",
         "w-52dd65f9e41af4ee",
         "w-587eeedd6ee0a0fc",
         "w-598696986d775d0d",
+        "w-893bada2242c6c16",
         "w-9056d94b07ae513c",
         "w-947abae2679ff026",
         "w-a19da822e17dd62c",
@@ -2746,7 +2968,16 @@
         "w-e9208dd8094b0a54",
         "w-edea1141434ebc74",
         "w-f3845c82c8f581e1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/av_8b_plus_italy",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "av_8c": {
       "status": "verified",
@@ -3371,7 +3602,6 @@
     "ef_2000_aesa": {
       "status": "verified",
       "weapons": [
-        "w-0bc25aa751fe5e18",
         "w-21ce6721cb2d5c3d",
         "w-32e4b3f0be557622",
         "w-4466f48679867ccb",
@@ -3382,9 +3612,18 @@
         "w-b0e72886e5e30f75",
         "w-c37133b0458cb4c4",
         "w-d99389ccff7212e0",
+        "w-e34f5a486e72cdb6",
         "w-f3845c82c8f581e1",
         "w-fbbca62b69299f2b"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/ef_2000_aesa",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-e34f5a486e72cdb6"
+        ]
+      }
     },
     "ef_2000_block_10": {
       "status": "verified",
@@ -3398,9 +3637,18 @@
         "w-8f008a1bfacdd54a",
         "w-c37133b0458cb4c4",
         "w-d99389ccff7212e0",
+        "w-e34f5a486e72cdb6",
         "w-f3845c82c8f581e1",
         "w-fbbca62b69299f2b"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/ef_2000_block_10",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-e34f5a486e72cdb6"
+        ]
+      }
     },
     "ef_2000_fgr4": {
       "status": "verified",
@@ -3412,10 +3660,19 @@
         "w-af3a2e1b2739650a",
         "w-c37133b0458cb4c4",
         "w-c3df27927efa86e5",
+        "w-d644ebbe0f7d693a",
         "w-d99389ccff7212e0",
         "w-f3845c82c8f581e1",
         "w-fbbca62b69299f2b"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/ef_2000_fgr4",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-d644ebbe0f7d693a"
+        ]
+      }
     },
     "ef_2000_typhoon_aesa": {
       "status": "verified",
@@ -3427,12 +3684,20 @@
         "w-af3a2e1b2739650a",
         "w-b0e72886e5e30f75",
         "w-c37133b0458cb4c4",
-        "w-c3c5c987df86e20d",
         "w-c3df27927efa86e5",
+        "w-d644ebbe0f7d693a",
         "w-d99389ccff7212e0",
         "w-f3845c82c8f581e1",
         "w-fbbca62b69299f2b"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/ef_2000_typhoon_aesa",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-d644ebbe0f7d693a"
+        ]
+      }
     },
     "ef_2000a": {
       "status": "verified",
@@ -3444,14 +3709,22 @@
         "w-8f008a1bfacdd54a",
         "w-c37133b0458cb4c4",
         "w-d99389ccff7212e0",
+        "w-e34f5a486e72cdb6",
         "w-f3845c82c8f581e1",
         "w-fbbca62b69299f2b"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/ef_2000a",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-e34f5a486e72cdb6"
+        ]
+      }
     },
     "ef_2000a_aesa": {
       "status": "verified",
       "weapons": [
-        "w-0bc25aa751fe5e18",
         "w-32e4b3f0be557622",
         "w-4466f48679867ccb",
         "w-4599749d472efb7e",
@@ -3461,9 +3734,18 @@
         "w-b0e72886e5e30f75",
         "w-c37133b0458cb4c4",
         "w-d99389ccff7212e0",
+        "w-e34f5a486e72cdb6",
         "w-f3845c82c8f581e1",
         "w-fbbca62b69299f2b"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/ef_2000a_aesa",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-e34f5a486e72cdb6"
+        ]
+      }
     },
     "er-2_ach30b_early": {
       "status": "verified",
@@ -4396,6 +4678,7 @@
       "status": "verified",
       "weapons": [
         "w-071d453c2e0841e1",
+        "w-0e93954d3f7eac6e",
         "w-3db9e47b607077d1",
         "w-49d0e9ba89c6e009",
         "w-52dd65f9e41af4ee",
@@ -4413,7 +4696,15 @@
         "w-eb8cc80d0a0e4458",
         "w-eed186ebcaf5ff3f",
         "w-f3845c82c8f581e1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_15c_golden_eagle",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-0e93954d3f7eac6e"
+        ]
+      }
     },
     "f_15c_msip2": {
       "status": "verified",
@@ -4436,11 +4727,13 @@
       "weapons": [
         "w-02cd9bc64d01b21f",
         "w-071d453c2e0841e1",
+        "w-08af9963df7832aa",
         "w-49d0e9ba89c6e009",
         "w-52dd65f9e41af4ee",
         "w-598696986d775d0d",
         "w-5a22fcb4b77a3810",
         "w-75ab73c7d91f966f",
+        "w-893bada2242c6c16",
         "w-8f008a1bfacdd54a",
         "w-947abae2679ff026",
         "w-9c4315c70fa703a6",
@@ -4457,12 +4750,23 @@
         "w-edea1141434ebc74",
         "w-eed186ebcaf5ff3f",
         "w-f3845c82c8f581e1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_15e",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "f_15ex": {
       "status": "verified",
       "weapons": [
         "w-02cd9bc64d01b21f",
+        "w-08af9963df7832aa",
+        "w-0e93954d3f7eac6e",
         "w-2f1ea5d72731f5e9",
         "w-32e4b3f0be557622",
         "w-49d0e9ba89c6e009",
@@ -4470,6 +4774,7 @@
         "w-598696986d775d0d",
         "w-75ab73c7d91f966f",
         "w-7fbe9f3602e04ad4",
+        "w-893bada2242c6c16",
         "w-8f008a1bfacdd54a",
         "w-947abae2679ff026",
         "w-9c4315c70fa703a6",
@@ -4489,7 +4794,17 @@
         "w-eed186ebcaf5ff3f",
         "w-f2dc8cb7c40bc2be",
         "w-f3845c82c8f581e1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_15ex",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-0e93954d3f7eac6e",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "f_15i_raam": {
       "status": "verified",
@@ -4501,6 +4816,7 @@
         "w-60bf08b3bfbffd1f",
         "w-75ab73c7d91f966f",
         "w-8f008a1bfacdd54a",
+        "w-a30f7d4b333fddc8",
         "w-a85bf00d7839aa36",
         "w-b0e72886e5e30f75",
         "w-c37133b0458cb4c4",
@@ -4514,12 +4830,22 @@
         "w-edea1141434ebc74",
         "w-eed186ebcaf5ff3f",
         "w-f3845c82c8f581e1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_15i_raam",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-a30f7d4b333fddc8"
+        ]
+      }
     },
     "f_15ia": {
       "status": "verified",
       "weapons": [
         "w-02cd9bc64d01b21f",
+        "w-08af9963df7832aa",
+        "w-09e9c27646effd92",
         "w-2f1ea5d72731f5e9",
         "w-32e4b3f0be557622",
         "w-49d0e9ba89c6e009",
@@ -4528,6 +4854,7 @@
         "w-60bf08b3bfbffd1f",
         "w-75ab73c7d91f966f",
         "w-7fbe9f3602e04ad4",
+        "w-893bada2242c6c16",
         "w-8f008a1bfacdd54a",
         "w-947abae2679ff026",
         "w-a19da822e17dd62c",
@@ -4549,7 +4876,17 @@
         "w-eed186ebcaf5ff3f",
         "w-f2dc8cb7c40bc2be",
         "w-f3845c82c8f581e1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_15ia",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-09e9c27646effd92",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "f_15j": {
       "status": "verified",
@@ -4681,11 +5018,13 @@
     "f_16a_block_72v_china": {
       "status": "verified",
       "weapons": [
+        "w-08af9963df7832aa",
         "w-32e4b3f0be557622",
         "w-49d0e9ba89c6e009",
         "w-52dd65f9e41af4ee",
         "w-598696986d775d0d",
         "w-7fbe9f3602e04ad4",
+        "w-893bada2242c6c16",
         "w-8f008a1bfacdd54a",
         "w-947abae2679ff026",
         "w-9c4315c70fa703a6",
@@ -4701,7 +5040,16 @@
         "w-edea1141434ebc74",
         "w-eed186ebcaf5ff3f",
         "w-f3845c82c8f581e1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_16a_block_72v_china",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "f_16aj": {
       "status": "verified",
@@ -4815,11 +5163,13 @@
     "f_16c_block_52_aesa": {
       "status": "verified",
       "weapons": [
+        "w-08af9963df7832aa",
         "w-32e4b3f0be557622",
         "w-49d0e9ba89c6e009",
         "w-52dd65f9e41af4ee",
         "w-598696986d775d0d",
         "w-7fbe9f3602e04ad4",
+        "w-893bada2242c6c16",
         "w-8f008a1bfacdd54a",
         "w-947abae2679ff026",
         "w-9c4315c70fa703a6",
@@ -4835,7 +5185,16 @@
         "w-edea1141434ebc74",
         "w-eed186ebcaf5ff3f",
         "w-f3845c82c8f581e1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_16c_block_52_aesa",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "f_16d_block_40_barak_2": {
       "status": "verified",
@@ -4866,6 +5225,7 @@
         "w-75ab73c7d91f966f",
         "w-84177976ce6abb4c",
         "w-8f008a1bfacdd54a",
+        "w-a30f7d4b333fddc8",
         "w-b0e72886e5e30f75",
         "w-b506b4f4690205b4",
         "w-bad8d4217ca7110c",
@@ -4876,7 +5236,15 @@
         "w-eb8cc80d0a0e4458",
         "w-eed186ebcaf5ff3f",
         "w-f3845c82c8f581e1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_16i_sufa",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-a30f7d4b333fddc8"
+        ]
+      }
     },
     "f_16xl": {
       "status": "verified",
@@ -4975,6 +5343,7 @@
       "status": "verified",
       "weapons": [
         "w-071d453c2e0841e1",
+        "w-08af9963df7832aa",
         "w-0ce99d1724aa9f56",
         "w-2f1ea5d72731f5e9",
         "w-3bac030fd6870501",
@@ -4982,6 +5351,7 @@
         "w-52dd65f9e41af4ee",
         "w-598696986d775d0d",
         "w-75ab73c7d91f966f",
+        "w-893bada2242c6c16",
         "w-8f008a1bfacdd54a",
         "w-947abae2679ff026",
         "w-a19da822e17dd62c",
@@ -4994,7 +5364,16 @@
         "w-e9208dd8094b0a54",
         "w-eb8cc80d0a0e4458",
         "w-f3845c82c8f581e1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/fa_18a_hug_2_raaf",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "fa_18a_raaf": {
       "status": "verified",
@@ -5033,6 +5412,7 @@
       "status": "verified",
       "weapons": [
         "w-071d453c2e0841e1",
+        "w-08af9963df7832aa",
         "w-0ce99d1724aa9f56",
         "w-2f1ea5d72731f5e9",
         "w-3bac030fd6870501",
@@ -5040,6 +5420,7 @@
         "w-52dd65f9e41af4ee",
         "w-598696986d775d0d",
         "w-75ab73c7d91f966f",
+        "w-893bada2242c6c16",
         "w-8f008a1bfacdd54a",
         "w-947abae2679ff026",
         "w-a147fd449fed8cca",
@@ -5055,7 +5436,16 @@
         "w-eb8cc80d0a0e4458",
         "w-f3845c82c8f581e1",
         "w-f89c70273ecd4672"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/fa_18c_late",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "fa_18c_late_switzerland": {
       "status": "verified",
@@ -5086,9 +5476,11 @@
       "status": "verified",
       "weapons": [
         "w-071d453c2e0841e1",
+        "w-08af9963df7832aa",
         "w-2f1ea5d72731f5e9",
         "w-32e4b3f0be557622",
         "w-598696986d775d0d",
+        "w-893bada2242c6c16",
         "w-8f008a1bfacdd54a",
         "w-a19da822e17dd62c",
         "w-c37133b0458cb4c4",
@@ -5097,7 +5489,16 @@
         "w-d99389ccff7212e0",
         "w-eb8cc80d0a0e4458",
         "w-f3845c82c8f581e1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/fa_18c_mlu_2_finland",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "fa_18c_switzerland": {
       "status": "verified",
@@ -5115,6 +5516,7 @@
     "fa_18d_late": {
       "status": "verified",
       "weapons": [
+        "w-08af9963df7832aa",
         "w-0ce99d1724aa9f56",
         "w-2f1ea5d72731f5e9",
         "w-3bac030fd6870501",
@@ -5122,6 +5524,7 @@
         "w-52dd65f9e41af4ee",
         "w-598696986d775d0d",
         "w-75ab73c7d91f966f",
+        "w-893bada2242c6c16",
         "w-947abae2679ff026",
         "w-a147fd449fed8cca",
         "w-a19da822e17dd62c",
@@ -5136,7 +5539,16 @@
         "w-eb8cc80d0a0e4458",
         "w-f3845c82c8f581e1",
         "w-f89c70273ecd4672"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/fa_18d_late",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "fa_18d_late_malaysia": {
       "status": "verified",
@@ -5165,7 +5577,9 @@
     "fa_18e_block_2": {
       "status": "verified",
       "weapons": [
+        "w-08af9963df7832aa",
         "w-0ce99d1724aa9f56",
+        "w-0e93954d3f7eac6e",
         "w-2f1ea5d72731f5e9",
         "w-32e4b3f0be557622",
         "w-3bac030fd6870501",
@@ -5174,6 +5588,7 @@
         "w-708ce1776c921801",
         "w-75ab73c7d91f966f",
         "w-7fbe9f3602e04ad4",
+        "w-893bada2242c6c16",
         "w-8f008a1bfacdd54a",
         "w-947abae2679ff026",
         "w-9c4315c70fa703a6",
@@ -5190,12 +5605,24 @@
         "w-eb8cc80d0a0e4458",
         "w-f3845c82c8f581e1",
         "w-f89c70273ecd4672"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/fa_18e_block_2",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-0e93954d3f7eac6e",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "fa_18f_block_2_raaf": {
       "status": "verified",
       "weapons": [
+        "w-08af9963df7832aa",
         "w-0ce99d1724aa9f56",
+        "w-0e93954d3f7eac6e",
         "w-2f1ea5d72731f5e9",
         "w-32e4b3f0be557622",
         "w-3bac030fd6870501",
@@ -5204,6 +5631,7 @@
         "w-708ce1776c921801",
         "w-75ab73c7d91f966f",
         "w-7fbe9f3602e04ad4",
+        "w-893bada2242c6c16",
         "w-8f008a1bfacdd54a",
         "w-947abae2679ff026",
         "w-9c4315c70fa703a6",
@@ -5219,7 +5647,17 @@
         "w-eb8cc80d0a0e4458",
         "w-f3845c82c8f581e1",
         "w-f89c70273ecd4672"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/fa_18f_block_2_raaf",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-0e93954d3f7eac6e",
+          "w-893bada2242c6c16"
+        ]
+      }
     },
     "fc_20_bis": {
       "status": "verified",
@@ -6164,12 +6602,15 @@
       "weapons": [
         "w-07fed36ea1482d67",
         "w-0a11740bdebf806b",
+        "w-0b23b14d52db154e",
         "w-1090d7035e2f2f85",
         "w-1a1aed2ba8ec9ffd",
         "w-34451145d9129110",
         "w-34689eb10bf530dc",
         "w-39c26aa6e00d0567",
         "w-53299cd7834cac06",
+        "w-5a2b19f4de905763",
+        "w-5c45103658c7560c",
         "w-991fd8c79a298edd",
         "w-9cdaaa0f2ced4e4e",
         "w-a1f763cc82f741d7",
@@ -6177,7 +6618,17 @@
         "w-c2415c6374ccfa0a",
         "w-d31b7b54e8b88f74",
         "w-e45314c0ac35d10f"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/j_10c",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-0b23b14d52db154e",
+          "w-5a2b19f4de905763",
+          "w-5c45103658c7560c"
+        ]
+      }
     },
     "j_11": {
       "status": "verified",
@@ -6221,25 +6672,39 @@
       "weapons": [
         "w-07fed36ea1482d67",
         "w-0a11740bdebf806b",
+        "w-0b23b14d52db154e",
         "w-1090d7035e2f2f85",
         "w-29828e3fa4f0e5ee",
         "w-34451145d9129110",
         "w-34689eb10bf530dc",
         "w-39c26aa6e00d0567",
         "w-53299cd7834cac06",
+        "w-5a2b19f4de905763",
+        "w-5c45103658c7560c",
         "w-991fd8c79a298edd",
         "w-9cdaaa0f2ced4e4e",
         "w-a7e95da9aaa2b99d",
         "w-c2415c6374ccfa0a",
         "w-d31b7b54e8b88f74",
         "w-e45314c0ac35d10f"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/j_15t",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-0b23b14d52db154e",
+          "w-5a2b19f4de905763",
+          "w-5c45103658c7560c"
+        ]
+      }
     },
     "j_16": {
       "status": "verified",
       "weapons": [
         "w-07fed36ea1482d67",
         "w-0a11740bdebf806b",
+        "w-0b23b14d52db154e",
         "w-1090d7035e2f2f85",
         "w-1a1aed2ba8ec9ffd",
         "w-29828e3fa4f0e5ee",
@@ -6247,6 +6712,8 @@
         "w-34689eb10bf530dc",
         "w-39c26aa6e00d0567",
         "w-53299cd7834cac06",
+        "w-5a2b19f4de905763",
+        "w-5c45103658c7560c",
         "w-991fd8c79a298edd",
         "w-9cdaaa0f2ced4e4e",
         "w-a1f763cc82f741d7",
@@ -6255,7 +6722,17 @@
         "w-d31b7b54e8b88f74",
         "w-e45314c0ac35d10f",
         "w-f2a2e1ba61e69fb1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/j_16",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-0b23b14d52db154e",
+          "w-5a2b19f4de905763",
+          "w-5c45103658c7560c"
+        ]
+      }
     },
     "j_22m1a": {
       "status": "verified",
@@ -6405,12 +6882,14 @@
     "jh_7a2": {
       "status": "verified",
       "weapons": [
+        "w-0b23b14d52db154e",
         "w-1a1aed2ba8ec9ffd",
         "w-211ee02b450da459",
         "w-34451145d9129110",
         "w-34689eb10bf530dc",
         "w-4c8eb14ada72851a",
         "w-53299cd7834cac06",
+        "w-5c45103658c7560c",
         "w-6e7ae2e60ae2314c",
         "w-7542dadd9be99d53",
         "w-9538f279b151fd19",
@@ -6423,7 +6902,16 @@
         "w-d53e98e2f28327b6",
         "w-e45314c0ac35d10f",
         "w-fe6f46f67cef9dab"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/jh_7a2",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-0b23b14d52db154e",
+          "w-5c45103658c7560c"
+        ]
+      }
     },
     "jh_7a_prototype": {
       "status": "verified",
@@ -7506,9 +7994,18 @@
         "w-a923fba9ef69e1bf",
         "w-cf6db52fecf8a93a",
         "w-d27c052acbdd5bf8",
+        "w-d4af242cb82ff498",
         "w-d52b423b858d8443",
         "w-e7ea5cd057a8cb24"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/mig_27k",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-d4af242cb82ff498"
+        ]
+      }
     },
     "mig_27m": {
       "status": "verified",
@@ -7655,6 +8152,7 @@
       "weapons": [
         "w-0a7b15499700bfe7",
         "w-0c3035423bf7154a",
+        "w-0f6b203d6ae7f90e",
         "w-1393da2930c965fb",
         "w-190deaf43b71944d",
         "w-2600a6af74f1e718",
@@ -7667,13 +8165,31 @@
         "w-8e765660e2d3b731",
         "w-9c0772354769dee3",
         "w-9df2cf3da432b44a",
+        "w-ab5f6af89405cd5a",
         "w-adb39eef30476e4b",
         "w-bf96786d8d7b9601",
         "w-c32403e05fc3020a",
         "w-d0cb8be8ab8c7d66",
         "w-d27c052acbdd5bf8",
-        "w-e342bc555c774336"
-      ]
+        "w-d480c498c9c25058",
+        "w-d4af242cb82ff498",
+        "w-e342bc555c774336",
+        "w-f13b901a5dd8edbf",
+        "w-f17314be99600388"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/mig_35",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-0f6b203d6ae7f90e",
+          "w-ab5f6af89405cd5a",
+          "w-d480c498c9c25058",
+          "w-d4af242cb82ff498",
+          "w-f13b901a5dd8edbf",
+          "w-f17314be99600388"
+        ]
+      }
     },
     "mig_3_series_1_15": {
       "status": "verified",
@@ -8477,49 +8993,73 @@
       "status": "verified",
       "weapons": [
         "w-08d2b4fd33121cbe",
+        "w-316d7c729d4dd24a",
         "w-71072b0bbe98ee66",
         "w-7f045e8382b057d1",
         "w-8bb0ba97683dac38",
-        "w-9ad10bd3ff5aaee9",
         "w-bad8d4217ca7110c",
         "w-c1b154c80330a6b3",
         "w-ce94a951b16417a3",
         "w-d5def9b63ac9a707",
         "w-e9208dd8094b0a54",
         "w-fb0004f2f438ef51"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/rafale_c_f3",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-316d7c729d4dd24a"
+        ]
+      }
     },
     "rafale_eg_greece": {
       "status": "verified",
       "weapons": [
         "w-08d2b4fd33121cbe",
+        "w-316d7c729d4dd24a",
         "w-71072b0bbe98ee66",
         "w-7f045e8382b057d1",
         "w-8bb0ba97683dac38",
-        "w-9ad10bd3ff5aaee9",
         "w-bad8d4217ca7110c",
         "w-c1b154c80330a6b3",
         "w-ce94a951b16417a3",
         "w-d5def9b63ac9a707",
         "w-e9208dd8094b0a54",
         "w-fb0004f2f438ef51"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/rafale_eg_greece",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-316d7c729d4dd24a"
+        ]
+      }
     },
     "rafale_m_f3r": {
       "status": "verified",
       "weapons": [
         "w-08d2b4fd33121cbe",
+        "w-316d7c729d4dd24a",
         "w-71072b0bbe98ee66",
         "w-7f045e8382b057d1",
         "w-8bb0ba97683dac38",
-        "w-9ad10bd3ff5aaee9",
         "w-bad8d4217ca7110c",
         "w-c1b154c80330a6b3",
         "w-ce94a951b16417a3",
         "w-d5def9b63ac9a707",
         "w-e9208dd8094b0a54",
         "w-fb0004f2f438ef51"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/rafale_m_f3r",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-316d7c729d4dd24a"
+        ]
+      }
     },
     "re_2000_ga": {
       "status": "verified",
@@ -8908,6 +9448,7 @@
       "status": "verified",
       "weapons": [
         "w-0afb2b7fc7509bcf",
+        "w-31385e53131c5bac",
         "w-4466f48679867ccb",
         "w-4599749d472efb7e",
         "w-49d0e9ba89c6e009",
@@ -8916,7 +9457,6 @@
         "w-60bf08b3bfbffd1f",
         "w-71072b0bbe98ee66",
         "w-75ab73c7d91f966f",
-        "w-8b0a95c209fd1551",
         "w-8cbd9accb9a2eda8",
         "w-8f008a1bfacdd54a",
         "w-b0e72886e5e30f75",
@@ -8929,14 +9469,13 @@
         "w-eb8cc80d0a0e4458",
         "w-eed186ebcaf5ff3f"
       ],
-      "liveAdditions": {
+      "liveArmamentSnapshot": {
         "status": "live",
-        "source": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
-        "checkedOn": "2026-12-16",
+        "source": "https://wiki.warthunder.com/unit/saab_jas39e",
+        "checkedOn": "2026-12-18",
         "weapons": [
-          "w-8b0a95c209fd1551"
-        ],
-        "note": "Official changelog confirms RB 98 was added; the Wiki has not confirmed guidance details yet."
+          "w-31385e53131c5bac"
+        ]
       }
     },
     "saab_sk60b": {
@@ -9476,9 +10015,18 @@
         "w-bf96786d8d7b9601",
         "w-c32403e05fc3020a",
         "w-d27c052acbdd5bf8",
+        "w-d4af242cb82ff498",
         "w-dfd09940046db382",
         "w-f2a2e1ba61e69fb1"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/su_24m",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-d4af242cb82ff498"
+        ]
+      }
     },
     "su_25": {
       "status": "verified",
@@ -9639,26 +10187,47 @@
       "status": "verified",
       "weapons": [
         "w-0cf99869a8408200",
+        "w-0f6b203d6ae7f90e",
         "w-1d31eec9a03e5b9b",
         "w-224e663d2683d09e",
         "w-3786f074b1e9f107",
         "w-3deea2892f76a53c",
+        "w-3fc61f33e1e38756",
         "w-4b7334b4e92c3ca9",
         "w-677382bf5ad86de5",
         "w-7d296f761321dfba",
         "w-86f42b708dd09ed6",
         "w-8adfa10a816195eb",
+        "w-ab5f6af89405cd5a",
         "w-bf96786d8d7b9601",
         "w-bfdd6f6f9e3d38d8",
         "w-c6143905ea4b3e31",
         "w-d0cb8be8ab8c7d66",
+        "w-d480c498c9c25058",
+        "w-d4af242cb82ff498",
         "w-d534e6a59ce725e8",
         "w-d86f493095f7696d",
         "w-e2778e6c606a29b0",
+        "w-e43e8b57f1a38efb",
         "w-e7dd58b06e016504",
         "w-e9208dd8094b0a54",
+        "w-f17314be99600388",
         "w-ff8d54f950ae215d"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/su_30mkm",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-0f6b203d6ae7f90e",
+          "w-3fc61f33e1e38756",
+          "w-ab5f6af89405cd5a",
+          "w-d480c498c9c25058",
+          "w-d4af242cb82ff498",
+          "w-e43e8b57f1a38efb",
+          "w-f17314be99600388"
+        ]
+      }
     },
     "su_30sm": {
       "status": "verified",
@@ -9666,6 +10235,7 @@
         "w-06f418147168ebf9",
         "w-0a7b15499700bfe7",
         "w-0e3b191353598719",
+        "w-0f6b203d6ae7f90e",
         "w-1393da2930c965fb",
         "w-3e92282cabc82597",
         "w-4dd5010fe430f68f",
@@ -9673,16 +10243,36 @@
         "w-59b1ebe5dfc70d21",
         "w-677382bf5ad86de5",
         "w-7a1281338a0c7fe0",
+        "w-7ed07b3092c3f90c",
         "w-8adfa10a816195eb",
         "w-8e765660e2d3b731",
         "w-9c0772354769dee3",
         "w-9df2cf3da432b44a",
+        "w-ab5f6af89405cd5a",
         "w-adb39eef30476e4b",
         "w-bf96786d8d7b9601",
         "w-d0cb8be8ab8c7d66",
+        "w-d480c498c9c25058",
+        "w-d4af242cb82ff498",
         "w-e342bc555c774336",
+        "w-f13b901a5dd8edbf",
+        "w-f17314be99600388",
         "w-fc571130adce3b32"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/su_30sm",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-0f6b203d6ae7f90e",
+          "w-7ed07b3092c3f90c",
+          "w-ab5f6af89405cd5a",
+          "w-d480c498c9c25058",
+          "w-d4af242cb82ff498",
+          "w-f13b901a5dd8edbf",
+          "w-f17314be99600388"
+        ]
+      }
     },
     "su_30sm2": {
       "status": "verified",
@@ -9690,6 +10280,7 @@
         "w-06f418147168ebf9",
         "w-0a7b15499700bfe7",
         "w-0e3b191353598719",
+        "w-0f6b203d6ae7f90e",
         "w-1393da2930c965fb",
         "w-3e92282cabc82597",
         "w-4dd5010fe430f68f",
@@ -9697,16 +10288,36 @@
         "w-59b1ebe5dfc70d21",
         "w-677382bf5ad86de5",
         "w-7a1281338a0c7fe0",
+        "w-7ed07b3092c3f90c",
         "w-8adfa10a816195eb",
         "w-8e765660e2d3b731",
         "w-9c0772354769dee3",
         "w-9df2cf3da432b44a",
+        "w-ab5f6af89405cd5a",
         "w-adb39eef30476e4b",
         "w-bf96786d8d7b9601",
         "w-d0cb8be8ab8c7d66",
+        "w-d480c498c9c25058",
+        "w-d4af242cb82ff498",
         "w-e342bc555c774336",
+        "w-f13b901a5dd8edbf",
+        "w-f17314be99600388",
         "w-fc571130adce3b32"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/su_30sm2",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-0f6b203d6ae7f90e",
+          "w-7ed07b3092c3f90c",
+          "w-ab5f6af89405cd5a",
+          "w-d480c498c9c25058",
+          "w-d4af242cb82ff498",
+          "w-f13b901a5dd8edbf",
+          "w-f17314be99600388"
+        ]
+      }
     },
     "su_33": {
       "status": "verified",
@@ -9723,6 +10334,7 @@
         "w-0a7b15499700bfe7",
         "w-0c3035423bf7154a",
         "w-0e3b191353598719",
+        "w-0f6b203d6ae7f90e",
         "w-1393da2930c965fb",
         "w-1d434506cb66c6e5",
         "w-2600a6af74f1e718",
@@ -9736,14 +10348,30 @@
         "w-8e765660e2d3b731",
         "w-9c0772354769dee3",
         "w-9df2cf3da432b44a",
+        "w-ab5f6af89405cd5a",
         "w-adb39eef30476e4b",
         "w-bf96786d8d7b9601",
         "w-c32403e05fc3020a",
         "w-d0cb8be8ab8c7d66",
         "w-d27c052acbdd5bf8",
+        "w-d480c498c9c25058",
+        "w-d4af242cb82ff498",
         "w-e342bc555c774336",
+        "w-f17314be99600388",
         "w-fc571130adce3b32"
-      ]
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/su_34",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-0f6b203d6ae7f90e",
+          "w-ab5f6af89405cd5a",
+          "w-d480c498c9c25058",
+          "w-d4af242cb82ff498",
+          "w-f17314be99600388"
+        ]
+      }
     },
     "su_6_single": {
       "status": "verified",
@@ -10316,74 +10944,620 @@
       "status": "verified",
       "weapons": []
     },
-    "dev_f35a_us": {
-      "status": "partial",
-      "weapons": [
-        "w-ccda204693a8e92d"
-      ]
-    },
-    "dev_f35a_germany": {
-      "status": "partial",
-      "weapons": [
-        "w-ccda204693a8e92d"
-      ]
-    },
-    "dev_f35a_australia": {
-      "status": "partial",
-      "weapons": [
-        "w-ccda204693a8e92d"
-      ]
-    },
-    "dev_f35a_japan": {
-      "status": "partial",
-      "weapons": [
-        "w-ccda204693a8e92d"
-      ]
-    },
-    "dev_f35a_italy": {
-      "status": "partial",
-      "weapons": [
-        "w-ccda204693a8e92d"
-      ]
-    },
-    "dev_f35a_netherlands": {
-      "status": "partial",
-      "weapons": [
-        "w-ccda204693a8e92d"
-      ]
-    },
-    "dev_f35a_finland": {
-      "status": "partial",
-      "weapons": [
-        "w-ccda204693a8e92d"
-      ]
-    },
-    "dev_j35_china": {
-      "status": "partial",
-      "weapons": [
-        "w-3900d8f819a618cb"
-      ]
-    },
-    "dev_su35s_ussr": {
-      "status": "partial",
-      "weapons": [
-        "w-44dceda894ed5596"
-      ]
-    },
-    "dev_f35i_israel": {
-      "status": "partial",
-      "weapons": [
-        "w-ccda204693a8e92d"
-      ],
-      "devServerAdditions": {
+    "p_35a": {
+      "status": "verified",
+      "weapons": [],
+      "liveArmamentSnapshot": {
         "status": "live",
-        "source": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
-        "checkedOn": "2026-12-16",
+        "source": "https://wiki.warthunder.com/unit/p_35a",
+        "checkedOn": "2026-12-18",
+        "weapons": []
+      }
+    },
+    "f_35a": {
+      "status": "partial",
+      "weapons": [
+        "w-08af9963df7832aa",
+        "w-0e93954d3f7eac6e",
+        "w-2f1ea5d72731f5e9",
+        "w-4466f48679867ccb",
+        "w-49d0e9ba89c6e009",
+        "w-598696986d775d0d",
+        "w-708ce1776c921801",
+        "w-893bada2242c6c16",
+        "w-9c4315c70fa703a6",
+        "w-a19da822e17dd62c",
+        "w-cf0b07834b163ce6",
+        "w-d5def9b63ac9a707",
+        "w-e9208dd8094b0a54",
+        "w-eb8cc80d0a0e4458",
+        "w-eed186ebcaf5ff3f"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_35a",
+        "checkedOn": "2026-12-18",
         "weapons": [
-          "w-ccda204693a8e92d"
-        ],
-        "note": "F-35-family weapon parity per user instruction; F-35I release confirmed in Spectre 35.",
-        "officialAnnouncement": "https://warthunder.com/en/game/changelog/current/1930"
+          "w-08af9963df7832aa",
+          "w-0e93954d3f7eac6e",
+          "w-2f1ea5d72731f5e9",
+          "w-4466f48679867ccb",
+          "w-49d0e9ba89c6e009",
+          "w-598696986d775d0d",
+          "w-708ce1776c921801",
+          "w-893bada2242c6c16",
+          "w-9c4315c70fa703a6",
+          "w-a19da822e17dd62c",
+          "w-cf0b07834b163ce6",
+          "w-d5def9b63ac9a707",
+          "w-e9208dd8094b0a54",
+          "w-eb8cc80d0a0e4458",
+          "w-eed186ebcaf5ff3f"
+        ]
+      }
+    },
+    "f_4f_kws_lv_wtd61": {
+      "status": "partial",
+      "weapons": [
+        "w-443dc820a8e6799a",
+        "w-c22a35715ef91669",
+        "w-edea1141434ebc74"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_4f_kws_lv_wtd61",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-443dc820a8e6799a",
+          "w-c22a35715ef91669",
+          "w-edea1141434ebc74"
+        ]
+      }
+    },
+    "f_35a_germany": {
+      "status": "partial",
+      "weapons": [
+        "w-08af9963df7832aa",
+        "w-0e93954d3f7eac6e",
+        "w-2f1ea5d72731f5e9",
+        "w-4466f48679867ccb",
+        "w-49d0e9ba89c6e009",
+        "w-598696986d775d0d",
+        "w-708ce1776c921801",
+        "w-893bada2242c6c16",
+        "w-9c4315c70fa703a6",
+        "w-a19da822e17dd62c",
+        "w-cf0b07834b163ce6",
+        "w-d5def9b63ac9a707",
+        "w-e9208dd8094b0a54",
+        "w-eb8cc80d0a0e4458",
+        "w-eed186ebcaf5ff3f"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_35a_germany",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-0e93954d3f7eac6e",
+          "w-2f1ea5d72731f5e9",
+          "w-4466f48679867ccb",
+          "w-49d0e9ba89c6e009",
+          "w-598696986d775d0d",
+          "w-708ce1776c921801",
+          "w-893bada2242c6c16",
+          "w-9c4315c70fa703a6",
+          "w-a19da822e17dd62c",
+          "w-cf0b07834b163ce6",
+          "w-d5def9b63ac9a707",
+          "w-e9208dd8094b0a54",
+          "w-eb8cc80d0a0e4458",
+          "w-eed186ebcaf5ff3f"
+        ]
+      }
+    },
+    "mig_29m2_egypt": {
+      "status": "partial",
+      "weapons": [
+        "w-190deaf43b71944d",
+        "w-224e663d2683d09e",
+        "w-3786f074b1e9f107",
+        "w-3deea2892f76a53c",
+        "w-8540fef12e859073",
+        "w-8adfa10a816195eb",
+        "w-a27854a0338f01dd",
+        "w-bfdd6f6f9e3d38d8",
+        "w-c32403e05fc3020a",
+        "w-d27c052acbdd5bf8",
+        "w-d4af242cb82ff498",
+        "w-d52b423b858d8443",
+        "w-e7dd58b06e016504",
+        "w-e7ea5cd057a8cb24",
+        "w-f2a2e1ba61e69fb1",
+        "w-facdd7439aab0dc0"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/mig_29m2_egypt",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-190deaf43b71944d",
+          "w-224e663d2683d09e",
+          "w-3786f074b1e9f107",
+          "w-3deea2892f76a53c",
+          "w-8540fef12e859073",
+          "w-8adfa10a816195eb",
+          "w-a27854a0338f01dd",
+          "w-bfdd6f6f9e3d38d8",
+          "w-c32403e05fc3020a",
+          "w-d27c052acbdd5bf8",
+          "w-d4af242cb82ff498",
+          "w-d52b423b858d8443",
+          "w-e7dd58b06e016504",
+          "w-e7ea5cd057a8cb24",
+          "w-f2a2e1ba61e69fb1",
+          "w-facdd7439aab0dc0"
+        ]
+      }
+    },
+    "su_35s": {
+      "status": "partial",
+      "weapons": [
+        "w-06f418147168ebf9",
+        "w-0a7b15499700bfe7",
+        "w-0e3b191353598719",
+        "w-0f6b203d6ae7f90e",
+        "w-1393da2930c965fb",
+        "w-3e92282cabc82597",
+        "w-4e2a0764fcd5119e",
+        "w-59b1ebe5dfc70d21",
+        "w-677382bf5ad86de5",
+        "w-7a1281338a0c7fe0",
+        "w-7ed07b3092c3f90c",
+        "w-8adfa10a816195eb",
+        "w-9c0772354769dee3",
+        "w-9df2cf3da432b44a",
+        "w-ab5f6af89405cd5a",
+        "w-adb39eef30476e4b",
+        "w-bf96786d8d7b9601",
+        "w-d0cb8be8ab8c7d66",
+        "w-d480c498c9c25058",
+        "w-d4af242cb82ff498",
+        "w-e342bc555c774336",
+        "w-f13b901a5dd8edbf",
+        "w-f17314be99600388",
+        "w-fc571130adce3b32"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/su_35s",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-06f418147168ebf9",
+          "w-0a7b15499700bfe7",
+          "w-0e3b191353598719",
+          "w-0f6b203d6ae7f90e",
+          "w-1393da2930c965fb",
+          "w-3e92282cabc82597",
+          "w-4e2a0764fcd5119e",
+          "w-59b1ebe5dfc70d21",
+          "w-677382bf5ad86de5",
+          "w-7a1281338a0c7fe0",
+          "w-7ed07b3092c3f90c",
+          "w-8adfa10a816195eb",
+          "w-9c0772354769dee3",
+          "w-9df2cf3da432b44a",
+          "w-ab5f6af89405cd5a",
+          "w-adb39eef30476e4b",
+          "w-bf96786d8d7b9601",
+          "w-d0cb8be8ab8c7d66",
+          "w-d480c498c9c25058",
+          "w-d4af242cb82ff498",
+          "w-e342bc555c774336",
+          "w-f13b901a5dd8edbf",
+          "w-f17314be99600388",
+          "w-fc571130adce3b32"
+        ]
+      }
+    },
+    "mig_29k_india": {
+      "status": "partial",
+      "weapons": [
+        "w-3786f074b1e9f107",
+        "w-8540fef12e859073",
+        "w-8adfa10a816195eb",
+        "w-bad8d4217ca7110c",
+        "w-c32403e05fc3020a",
+        "w-d27c052acbdd5bf8",
+        "w-d52b423b858d8443",
+        "w-e7dd58b06e016504",
+        "w-e7ea5cd057a8cb24",
+        "w-f2a2e1ba61e69fb1"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/mig_29k_india",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-3786f074b1e9f107",
+          "w-8540fef12e859073",
+          "w-8adfa10a816195eb",
+          "w-bad8d4217ca7110c",
+          "w-c32403e05fc3020a",
+          "w-d27c052acbdd5bf8",
+          "w-d52b423b858d8443",
+          "w-e7dd58b06e016504",
+          "w-e7ea5cd057a8cb24",
+          "w-f2a2e1ba61e69fb1"
+        ]
+      }
+    },
+    "f_35a_raaf": {
+      "status": "partial",
+      "weapons": [
+        "w-08af9963df7832aa",
+        "w-0e93954d3f7eac6e",
+        "w-2f1ea5d72731f5e9",
+        "w-4466f48679867ccb",
+        "w-49d0e9ba89c6e009",
+        "w-598696986d775d0d",
+        "w-708ce1776c921801",
+        "w-893bada2242c6c16",
+        "w-9c4315c70fa703a6",
+        "w-a19da822e17dd62c",
+        "w-cf0b07834b163ce6",
+        "w-d5def9b63ac9a707",
+        "w-e9208dd8094b0a54",
+        "w-eb8cc80d0a0e4458",
+        "w-eed186ebcaf5ff3f"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_35a_raaf",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-0e93954d3f7eac6e",
+          "w-2f1ea5d72731f5e9",
+          "w-4466f48679867ccb",
+          "w-49d0e9ba89c6e009",
+          "w-598696986d775d0d",
+          "w-708ce1776c921801",
+          "w-893bada2242c6c16",
+          "w-9c4315c70fa703a6",
+          "w-a19da822e17dd62c",
+          "w-cf0b07834b163ce6",
+          "w-d5def9b63ac9a707",
+          "w-e9208dd8094b0a54",
+          "w-eb8cc80d0a0e4458",
+          "w-eed186ebcaf5ff3f"
+        ]
+      }
+    },
+    "f_16bm_indonesia": {
+      "status": "partial",
+      "weapons": [
+        "w-49d0e9ba89c6e009",
+        "w-598696986d775d0d",
+        "w-90bbb46deccc907f",
+        "w-c22a35715ef91669",
+        "w-e9208dd8094b0a54",
+        "w-edea1141434ebc74"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_16bm_indonesia",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-49d0e9ba89c6e009",
+          "w-598696986d775d0d",
+          "w-90bbb46deccc907f",
+          "w-c22a35715ef91669",
+          "w-e9208dd8094b0a54",
+          "w-edea1141434ebc74"
+        ]
+      }
+    },
+    "f_35a_japan": {
+      "status": "partial",
+      "weapons": [
+        "w-08af9963df7832aa",
+        "w-0e93954d3f7eac6e",
+        "w-2f1ea5d72731f5e9",
+        "w-4466f48679867ccb",
+        "w-49d0e9ba89c6e009",
+        "w-598696986d775d0d",
+        "w-708ce1776c921801",
+        "w-893bada2242c6c16",
+        "w-9c4315c70fa703a6",
+        "w-a19da822e17dd62c",
+        "w-cf0b07834b163ce6",
+        "w-d5def9b63ac9a707",
+        "w-e9208dd8094b0a54",
+        "w-eb8cc80d0a0e4458",
+        "w-eed186ebcaf5ff3f"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_35a_japan",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-0e93954d3f7eac6e",
+          "w-2f1ea5d72731f5e9",
+          "w-4466f48679867ccb",
+          "w-49d0e9ba89c6e009",
+          "w-598696986d775d0d",
+          "w-708ce1776c921801",
+          "w-893bada2242c6c16",
+          "w-9c4315c70fa703a6",
+          "w-a19da822e17dd62c",
+          "w-cf0b07834b163ce6",
+          "w-d5def9b63ac9a707",
+          "w-e9208dd8094b0a54",
+          "w-eb8cc80d0a0e4458",
+          "w-eed186ebcaf5ff3f"
+        ]
+      }
+    },
+    "j_15": {
+      "status": "partial",
+      "weapons": [
+        "w-0a11740bdebf806b",
+        "w-1090d7035e2f2f85",
+        "w-39c26aa6e00d0567",
+        "w-991fd8c79a298edd",
+        "w-d31b7b54e8b88f74"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/j_15",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-0a11740bdebf806b",
+          "w-1090d7035e2f2f85",
+          "w-39c26aa6e00d0567",
+          "w-991fd8c79a298edd",
+          "w-d31b7b54e8b88f74"
+        ]
+      }
+    },
+    "j_35": {
+      "status": "partial",
+      "weapons": [
+        "w-07fed36ea1482d67",
+        "w-0a11740bdebf806b",
+        "w-0b23b14d52db154e",
+        "w-1090d7035e2f2f85",
+        "w-29828e3fa4f0e5ee",
+        "w-34451145d9129110",
+        "w-34689eb10bf530dc",
+        "w-53299cd7834cac06",
+        "w-5a2b19f4de905763",
+        "w-5c45103658c7560c",
+        "w-9cdaaa0f2ced4e4e",
+        "w-d31b7b54e8b88f74",
+        "w-e45314c0ac35d10f"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/j_35",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-07fed36ea1482d67",
+          "w-0a11740bdebf806b",
+          "w-0b23b14d52db154e",
+          "w-1090d7035e2f2f85",
+          "w-29828e3fa4f0e5ee",
+          "w-34451145d9129110",
+          "w-34689eb10bf530dc",
+          "w-53299cd7834cac06",
+          "w-5a2b19f4de905763",
+          "w-5c45103658c7560c",
+          "w-9cdaaa0f2ced4e4e",
+          "w-d31b7b54e8b88f74",
+          "w-e45314c0ac35d10f"
+        ]
+      }
+    },
+    "f_35a_italy": {
+      "status": "partial",
+      "weapons": [
+        "w-08af9963df7832aa",
+        "w-0e93954d3f7eac6e",
+        "w-2f1ea5d72731f5e9",
+        "w-4466f48679867ccb",
+        "w-49d0e9ba89c6e009",
+        "w-598696986d775d0d",
+        "w-708ce1776c921801",
+        "w-893bada2242c6c16",
+        "w-9c4315c70fa703a6",
+        "w-a19da822e17dd62c",
+        "w-cf0b07834b163ce6",
+        "w-d5def9b63ac9a707",
+        "w-e9208dd8094b0a54",
+        "w-eb8cc80d0a0e4458",
+        "w-eed186ebcaf5ff3f"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_35a_italy",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-0e93954d3f7eac6e",
+          "w-2f1ea5d72731f5e9",
+          "w-4466f48679867ccb",
+          "w-49d0e9ba89c6e009",
+          "w-598696986d775d0d",
+          "w-708ce1776c921801",
+          "w-893bada2242c6c16",
+          "w-9c4315c70fa703a6",
+          "w-a19da822e17dd62c",
+          "w-cf0b07834b163ce6",
+          "w-d5def9b63ac9a707",
+          "w-e9208dd8094b0a54",
+          "w-eb8cc80d0a0e4458",
+          "w-eed186ebcaf5ff3f"
+        ]
+      }
+    },
+    "mirage_2000_9ead_uae": {
+      "status": "partial",
+      "weapons": [
+        "w-45694751f2ed25c5",
+        "w-71072b0bbe98ee66",
+        "w-7c0fee47a8fdd4d9",
+        "w-80c1daf1d608f293",
+        "w-914d6b23a2d811ee",
+        "w-bad8d4217ca7110c",
+        "w-c1b154c80330a6b3",
+        "w-e9208dd8094b0a54",
+        "w-f2508af4ceb25cfe"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/mirage_2000_9ead_uae",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-45694751f2ed25c5",
+          "w-71072b0bbe98ee66",
+          "w-7c0fee47a8fdd4d9",
+          "w-80c1daf1d608f293",
+          "w-914d6b23a2d811ee",
+          "w-bad8d4217ca7110c",
+          "w-c1b154c80330a6b3",
+          "w-e9208dd8094b0a54",
+          "w-f2508af4ceb25cfe"
+        ]
+      }
+    },
+    "f_35a_netherlands": {
+      "status": "partial",
+      "weapons": [
+        "w-08af9963df7832aa",
+        "w-0e93954d3f7eac6e",
+        "w-2f1ea5d72731f5e9",
+        "w-4466f48679867ccb",
+        "w-49d0e9ba89c6e009",
+        "w-598696986d775d0d",
+        "w-708ce1776c921801",
+        "w-893bada2242c6c16",
+        "w-9c4315c70fa703a6",
+        "w-a19da822e17dd62c",
+        "w-cf0b07834b163ce6",
+        "w-d5def9b63ac9a707",
+        "w-e9208dd8094b0a54",
+        "w-eb8cc80d0a0e4458",
+        "w-eed186ebcaf5ff3f"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_35a_netherlands",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-0e93954d3f7eac6e",
+          "w-2f1ea5d72731f5e9",
+          "w-4466f48679867ccb",
+          "w-49d0e9ba89c6e009",
+          "w-598696986d775d0d",
+          "w-708ce1776c921801",
+          "w-893bada2242c6c16",
+          "w-9c4315c70fa703a6",
+          "w-a19da822e17dd62c",
+          "w-cf0b07834b163ce6",
+          "w-d5def9b63ac9a707",
+          "w-e9208dd8094b0a54",
+          "w-eb8cc80d0a0e4458",
+          "w-eed186ebcaf5ff3f"
+        ]
+      }
+    },
+    "f_35a_finland": {
+      "status": "partial",
+      "weapons": [
+        "w-08af9963df7832aa",
+        "w-0e93954d3f7eac6e",
+        "w-2f1ea5d72731f5e9",
+        "w-4466f48679867ccb",
+        "w-49d0e9ba89c6e009",
+        "w-598696986d775d0d",
+        "w-708ce1776c921801",
+        "w-893bada2242c6c16",
+        "w-9c4315c70fa703a6",
+        "w-a19da822e17dd62c",
+        "w-cf0b07834b163ce6",
+        "w-d5def9b63ac9a707",
+        "w-e9208dd8094b0a54",
+        "w-eb8cc80d0a0e4458",
+        "w-eed186ebcaf5ff3f"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_35a_finland",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-0e93954d3f7eac6e",
+          "w-2f1ea5d72731f5e9",
+          "w-4466f48679867ccb",
+          "w-49d0e9ba89c6e009",
+          "w-598696986d775d0d",
+          "w-708ce1776c921801",
+          "w-893bada2242c6c16",
+          "w-9c4315c70fa703a6",
+          "w-a19da822e17dd62c",
+          "w-cf0b07834b163ce6",
+          "w-d5def9b63ac9a707",
+          "w-e9208dd8094b0a54",
+          "w-eb8cc80d0a0e4458",
+          "w-eed186ebcaf5ff3f"
+        ]
+      }
+    },
+    "f_35i_adir": {
+      "status": "partial",
+      "weapons": [
+        "w-08af9963df7832aa",
+        "w-0e93954d3f7eac6e",
+        "w-2f1ea5d72731f5e9",
+        "w-4466f48679867ccb",
+        "w-49d0e9ba89c6e009",
+        "w-598696986d775d0d",
+        "w-60bf08b3bfbffd1f",
+        "w-708ce1776c921801",
+        "w-893bada2242c6c16",
+        "w-9c4315c70fa703a6",
+        "w-a19da822e17dd62c",
+        "w-cf0b07834b163ce6",
+        "w-d5def9b63ac9a707",
+        "w-e9208dd8094b0a54",
+        "w-eb8cc80d0a0e4458",
+        "w-eed186ebcaf5ff3f"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/f_35i_adir",
+        "checkedOn": "2026-12-18",
+        "weapons": [
+          "w-08af9963df7832aa",
+          "w-0e93954d3f7eac6e",
+          "w-2f1ea5d72731f5e9",
+          "w-4466f48679867ccb",
+          "w-49d0e9ba89c6e009",
+          "w-598696986d775d0d",
+          "w-60bf08b3bfbffd1f",
+          "w-708ce1776c921801",
+          "w-893bada2242c6c16",
+          "w-9c4315c70fa703a6",
+          "w-a19da822e17dd62c",
+          "w-cf0b07834b163ce6",
+          "w-d5def9b63ac9a707",
+          "w-e9208dd8094b0a54",
+          "w-eb8cc80d0a0e4458",
+          "w-eed186ebcaf5ff3f"
+        ]
       }
     }
   },
@@ -10399,5 +11573,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-18"
 }
