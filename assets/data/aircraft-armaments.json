@@ -2524,6 +2524,24 @@
       "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/missile_type_c_air_to_air.png",
       "icon": "/icon/weapon-wiki/missile_type_c_air_to_air.webp",
       "status": "live"
+    },
+    "w-6d151e8de9d760b2": {
+      "name": "Yasin",
+      "type": "guided-bomb",
+      "guidance": "GNSS",
+      "source": "https://wiki.warthunder.com/unit/su_22m4_iriaf",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/glide_guided_bomb_middle_jdam.png",
+      "icon": "/icon/weapon-wiki/glide_guided_bomb_middle_jdam.webp",
+      "status": "live"
+    },
+    "w-0363e029e1381f0b": {
+      "name": "Bina",
+      "type": "agm",
+      "guidance": "Laser",
+      "source": "https://wiki.warthunder.com/unit/su_22m4_iriaf",
+      "iconSource": "https://static.encyclopedia.warthunder.com/gui_skin/guided_bomb_large_jdam.png",
+      "icon": "/icon/weapon-wiki/guided_bomb_large_jdam.webp",
+      "status": "live"
     }
   },
   "aircraft": {
@@ -3623,6 +3641,20 @@
         "weapons": [
           "w-e34f5a486e72cdb6"
         ]
+      },
+      "wikiGuidance": {
+        "w-c37133b0458cb4c4": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/ef_2000_aesa",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/ef_2000_aesa",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "ef_2000_block_10": {
@@ -3648,6 +3680,20 @@
         "weapons": [
           "w-e34f5a486e72cdb6"
         ]
+      },
+      "wikiGuidance": {
+        "w-c37133b0458cb4c4": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/ef_2000_block_10",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/ef_2000_block_10",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "ef_2000_fgr4": {
@@ -3672,6 +3718,20 @@
         "weapons": [
           "w-d644ebbe0f7d693a"
         ]
+      },
+      "wikiGuidance": {
+        "w-c37133b0458cb4c4": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/ef_2000_fgr4",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/ef_2000_fgr4",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "ef_2000_typhoon_aesa": {
@@ -3697,6 +3757,20 @@
         "weapons": [
           "w-d644ebbe0f7d693a"
         ]
+      },
+      "wikiGuidance": {
+        "w-c37133b0458cb4c4": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/ef_2000_typhoon_aesa",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/ef_2000_typhoon_aesa",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "ef_2000a": {
@@ -3720,6 +3794,20 @@
         "weapons": [
           "w-e34f5a486e72cdb6"
         ]
+      },
+      "wikiGuidance": {
+        "w-c37133b0458cb4c4": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/ef_2000a",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/ef_2000a",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "ef_2000a_aesa": {
@@ -3745,6 +3833,20 @@
         "weapons": [
           "w-e34f5a486e72cdb6"
         ]
+      },
+      "wikiGuidance": {
+        "w-c37133b0458cb4c4": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/ef_2000a_aesa",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/ef_2000a_aesa",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "er-2_ach30b_early": {
@@ -4704,6 +4806,26 @@
         "weapons": [
           "w-0e93954d3f7eac6e"
         ]
+      },
+      "wikiGuidance": {
+        "w-9056d94b07ae513c": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_15c_golden_eagle",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_15c_golden_eagle",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-7fbe9f3602e04ad4": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/f_15c_golden_eagle",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "f_15c_msip2": {
@@ -4804,6 +4926,26 @@
           "w-0e93954d3f7eac6e",
           "w-893bada2242c6c16"
         ]
+      },
+      "wikiGuidance": {
+        "w-c37133b0458cb4c4": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_15ex",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_15ex",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-7fbe9f3602e04ad4": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/f_15ex",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "f_15i_raam": {
@@ -4886,6 +5028,32 @@
           "w-09e9c27646effd92",
           "w-893bada2242c6c16"
         ]
+      },
+      "wikiGuidance": {
+        "w-bc40415251460841": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_15ia",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-c37133b0458cb4c4": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_15ia",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_15ia",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-7fbe9f3602e04ad4": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/f_15ia",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "f_15j": {
@@ -5296,7 +5464,15 @@
         "w-eb721d48241060b2",
         "w-eb8cc80d0a0e4458",
         "w-f3845c82c8f581e1"
-      ]
+      ],
+      "wikiGuidance": {
+        "w-8e1271839a1df89a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/f_2a_adtw",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
+      }
     },
     "f_47n_25_re_china": {
       "status": "verified",
@@ -5548,6 +5724,14 @@
           "w-08af9963df7832aa",
           "w-893bada2242c6c16"
         ]
+      },
+      "wikiGuidance": {
+        "w-c37133b0458cb4c4": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/fa_18d_late",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "fa_18d_late_malaysia": {
@@ -5615,6 +5799,26 @@
           "w-0e93954d3f7eac6e",
           "w-893bada2242c6c16"
         ]
+      },
+      "wikiGuidance": {
+        "w-c37133b0458cb4c4": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/fa_18e_block_2",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/fa_18e_block_2",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-7fbe9f3602e04ad4": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/fa_18e_block_2",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "fa_18f_block_2_raaf": {
@@ -5657,6 +5861,26 @@
           "w-0e93954d3f7eac6e",
           "w-893bada2242c6c16"
         ]
+      },
+      "wikiGuidance": {
+        "w-c37133b0458cb4c4": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/fa_18f_block_2_raaf",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-7fbe9f3602e04ad4": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/fa_18f_block_2_raaf",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/fa_18f_block_2_raaf",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "fc_20_bis": {
@@ -6617,17 +6841,48 @@
         "w-a7e95da9aaa2b99d",
         "w-c2415c6374ccfa0a",
         "w-d31b7b54e8b88f74",
-        "w-e45314c0ac35d10f"
+        "w-e45314c0ac35d10f",
+        "w-f2a2e1ba61e69fb1"
       ],
       "liveArmamentSnapshot": {
         "status": "live",
         "source": "https://wiki.warthunder.com/unit/j_10c",
-        "checkedOn": "2026-12-18",
+        "checkedOn": "2026-12-26",
         "weapons": [
+          "w-07fed36ea1482d67",
+          "w-0a11740bdebf806b",
           "w-0b23b14d52db154e",
+          "w-1090d7035e2f2f85",
+          "w-1a1aed2ba8ec9ffd",
+          "w-34451145d9129110",
+          "w-34689eb10bf530dc",
+          "w-39c26aa6e00d0567",
+          "w-53299cd7834cac06",
           "w-5a2b19f4de905763",
-          "w-5c45103658c7560c"
+          "w-5c45103658c7560c",
+          "w-991fd8c79a298edd",
+          "w-9cdaaa0f2ced4e4e",
+          "w-a1f763cc82f741d7",
+          "w-a7e95da9aaa2b99d",
+          "w-c2415c6374ccfa0a",
+          "w-d31b7b54e8b88f74",
+          "w-e45314c0ac35d10f",
+          "w-f2a2e1ba61e69fb1"
         ]
+      },
+      "wikiGuidance": {
+        "w-a7e95da9aaa2b99d": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/j_10c",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-c2415c6374ccfa0a": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/j_10c",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "j_11": {
@@ -6697,6 +6952,20 @@
           "w-5a2b19f4de905763",
           "w-5c45103658c7560c"
         ]
+      },
+      "wikiGuidance": {
+        "w-a7e95da9aaa2b99d": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/j_15t",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-c2415c6374ccfa0a": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/j_15t",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "j_16": {
@@ -6732,6 +7001,20 @@
           "w-5a2b19f4de905763",
           "w-5c45103658c7560c"
         ]
+      },
+      "wikiGuidance": {
+        "w-a7e95da9aaa2b99d": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/j_16",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-c2415c6374ccfa0a": {
+          "guidance": "SARH+IOG+GNSS+DL",
+          "source": "https://wiki.warthunder.com/unit/j_16",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "j_22m1a": {
@@ -6745,7 +7028,15 @@
         "w-a90184129f175aa9",
         "w-ba665621c2721418",
         "w-c3ecd962eecd8223"
-      ]
+      ],
+      "wikiGuidance": {
+        "w-421dc5abee95d73c": {
+          "guidance": "Laser+IOG+GNSS",
+          "source": "https://wiki.warthunder.com/unit/j_22m1a",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
+      }
     },
     "j_7_mk2": {
       "status": "verified",
@@ -7801,7 +8092,15 @@
         "w-cff6eb8beb4f77da",
         "w-e7dd58b06e016504",
         "w-facdd7439aab0dc0"
-      ]
+      ],
+      "wikiGuidance": {
+        "w-cff6eb8beb4f77da": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/mig-21_bison",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
+      }
     },
     "mig-21_f13": {
       "status": "verified",
@@ -9011,6 +9310,14 @@
         "weapons": [
           "w-316d7c729d4dd24a"
         ]
+      },
+      "wikiGuidance": {
+        "w-8bb0ba97683dac38": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/rafale_c_f3",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "rafale_eg_greece": {
@@ -9035,6 +9342,14 @@
         "weapons": [
           "w-316d7c729d4dd24a"
         ]
+      },
+      "wikiGuidance": {
+        "w-8bb0ba97683dac38": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/rafale_eg_greece",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "rafale_m_f3r": {
@@ -9059,6 +9374,14 @@
         "weapons": [
           "w-316d7c729d4dd24a"
         ]
+      },
+      "wikiGuidance": {
+        "w-8bb0ba97683dac38": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/rafale_m_f3r",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "re_2000_ga": {
@@ -9325,7 +9648,15 @@
         "w-bad8d4217ca7110c",
         "w-e9208dd8094b0a54",
         "w-fd57a410bb9cc27c"
-      ]
+      ],
+      "wikiGuidance": {
+        "w-575ec887541d3581": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/saab_jas39_pre_serie",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
+      }
     },
     "saab_jas39a": {
       "status": "verified",
@@ -9340,7 +9671,15 @@
         "w-bad8d4217ca7110c",
         "w-e9208dd8094b0a54",
         "w-fd57a410bb9cc27c"
-      ]
+      ],
+      "wikiGuidance": {
+        "w-575ec887541d3581": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/saab_jas39a",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
+      }
     },
     "saab_jas39c": {
       "status": "verified",
@@ -9476,6 +9815,20 @@
         "weapons": [
           "w-31385e53131c5bac"
         ]
+      },
+      "wikiGuidance": {
+        "w-575ec887541d3581": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/saab_jas39e",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        },
+        "w-8f008a1bfacdd54a": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/saab_jas39e",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "saab_sk60b": {
@@ -10119,7 +10472,15 @@
         "w-dfd09940046db382",
         "w-e7ea5cd057a8cb24",
         "w-f2a2e1ba61e69fb1"
-      ]
+      ],
+      "wikiGuidance": {
+        "w-34b1acf401bb8938": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/su_25tm",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
+      }
     },
     "su_27": {
       "status": "verified",
@@ -10227,6 +10588,14 @@
           "w-e43e8b57f1a38efb",
           "w-f17314be99600388"
         ]
+      },
+      "wikiGuidance": {
+        "w-4b7334b4e92c3ca9": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/su_30mkm",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "su_30sm": {
@@ -10272,6 +10641,14 @@
           "w-f13b901a5dd8edbf",
           "w-f17314be99600388"
         ]
+      },
+      "wikiGuidance": {
+        "w-4dd5010fe430f68f": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/su_30sm",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "su_30sm2": {
@@ -10317,6 +10694,14 @@
           "w-f13b901a5dd8edbf",
           "w-f17314be99600388"
         ]
+      },
+      "wikiGuidance": {
+        "w-4dd5010fe430f68f": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/su_30sm2",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
       }
     },
     "su_33": {
@@ -10922,7 +11307,15 @@
         "w-8e765660e2d3b731",
         "w-9c0772354769dee3",
         "w-a923fba9ef69e1bf"
-      ]
+      ],
+      "wikiGuidance": {
+        "w-34b1acf401bb8938": {
+          "guidance": "SARH+IOG+DL",
+          "source": "https://wiki.warthunder.com/unit/yak_141",
+          "status": "live",
+          "checkedOn": "2026-12-26"
+        }
+      }
     },
     "yak_1_litvyak": {
       "status": "verified",
@@ -11783,6 +12176,50 @@
           "checkedOn": "2026-12-18"
         }
       }
+    },
+    "r_38_belgium": {
+      "status": "verified",
+      "weapons": [],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/r_38_belgium",
+        "checkedOn": "2026-12-26",
+        "weapons": []
+      }
+    },
+    "su_22m4_iriaf": {
+      "status": "verified",
+      "weapons": [
+        "w-0363e029e1381f0b",
+        "w-14f558e875a18cd3",
+        "w-47063594cfe8fea4",
+        "w-4c8eb14ada72851a",
+        "w-6d151e8de9d760b2",
+        "w-6d6fcacb6a582e14",
+        "w-8adfa10a816195eb",
+        "w-8d4018fc2f3bf7ed",
+        "w-d27c052acbdd5bf8",
+        "w-dfd09940046db382",
+        "w-e8c7c33ebef7d99d"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/su_22m4_iriaf",
+        "checkedOn": "2026-12-26",
+        "weapons": [
+          "w-0363e029e1381f0b",
+          "w-14f558e875a18cd3",
+          "w-47063594cfe8fea4",
+          "w-4c8eb14ada72851a",
+          "w-6d151e8de9d760b2",
+          "w-6d6fcacb6a582e14",
+          "w-8adfa10a816195eb",
+          "w-8d4018fc2f3bf7ed",
+          "w-d27c052acbdd5bf8",
+          "w-dfd09940046db382",
+          "w-e8c7c33ebef7d99d"
+        ]
+      }
     }
   },
   "testAdditions": {
@@ -11797,5 +12234,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-18"
+  "updatedAt": "2026-12-26"
 }

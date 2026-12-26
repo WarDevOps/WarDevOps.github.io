@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "status": "live",
   "source": "https://warthunder.com/en/game/changelog/current/1930",
-  "reviewedOn": "2026-12-18",
+  "reviewedOn": "2026-12-26",
   "notes": "Spectre 35 live data reconciled against Wiki and official changelogs on 2026-12-18.",
   "additionalWeapons": {
     "mig-21_bison": [
@@ -623,18 +623,235 @@
         }
       }
     },
-    "air:saab_jas39e": {
+    "air:ef_2000a": {
       "arb": {
-        "base": 15.0,
-        "max": 15.0,
-        "penalties": {}
+        "base": 14.7,
+        "max": 15.3,
+        "penalties": {
+          "w-e34f5a486e72cdb6": 2,
+          "w-8f008a1bfacdd54a": 1,
+          "w-4599749d472efb7e": 1,
+          "w-32e4b3f0be557622": 1
+        }
+      },
+      "grb": {
+        "base": 13.7,
+        "max": 14.3,
+        "penalties": {
+          "w-e34f5a486e72cdb6": 2,
+          "w-8f008a1bfacdd54a": 1,
+          "w-4599749d472efb7e": 1,
+          "w-32e4b3f0be557622": 1
+        }
+      }
+    },
+    "air:ef_2000_block_10": {
+      "arb": {
+        "base": 14.7,
+        "max": 15.3,
+        "penalties": {
+          "w-e34f5a486e72cdb6": 2,
+          "w-8f008a1bfacdd54a": 1,
+          "w-4599749d472efb7e": 1,
+          "w-32e4b3f0be557622": 1
+        }
+      },
+      "grb": {
+        "base": 13.7,
+        "max": 14.3,
+        "penalties": {
+          "w-e34f5a486e72cdb6": 2,
+          "w-8f008a1bfacdd54a": 1,
+          "w-4599749d472efb7e": 1,
+          "w-32e4b3f0be557622": 1
+        }
+      }
+    },
+    "air:ef_2000_fgr4": {
+      "arb": {
+        "base": 14.7,
+        "max": 15.3,
+        "penalties": {
+          "w-8f008a1bfacdd54a": 1,
+          "w-4599749d472efb7e": 1,
+          "w-32e4b3f0be557622": 1
+        }
+      },
+      "grb": {
+        "base": 13.7,
+        "max": 14.3,
+        "penalties": {
+          "w-8f008a1bfacdd54a": 1,
+          "w-4599749d472efb7e": 1,
+          "w-32e4b3f0be557622": 1
+        }
+      }
+    },
+    "air:fa_18e_block_2": {
+      "arb": {
+        "base": 14.7,
+        "max": 15.3,
+        "penalties": {
+          "w-0e93954d3f7eac6e": 2,
+          "w-8f008a1bfacdd54a": 1,
+          "w-7fbe9f3602e04ad4": 1,
+          "w-893bada2242c6c16": 1,
+          "w-32e4b3f0be557622": 1,
+          "w-708ce1776c921801": 1,
+          "w-9c4315c70fa703a6": 1,
+          "w-aafa480558c58af2": 1
+        }
+      },
+      "grb": {
+        "base": 13.7,
+        "max": 14.3,
+        "penalties": {
+          "w-0e93954d3f7eac6e": 2,
+          "w-8f008a1bfacdd54a": 1,
+          "w-7fbe9f3602e04ad4": 1,
+          "w-893bada2242c6c16": 1,
+          "w-32e4b3f0be557622": 1,
+          "w-708ce1776c921801": 1,
+          "w-9c4315c70fa703a6": 1,
+          "w-aafa480558c58af2": 1
+        }
+      }
+    },
+    "air:fa_18f_block_2_raaf": {
+      "arb": {
+        "base": 14.7,
+        "max": 15.3,
+        "penalties": {
+          "w-0e93954d3f7eac6e": 2,
+          "w-7fbe9f3602e04ad4": 1,
+          "w-8f008a1bfacdd54a": 1,
+          "w-893bada2242c6c16": 1,
+          "w-32e4b3f0be557622": 1,
+          "w-708ce1776c921801": 1,
+          "w-9c4315c70fa703a6": 1,
+          "w-aafa480558c58af2": 1
+        }
+      },
+      "grb": {
+        "base": 13.7,
+        "max": 14.3,
+        "penalties": {
+          "w-0e93954d3f7eac6e": 2,
+          "w-7fbe9f3602e04ad4": 1,
+          "w-8f008a1bfacdd54a": 1,
+          "w-893bada2242c6c16": 1,
+          "w-32e4b3f0be557622": 1,
+          "w-708ce1776c921801": 1,
+          "w-9c4315c70fa703a6": 1,
+          "w-aafa480558c58af2": 1
+        }
+      }
+    },
+    "air:j_10c": {
+      "arb": {
+        "base": 14.7,
+        "max": 15.3,
+        "penalties": {
+          "w-5a2b19f4de905763": 2,
+          "w-c2415c6374ccfa0a": 1,
+          "w-0a11740bdebf806b": 1,
+          "w-0b23b14d52db154e": 1,
+          "w-5c45103658c7560c": 1,
+          "w-07fed36ea1482d67": 1,
+          "w-d31b7b54e8b88f74": 1,
+          "w-1090d7035e2f2f85": 1,
+          "w-34451145d9129110": 1
+        }
+      },
+      "grb": {
+        "base": 13.7,
+        "max": 14.3,
+        "penalties": {
+          "w-5a2b19f4de905763": 2,
+          "w-c2415c6374ccfa0a": 1,
+          "w-0a11740bdebf806b": 1,
+          "w-0b23b14d52db154e": 1,
+          "w-5c45103658c7560c": 1,
+          "w-07fed36ea1482d67": 1,
+          "w-d31b7b54e8b88f74": 1,
+          "w-1090d7035e2f2f85": 1,
+          "w-34451145d9129110": 1
+        }
+      }
+    },
+    "air:su_30mkm": {
+      "arb": {
+        "base": 14.7,
+        "max": 15.3,
+        "penalties": {
+          "w-e43e8b57f1a38efb": 1,
+          "w-3fc61f33e1e38756": 2,
+          "w-7d296f761321dfba": 1,
+          "w-677382bf5ad86de5": 1,
+          "w-c6143905ea4b3e31": 1,
+          "w-86f42b708dd09ed6": 1,
+          "w-ab5f6af89405cd5a": 1,
+          "w-0f6b203d6ae7f90e": 1,
+          "w-d480c498c9c25058": 1,
+          "w-f17314be99600388": 1
+        }
+      },
+      "grb": {
+        "base": 13.7,
+        "max": 14.3,
+        "penalties": {
+          "w-e43e8b57f1a38efb": 1,
+          "w-3fc61f33e1e38756": 2,
+          "w-7d296f761321dfba": 1,
+          "w-677382bf5ad86de5": 1,
+          "w-c6143905ea4b3e31": 1,
+          "w-86f42b708dd09ed6": 1,
+          "w-ab5f6af89405cd5a": 1,
+          "w-0f6b203d6ae7f90e": 1,
+          "w-d480c498c9c25058": 1,
+          "w-f17314be99600388": 1
+        }
+      }
+    },
+    "air:su_30sm": {
+      "arb": {
+        "base": 14.7,
+        "max": 15.3,
+        "penalties": {
+          "w-f13b901a5dd8edbf": 1,
+          "w-7ed07b3092c3f90c": 2,
+          "w-ab5f6af89405cd5a": 1,
+          "w-0f6b203d6ae7f90e": 1,
+          "w-d480c498c9c25058": 1,
+          "w-f17314be99600388": 1,
+          "w-59b1ebe5dfc70d21": 1,
+          "w-677382bf5ad86de5": 1,
+          "w-e342bc555c774336": 1,
+          "w-1393da2930c965fb": 1
+        }
+      },
+      "grb": {
+        "base": 13.7,
+        "max": 14.3,
+        "penalties": {
+          "w-f13b901a5dd8edbf": 1,
+          "w-7ed07b3092c3f90c": 2,
+          "w-ab5f6af89405cd5a": 1,
+          "w-0f6b203d6ae7f90e": 1,
+          "w-d480c498c9c25058": 1,
+          "w-f17314be99600388": 1,
+          "w-59b1ebe5dfc70d21": 1,
+          "w-677382bf5ad86de5": 1,
+          "w-e342bc555c774336": 1,
+          "w-1393da2930c965fb": 1
+        }
       }
     }
   },
   "applicability": {
     "source": "https://forum.warthunder.com/t/war-thunder-spectre-35-changelog/372575",
-    "checkedOn": "2026-12-18",
-    "notes": "Official Spectre 35 rules checked against Wiki; MiG-29G uses its published fixed RB ratings.",
+    "checkedOn": "2026-12-26",
+    "notes": "Includes official 2.63.0.42 rules. See liveChanges.spectreFollowUp for sources and loadout mappings.",
     "units": {
       "air:j_22m1a": [
         "arb",
@@ -791,15 +1008,44 @@
         "arb",
         "grb"
       ],
-      "air:saab_jas39e": [
-        "arb"
+      "air:ef_2000a": [
+        "arb",
+        "grb"
+      ],
+      "air:ef_2000_block_10": [
+        "arb",
+        "grb"
+      ],
+      "air:ef_2000_fgr4": [
+        "arb",
+        "grb"
+      ],
+      "air:fa_18e_block_2": [
+        "arb",
+        "grb"
+      ],
+      "air:fa_18f_block_2_raaf": [
+        "arb",
+        "grb"
+      ],
+      "air:j_10c": [
+        "arb",
+        "grb"
+      ],
+      "air:su_30mkm": [
+        "arb",
+        "grb"
+      ],
+      "air:su_30sm": [
+        "arb",
+        "grb"
       ]
     }
   },
   "devServerProposal": {
     "status": "superseded",
     "source": "https://forum.warthunder.com/t/the-dev-server-is-opening-with-major-update-spectre-35-04-12-2026/369507",
-    "checkedOn": "2026-12-18",
+    "checkedOn": "2026-12-26",
     "note": "Spectre 35 proposals superseded by its live release and Wiki listings.",
     "deferred": []
   },
@@ -888,7 +1134,476 @@
         "source": "https://wiki.warthunder.com/unit/mig_29_9_12g",
         "status": "live"
       }
-    ]
+    ],
+    "spectreFollowUp": {
+      "checkedOn": "2026-12-26",
+      "status": "live",
+      "catalogSource": "https://forum.warthunder.com/t/update-2-63-0-21/373068",
+      "customSource": "https://warthunder.com/en/game/changelog/current/1934",
+      "catalogBR": {
+        "f_15c_golden_eagle": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "fa_18e_block_2": {
+          "br": [
+            14.7,
+            15.0
+          ]
+        },
+        "ef_2000_block_10": {
+          "br": [
+            14.7,
+            15.0
+          ]
+        },
+        "ef_2000_aesa": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "su_30sm": {
+          "br": [
+            14.7,
+            15.0
+          ]
+        },
+        "su_30sm2": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "ef_2000_fgr4": {
+          "br": [
+            14.7,
+            15.0
+          ]
+        },
+        "fa_18f_block_2_raaf": {
+          "br": [
+            14.7,
+            15.0
+          ]
+        },
+        "ef_2000_typhoon_aesa": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "su_30mkm": {
+          "br": [
+            14.7,
+            15.0
+          ]
+        },
+        "j_10c": {
+          "br": [
+            14.7,
+            15.0
+          ]
+        },
+        "j_15t": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "ef_2000a": {
+          "br": [
+            14.7,
+            15.0
+          ]
+        },
+        "ef_2000a_aesa": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "rafale_c_f3": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "rafale_m_f3r": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "saab_jas39e": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "j_16": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "rafale_eg_greece": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "f_15ex": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "f_15ia": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "f_35a": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "f_35a_germany": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "su_35s": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "f_35a_raaf": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "f_35a_japan": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "j_35": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "f_35a_italy": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "f_35a_netherlands": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "f_35a_finland": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        },
+        "f_35i_adir": {
+          "br": [
+            15.0,
+            15.3
+          ],
+          "brGround": [
+            14.0,
+            14.3
+          ]
+        }
+      },
+      "customBR": {
+        "ef_2000a": {
+          "status": "live",
+          "source": "https://warthunder.com/en/game/changelog/current/1934",
+          "loadoutSource": "https://wiki.warthunder.com/unit/ef_2000a",
+          "base": {
+            "arb": 14.7,
+            "grb": 13.7
+          },
+          "max": {
+            "arb": 15.3,
+            "grb": 14.3
+          },
+          "weaponSteps": {
+            "AIM-2000 IRIS-T": 2,
+            "AIM-120C-5 AMRAAM": 1,
+            "Semi-Active Laser mode Brimstone": 1,
+            "AGM-88C HARM": 1
+          }
+        },
+        "ef_2000_block_10": {
+          "status": "live",
+          "source": "https://warthunder.com/en/game/changelog/current/1934",
+          "loadoutSource": "https://wiki.warthunder.com/unit/ef_2000_block_10",
+          "base": {
+            "arb": 14.7,
+            "grb": 13.7
+          },
+          "max": {
+            "arb": 15.3,
+            "grb": 14.3
+          },
+          "weaponSteps": {
+            "AIM-2000 IRIS-T": 2,
+            "AIM-120C-5 AMRAAM": 1,
+            "Semi-Active Laser mode Brimstone": 1,
+            "AGM-88C HARM": 1
+          }
+        },
+        "ef_2000_fgr4": {
+          "status": "live",
+          "source": "https://warthunder.com/en/game/changelog/current/1934",
+          "loadoutSource": "https://wiki.warthunder.com/unit/ef_2000_fgr4",
+          "base": {
+            "arb": 14.7,
+            "grb": 13.7
+          },
+          "max": {
+            "arb": 15.3,
+            "grb": 14.3
+          },
+          "weaponSteps": {
+            "AIM-120C-5 AMRAAM": 1,
+            "Semi-Active Laser mode Brimstone": 1,
+            "AGM-88C HARM": 1
+          }
+        },
+        "fa_18e_block_2": {
+          "status": "live",
+          "source": "https://warthunder.com/en/game/changelog/current/1934",
+          "loadoutSource": "https://wiki.warthunder.com/unit/fa_18e_block_2",
+          "base": {
+            "arb": 14.7,
+            "grb": 13.7
+          },
+          "max": {
+            "arb": 15.3,
+            "grb": 14.3
+          },
+          "weaponSteps": {
+            "AIM-9X Block II Sidewinder": 2,
+            "AIM-120C-5 AMRAAM": 1,
+            "AIM-120D AMRAAM": 1,
+            "AGM-154C1 JSOW": 1,
+            "AGM-88C HARM": 1,
+            "AGM-88G AARGM-ER": 1,
+            "GBU-53 (SDB II)": 1,
+            "AGM-84H": 1
+          }
+        },
+        "fa_18f_block_2_raaf": {
+          "status": "live",
+          "source": "https://warthunder.com/en/game/changelog/current/1934",
+          "loadoutSource": "https://wiki.warthunder.com/unit/fa_18f_block_2_raaf",
+          "base": {
+            "arb": 14.7,
+            "grb": 13.7
+          },
+          "max": {
+            "arb": 15.3,
+            "grb": 14.3
+          },
+          "weaponSteps": {
+            "AIM-9X Block II Sidewinder": 2,
+            "AIM-120D AMRAAM": 1,
+            "AIM-120C-5 AMRAAM": 1,
+            "AGM-154C1 JSOW": 1,
+            "AGM-88C HARM": 1,
+            "AGM-88G AARGM-ER": 1,
+            "GBU-53 (SDB II)": 1,
+            "AGM-84H": 1
+          }
+        },
+        "j_10c": {
+          "status": "live",
+          "source": "https://warthunder.com/en/game/changelog/current/1934",
+          "loadoutSource": "https://wiki.warthunder.com/unit/j_10c",
+          "base": {
+            "arb": 14.7,
+            "grb": 13.7
+          },
+          "max": {
+            "arb": 15.3,
+            "grb": 14.3
+          },
+          "weaponSteps": {
+            "PL-10": 2,
+            "PL-12A": 1,
+            "LD-10": 1,
+            "GB6A cluster": 1,
+            "GB6A penetrating warhead": 1,
+            "GB3": 1,
+            "KD-88A": 1,
+            "YJ-91A": 1,
+            "CM-102": 1
+          }
+        },
+        "su_30mkm": {
+          "status": "live",
+          "source": "https://warthunder.com/en/game/changelog/current/1934",
+          "loadoutSource": "https://wiki.warthunder.com/unit/su_30mkm",
+          "base": {
+            "arb": 14.7,
+            "grb": 13.7
+          },
+          "max": {
+            "arb": 15.3,
+            "grb": 14.3
+          },
+          "weaponSteps": {
+            "RVV-MD": 1,
+            "RVV-MD2": 2,
+            "Kh-58UShKE": 1,
+            "Kh-31PD": 1,
+            "Kh-38MTE": 1,
+            "Grom-E2": 1,
+            "Kh-69 penetrating warhead": 1,
+            "Kh-69 cluster": 1,
+            "Kh-59MK2 penetrating warhead": 1,
+            "Kh-59MK2 cluster": 1
+          }
+        },
+        "su_30sm": {
+          "status": "live",
+          "source": "https://warthunder.com/en/game/changelog/current/1934",
+          "loadoutSource": "https://wiki.warthunder.com/unit/su_30sm",
+          "base": {
+            "arb": 14.7,
+            "grb": 13.7
+          },
+          "max": {
+            "arb": 15.3,
+            "grb": 14.3
+          },
+          "weaponSteps": {
+            "R-74M": 1,
+            "R-74M2": 2,
+            "Kh-69 penetrating warhead": 1,
+            "Kh-69 cluster": 1,
+            "Kh-59MK2 penetrating warhead": 1,
+            "Kh-59MK2 cluster": 1,
+            "Kh-58UShK": 1,
+            "Kh-31PD": 1,
+            "Kh-38MT": 1,
+            "Grom-2": 1
+          }
+        }
+      },
+      "deferred": {
+        "ef_2000_fgr4": [
+          "Patch 2.63.0.42 names IRIS-T for the two-step increase; this aircraft Wiki lists ASRAAM instead. No ASRAAM penalty has been assigned."
+        ]
+      }
+    }
   },
   "armamentReview": {
     "checkedOn": "2026-12-18",

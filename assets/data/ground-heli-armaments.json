@@ -35677,6 +35677,34 @@
           "ammo-7ef10ce5213d1086"
         ]
       }
+    },
+    "ussr_aero_nkl_26_42": {
+      "status": "verified",
+      "weapons": [
+        "ammo-7e4c4d1d503c71a5"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/ussr_aero_nkl_26_42",
+        "checkedOn": "2026-12-26",
+        "weapons": [
+          "ammo-7e4c4d1d503c71a5"
+        ]
+      }
+    },
+    "us_himag": {
+      "status": "verified",
+      "weapons": [
+        "ammo-705cf69330af1e29"
+      ],
+      "liveArmamentSnapshot": {
+        "status": "live",
+        "source": "https://wiki.warthunder.com/unit/us_himag",
+        "checkedOn": "2026-12-26",
+        "weapons": [
+          "ammo-705cf69330af1e29"
+        ]
+      }
     }
   },
   "helicopters": {
@@ -36544,5 +36572,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-18"
+  "updatedAt": "2026-12-26"
 }

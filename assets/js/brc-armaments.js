@@ -79,8 +79,8 @@ export function createArmamentPanel({ panel, popup, onLayout, onRatingChange }) 
     loading = true; failed = false; render();
     try {
       const [result, extra] = await Promise.all([
-        "../data/aircraft-armaments.json?v=brc-wiki-guidance-20261218",
-        "../data/ground-heli-armaments.json?v=brc-data-20261218",
+        "../data/aircraft-armaments.json?v=brc-data-20261226",
+        "../data/ground-heli-armaments.json?v=brc-data-20261226",
       ].map(async path => {
         const response = await fetch(new URL(path, import.meta.url));
         if (!response.ok) throw new Error(`Armaments HTTP ${response.status}`);
